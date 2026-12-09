@@ -1,0 +1,3892 @@
+{
+  "meta": {
+    "schema_version": "3.0",
+    "title": "OmniBundle & Modrinth Studio Hub v3.0 (Long-Form 5-9m Masters)",
+    "author": "OmniSMP Studio",
+    "updated_utc": "2026-12-09 00:03 UTC",
+    "rule_note": "Modrinth Rule 6.2 - 0% AI Icons",
+    "pages_url": "https://omnisamp.github.io/omni-media/",
+    "repo_url": "https://github.com/Omnisamp/omni-media",
+    "modrinth_dashboard_url": "https://modrinth.com/dashboard/projects"
+  },
+  "kpis": {
+    "built_and_recorded": "11/11",
+    "built_and_recorded_sub": "OpenScreen v2.5 1080p30 Master (5m23s - 8m41s, 4-track VN chill, 0 rung quái)",
+    "modrinth_projects": "2 Live + 9 Submitted",
+    "modrinth_projects_sub": "0 Draft - Đã mở / gửi duyệt toàn bộ với video dài 5-9m & logo v2",
+    "public_media_files": "77/77",
+    "public_media_bytes": 703309038,
+    "public_media_label": "670.73 MB",
+    "public_media_sub": "HTTP 200 OK trên omnisamp.github.io/omni-media/ (single-commit orphan)",
+    "signature_icons": 11,
+    "signature_icons_sub": "PNG 512px + SVG vector gốc (Modrinth Rule 6.2)",
+    "audited_plugins": 31,
+    "total_loc": 102546,
+    "total_source_files": 1229,
+    "folia_supported_count": 20,
+    "english_ready_count": 25,
+    "installed_tools_count": 14
+  },
+  "showcases": [
+    {
+      "slug": "omnicraft",
+      "name": "OmniCraft",
+      "version": "v1.0.0",
+      "group": "LIVE",
+      "group_label": "Đã Live Modrinth",
+      "modrinth_status": "LIVE",
+      "project_id": "rnYvADwE",
+      "modrinth_slug": "omicraft",
+      "modrinth_url": "https://modrinth.com/plugin/omicraft",
+      "version_id": "WjviU4wp",
+      "seo_title": "OmniCraft - MMOItems Custom RPG Crafting & Recipe GUI",
+      "subtitle": "Category Crafting, Recursive AutoCraft & Timed Queue",
+      "summary_en": "In-game visual recipe builder and crafting station GUI for Paper & Folia RPG servers. Deep MMOItems Explorer, AE/Gem extraction, Catalysts, AutoCraft & Timed Queue.",
+      "tagline_vi": "Bàn chế tạo RPG tùy chỉnh kiểu MMOItems, AutoCraft đệ quy, hàng đợi theo thời gian và bảo vệ chống dupe.",
+      "loaders": [
+        "paper",
+        "purpur",
+        "spigot",
+        "folia"
+      ],
+      "folia_ready": true,
+      "mc_versions": "MC 1.20 - 26.1+",
+      "jar_file": "OmniCraft-legacy.jar + OmniCraft-26.jar",
+      "jar_path": "omnibundle_lab/active/OmniCraft/dist/OmniCraft-26.jar",
+      "jar_bytes": 2180252,
+      "jar_size_label": "2.08 MB",
+      "audit_badge": "PASS --strict | 0 Errors | Folia Ready",
+      "merged_plugins": [],
+      "commands": [
+        "/omnicraft",
+        "/omnicraft admin",
+        "/omnicraft reload"
+      ],
+      "target_keywords": [
+        "minecraft crafting plugin",
+        "omnicraft",
+        "mmoitems crafting gui",
+        "recursive autocraft",
+        "paper 1.21 rpg plugin",
+        "folia crafting plugin"
+      ],
+      "cadence_note": "Đã xuất bản LIVE trên Modrinth (đã cập nhật video full-width + Bento 2x2 + WebP)",
+      "media_rel": {
+        "mp4": "videos/omnicraft_showcase.mp4",
+        "bento_2x2": "collages/omnicraft_bento_2x2.png",
+        "bento_strip": "collages/omnicraft_bento_strip.png",
+        "webp": "webp/omnicraft_showcase.webp",
+        "icon_png": "icons/omnicraft.png",
+        "icon_svg": "icons/omnicraft.svg",
+        "bento_6in1": "collages/omnicraft_bento_6in1.png"
+      },
+      "media_public": {
+        "mp4": "https://omnisamp.github.io/omni-media/videos/omnicraft_showcase.mp4?v=3",
+        "bento_2x2": "https://omnisamp.github.io/omni-media/collages/omnicraft_bento_2x2.png?v=3",
+        "bento_strip": "https://omnisamp.github.io/omni-media/collages/omnicraft_bento_strip.png?v=3",
+        "webp": "https://omnisamp.github.io/omni-media/webp/omnicraft_showcase.webp?v=3",
+        "icon_png": "https://omnisamp.github.io/omni-media/icons/omnicraft.png?v=3",
+        "icon_svg": "https://omnisamp.github.io/omni-media/icons/omnicraft.svg?v=3",
+        "bento_6in1": "https://omnisamp.github.io/omni-media/collages/omnicraft_bento_6in1.png?v=3"
+      },
+      "gallery_cdn": {
+        "bento_6in1": "https://cdn.modrinth.com/data/rnYvADwE/images/ae28084a0cb3fe4ec5e730daa6c1f788c4fbd3cb.png",
+        "showcase_webp": "https://cdn.modrinth.com/data/rnYvADwE/images/fb934f2df6ddfa1052b2ab55233d99b576381080.webp",
+        "bento_2x2": "https://cdn.modrinth.com/data/rnYvADwE/images/ddadc7306747c27f4579aff6e6e4d629be92dfa6.png"
+      },
+      "video": {
+        "width": 1920,
+        "height": 1080,
+        "fps": 30.0,
+        "codec": "h264",
+        "audio_codec": "aac",
+        "duration_s": 521.5,
+        "size_bytes": 87643636,
+        "size_mib": 83.58,
+        "bgm_code": "vn_chill_01",
+        "bgm_file": "vn_chill_01_hanoi_autumn.wav",
+        "bgm_display": "Vn Chill 01 Hanoi Autumn (4-Track VN Chill Playlist)",
+        "bento_2x2_size": "490.7 KB",
+        "bento_strip_size": "536.6 KB",
+        "webp_size": "1.49 MB",
+        "icon_png_bytes": 3199,
+        "icon_svg_bytes": 25974,
+        "chapters": [
+          {
+            "id": "intro",
+            "feature_num": 0,
+            "title": "Intro & Plugin Overview",
+            "subtitle": "MMOItems Recipe Builder, Masterwork Forging, AutoCraft & Timed Queue",
+            "start_s": 0.0,
+            "timestamp_mmss": "00:00"
+          },
+          {
+            "id": "feature_01",
+            "feature_num": 1,
+            "title": "In-Game Recipe Builder & Live MMOItems Explorer",
+            "subtitle": "Create a new Steeledge recipe live from /oc browse and the MMOItems Explorer",
+            "start_s": 2.4,
+            "timestamp_mmss": "00:02"
+          },
+          {
+            "id": "feature_02",
+            "feature_num": 2,
+            "title": "MMOItems Ingredient Picker, Drag-and-Drop & Amounts",
+            "subtitle": "Add MMOItems materials, drop gear from cursor, and tune stack amounts",
+            "start_s": 89.167,
+            "timestamp_mmss": "01:29"
+          },
+          {
+            "id": "feature_03",
+            "feature_num": 3,
+            "title": "AE Extraction Modes & Live Recipe Publishing",
+            "subtitle": "Cycle KEEP, DESTROY, and EXTRACT policies, toggle Craft Time, and publish",
+            "start_s": 170.433,
+            "timestamp_mmss": "02:50"
+          },
+          {
+            "id": "feature_04",
+            "feature_num": 4,
+            "title": "Player Hub, Missing Checks, Favorites & Global Search",
+            "subtitle": "Inspect missing MMOItems requirements, star favorites, and run /oc search",
+            "start_s": 215.633,
+            "timestamp_mmss": "03:35"
+          },
+          {
+            "id": "feature_05",
+            "feature_num": 5,
+            "title": "Crafting Real MMOItems Gear & Active Abilities",
+            "subtitle": "Forge Steeledge with green checks, inspect RPG lore, and cast Slashes of Steel",
+            "start_s": 289.467,
+            "timestamp_mmss": "04:49"
+          },
+          {
+            "id": "feature_06",
+            "feature_num": 6,
+            "title": "Catalysts, Anvil Station Proximity & Masterwork Quality",
+            "subtitle": "Forge Masterwork Falcon Blade near an Anvil with Catalyst and Byproduct rolls",
+            "start_s": 345.433,
+            "timestamp_mmss": "05:45"
+          },
+          {
+            "id": "feature_07",
+            "feature_num": 7,
+            "title": "Recursive AutoCraft Dependency Tree & Multi-Step Queue",
+            "subtitle": "Inspect nested dependency tree and execute multi-step AutoCraft from raw ores",
+            "start_s": 401.4,
+            "timestamp_mmss": "06:41"
+          },
+          {
+            "id": "feature_08",
+            "feature_num": 8,
+            "title": "Timed Queue, ActionBar Progress, Settings & Validate",
+            "subtitle": "Track live craft progress, claim [READY] items, toggle /oc settings, and validate",
+            "start_s": 453.833,
+            "timestamp_mmss": "07:33"
+          }
+        ],
+        "embed_html": "<video controls preload=\"metadata\" width=\"100%\" poster=\"https://omnisamp.github.io/omni-media/collages/omnicraft_bento_6in1.png?v=3\">\n  <source src=\"https://omnisamp.github.io/omni-media/videos/omnicraft_showcase.mp4?v=3\" type=\"video/mp4\">\n</video>",
+        "pages_mp4_bytes": 87643636,
+        "pages_mp4_mib": 83.58,
+        "bento_6in1_size": "671.3 KB"
+      },
+      "youtube_kit": {
+        "title": "OmniCraft v1.0.0 Full Showcase - Live MMOItems Recipe Builder, Masterwork Forging, AutoCraft & Timed Queue",
+        "description": "Complete 8m+ gameplay walkthrough of OmniCraft v1.0.0 on Paper 1.21.4 with live MMOItems integration: /oc browse visual recipe editor, MMOItems Type & Item Explorer, cursor drag-and-drop ingredients, AE/Gemstone KEEP/DESTROY/EXTRACT modes, Catalysts and Anvil Station proximity, Masterwork quality/critical/byproduct rolls, Recursive AutoCraft dependency tree, and live Timed Crafting Queue.\n\nSupported Platforms: Paper, Purpur, Folia | MC 1.20 - 26.1+\nModrinth Page: https://modrinth.com/plugin/omicraft\nDirect Showcase Portal: https://omnisamp.github.io/omni-media/\nDiscord Support: https://discord.gg/WMFcNr23kJ\n\nChapters:\n00:00 Intro & Plugin Overview\n00:02 01 - In-Game Recipe Builder & Live MMOItems Explorer\n01:29 02 - MMOItems Ingredient Picker, Drag-and-Drop & Amounts\n02:50 03 - AE Extraction Modes & Live Recipe Publishing\n03:35 04 - Player Hub, Missing Checks, Favorites & Global Search\n04:49 05 - Crafting Real MMOItems Gear & Active Abilities\n05:45 06 - Catalysts, Anvil Station Proximity & Masterwork Quality\n06:41 07 - Recursive AutoCraft Dependency Tree & Multi-Step Queue\n07:33 08 - Timed Queue, ActionBar Progress, Settings & Validate\n\nBackground Music: Original 4-Track Vietnamese Chill Playlist (Hanoi Autumn, Da Lat Morning, Hoi An Lanterns, Nha Trang Breeze)\n",
+        "chapters": [
+          "00:00 Intro & Plugin Overview",
+          "00:02 01 - In-Game Recipe Builder & Live MMOItems Explorer",
+          "01:29 02 - MMOItems Ingredient Picker, Drag-and-Drop & Amounts",
+          "02:50 03 - AE Extraction Modes & Live Recipe Publishing",
+          "03:35 04 - Player Hub, Missing Checks, Favorites & Global Search",
+          "04:49 05 - Crafting Real MMOItems Gear & Active Abilities",
+          "05:45 06 - Catalysts, Anvil Station Proximity & Masterwork Quality",
+          "06:41 07 - Recursive AutoCraft Dependency Tree & Multi-Step Queue",
+          "07:33 08 - Timed Queue, ActionBar Progress, Settings & Validate"
+        ],
+        "tags": [
+          "omnicraft",
+          "mmoitems crafting plugin",
+          "minecraft custom crafting gui",
+          "mmoitems recipe builder",
+          "recursive autocraft minecraft",
+          "timed crafting queue",
+          "paper 1.21 rpg plugin",
+          "folia crafting plugin",
+          "advancedenchantments extraction",
+          "omnisamp"
+        ],
+        "tags_csv": "omnicraft, mmoitems crafting plugin, minecraft custom crafting gui, mmoitems recipe builder, recursive autocraft minecraft, timed crafting queue, paper 1.21 rpg plugin, folia crafting plugin, advancedenchantments extraction, omnisamp",
+        "bgm_track": "Vn Chill 01 Hanoi Autumn",
+        "bgm_file": "vn_chill_01_hanoi_autumn.wav",
+        "thumbnail_url": "https://omnisamp.github.io/omni-media/collages/omnicraft_bento_6in1.png?v=3"
+      }
+    },
+    {
+      "slug": "slspawner",
+      "name": "SLBossSpawner",
+      "version": "v3.2.0",
+      "group": "LIVE",
+      "group_label": "Đã Live Modrinth",
+      "modrinth_status": "LIVE",
+      "project_id": "yl6DRGd1",
+      "modrinth_slug": "slspawner",
+      "modrinth_url": "https://modrinth.com/plugin/slspawner",
+      "version_id": "bA5xwXzm",
+      "seo_title": "SLBossSpawner - MythicMobs Boss Spawner, Raid Roles & Timer",
+      "subtitle": "Boss Schedules, Leaderboards, Admin Panel & Live Combat HUD",
+      "summary_en": "Scheduled MythicMobs world boss spawner for Paper 1.21+: timezone & weighted pools, BossBar countdowns, DPS/Tank/Support raid tracking, loot protection & Admin GUI.",
+      "tagline_vi": "Hệ thống triệu hồi Boss MythicMobs theo lịch, bảng xếp hạng DPS/Tank/Support, ActionBar HUD và Admin GUI 1-click.",
+      "loaders": [
+        "paper",
+        "purpur",
+        "spigot"
+      ],
+      "folia_ready": false,
+      "mc_versions": "MC 1.21 - 26.1+",
+      "jar_file": "SLBossSpawner-3.2.0.jar",
+      "jar_path": "omnibundle_lab/active/SLBossSpawner/target/SLBossSpawner-3.2.0.jar",
+      "jar_bytes": 239439,
+      "jar_size_label": "233.8 KB",
+      "audit_badge": "PASS --strict | 0 Errors | Paper 1.21+",
+      "merged_plugins": [],
+      "commands": [
+        "/slboss",
+        "/slboss admin",
+        "/slboss reload"
+      ],
+      "target_keywords": [
+        "mythicmobs boss spawner",
+        "slbossspawner",
+        "minecraft boss timer plugin",
+        "dps leaderboard minecraft",
+        "paper 1.21 rpg boss",
+        "minecraft scheduled boss"
+      ],
+      "cadence_note": "Đã xuất bản LIVE trên Modrinth (đã cập nhật video full-width + Bento 2x2 + WebP)",
+      "media_rel": {
+        "mp4": "videos/slspawner_showcase.mp4",
+        "bento_2x2": "collages/slspawner_bento_2x2.png",
+        "bento_strip": "collages/slspawner_bento_strip.png",
+        "webp": "webp/slspawner_showcase.webp",
+        "icon_png": "icons/slspawner.png",
+        "icon_svg": "icons/slspawner.svg",
+        "bento_6in1": "collages/slspawner_bento_6in1.png"
+      },
+      "media_public": {
+        "mp4": "https://omnisamp.github.io/omni-media/videos/slspawner_showcase.mp4?v=3",
+        "bento_2x2": "https://omnisamp.github.io/omni-media/collages/slspawner_bento_2x2.png?v=3",
+        "bento_strip": "https://omnisamp.github.io/omni-media/collages/slspawner_bento_strip.png?v=3",
+        "webp": "https://omnisamp.github.io/omni-media/webp/slspawner_showcase.webp?v=3",
+        "icon_png": "https://omnisamp.github.io/omni-media/icons/slspawner.png?v=3",
+        "icon_svg": "https://omnisamp.github.io/omni-media/icons/slspawner.svg?v=3",
+        "bento_6in1": "https://omnisamp.github.io/omni-media/collages/slspawner_bento_6in1.png?v=3"
+      },
+      "gallery_cdn": {
+        "bento_6in1": "https://cdn.modrinth.com/data/yl6DRGd1/images/bd0e25e92279295cae9f8077fda97d617ec091e6.png",
+        "showcase_webp": "https://cdn.modrinth.com/data/yl6DRGd1/images/bb05a8c86f370d5d3a37a305015253908e7eeba8.webp",
+        "bento_2x2": "https://cdn.modrinth.com/data/yl6DRGd1/images/c5e3862483dfd9d96df05fce277f87914e0ff109.png"
+      },
+      "video": {
+        "width": 1920,
+        "height": 1080,
+        "fps": 30.0,
+        "codec": "h264",
+        "audio_codec": "aac",
+        "duration_s": 437.633,
+        "size_bytes": 52176573,
+        "size_mib": 49.76,
+        "bgm_code": "vn_chill_02",
+        "bgm_file": "vn_chill_02_dalat_morning.wav",
+        "bgm_display": "Vn Chill 02 Dalat Morning (4-Track VN Chill Playlist)",
+        "bento_2x2_size": "731.0 KB",
+        "bento_strip_size": "717.7 KB",
+        "webp_size": "1.61 MB",
+        "icon_png_bytes": 3223,
+        "icon_svg_bytes": 29277,
+        "chapters": [
+          {
+            "id": "intro",
+            "feature_num": 0,
+            "title": "Intro & Plugin Overview",
+            "subtitle": "MythicMobs Raid Schedules, 3-Role Payouts, Loot Protection & Leaderboards",
+            "start_s": 0.0,
+            "timestamp_mmss": "00:00"
+          },
+          {
+            "id": "feature_01",
+            "feature_num": 1,
+            "title": "Scheduled MythicMobs Boss GUI & Weighted Pools",
+            "subtitle": "Inspect 5 scheduled bosses, weighted random MythicMobs pools, and role tiers",
+            "start_s": 2.4,
+            "timestamp_mmss": "00:02"
+          },
+          {
+            "id": "feature_02",
+            "feature_num": 2,
+            "title": "Pre-Spawn Countdown Warnings & Admin Control Panel",
+            "subtitle": "Show live BossBar warning, toggle schedules, validate, and force-spawn Ignis Warden",
+            "start_s": 66.867,
+            "timestamp_mmss": "01:06"
+          },
+          {
+            "id": "feature_03",
+            "feature_num": 3,
+            "title": "Live 3-Role MythicMobs Raid (DPS + Tank + Support)",
+            "subtitle": "SalyVn DPS, Raid_Tank tanking hits, and Raid_Support throwing splash heals",
+            "start_s": 135.133,
+            "timestamp_mmss": "02:15"
+          },
+          {
+            "id": "feature_04",
+            "feature_num": 4,
+            "title": "Boss Defeat & 3-Role MMOItems / MythicMobs Payouts",
+            "subtitle": "Claim Falcon Blade, SkeletonKingSword, and 1.5x last-hit bonus rewards",
+            "start_s": 197.8,
+            "timestamp_mmss": "03:17"
+          },
+          {
+            "id": "feature_05",
+            "feature_num": 5,
+            "title": "Second Dropped Loot Owner Protection",
+            "subtitle": "Raid_Tank walks over SalyVn's dropped boss loot and fails anti-steal check",
+            "start_s": 255.9,
+            "timestamp_mmss": "04:15"
+          },
+          {
+            "id": "feature_06",
+            "feature_num": 6,
+            "title": "Offline Pending Reward Queue & Rejoin Delivery",
+            "subtitle": "Raid_Support disconnects mid-raid and receives queued boss rewards upon rejoin",
+            "start_s": 299.333,
+            "timestamp_mmss": "04:59"
+          },
+          {
+            "id": "feature_07",
+            "feature_num": 7,
+            "title": "Period Role Leaderboards & /slboss stats",
+            "subtitle": "Browse Top DPS, Tank, and Support rankings across All-Time to Seasonal periods",
+            "start_s": 342.7,
+            "timestamp_mmss": "05:42"
+          }
+        ],
+        "embed_html": "<video controls preload=\"metadata\" width=\"100%\" poster=\"https://omnisamp.github.io/omni-media/collages/slspawner_bento_6in1.png?v=3\">\n  <source src=\"https://omnisamp.github.io/omni-media/videos/slspawner_showcase.mp4?v=3\" type=\"video/mp4\">\n</video>",
+        "pages_mp4_bytes": 52176573,
+        "pages_mp4_mib": 49.76,
+        "bento_6in1_size": "919.0 KB"
+      },
+      "youtube_kit": {
+        "title": "SLBossSpawner v3.2.0 Full Showcase - Scheduled MythicMobs Bosses, DPS/Tank/Support Raid, Loot Guard & Admin GUI",
+        "description": "Complete 7m+ multiplayer raid walkthrough of SLBossSpawner v3.2.0 with MythicMobs and MMOItems: timezone schedules, weighted-random MythicMobs boss pools, BossBar and Title pre-spawn countdowns, live 3-role DPS + Tank + Support raid combat with co-testers, native MythicMobs DropTables + MMOItems rewards + 1.5x Last-Hit bonus, 60s dropped loot protection, offline pending reward queue, 7-period leaderboards, and /slboss admin.\n\nSupported Platforms: Paper, Purpur, Spigot | MC 1.21 - 26.1+\nModrinth Page: https://modrinth.com/plugin/slspawner\nDirect Showcase Portal: https://omnisamp.github.io/omni-media/\nDiscord Support: https://discord.gg/WMFcNr23kJ\n\nChapters:\n00:00 Intro & Plugin Overview\n00:02 01 - Scheduled MythicMobs Boss GUI & Weighted Pools\n01:06 02 - Pre-Spawn Countdown Warnings & Admin Control Panel\n02:15 03 - Live 3-Role MythicMobs Raid (DPS + Tank + Support)\n03:17 04 - Boss Defeat & 3-Role MMOItems / MythicMobs Payouts\n04:15 05 - Second Dropped Loot Owner Protection\n04:59 06 - Offline Pending Reward Queue & Rejoin Delivery\n05:42 07 - Period Role Leaderboards & /slboss stats\n\nBackground Music: Original 4-Track Vietnamese Chill Playlist (Hanoi Autumn, Da Lat Morning, Hoi An Lanterns, Nha Trang Breeze)\n",
+        "chapters": [
+          "00:00 Intro & Plugin Overview",
+          "00:02 01 - Scheduled MythicMobs Boss GUI & Weighted Pools",
+          "01:06 02 - Pre-Spawn Countdown Warnings & Admin Control Panel",
+          "02:15 03 - Live 3-Role MythicMobs Raid (DPS + Tank + Support)",
+          "03:17 04 - Boss Defeat & 3-Role MMOItems / MythicMobs Payouts",
+          "04:15 05 - Second Dropped Loot Owner Protection",
+          "04:59 06 - Offline Pending Reward Queue & Rejoin Delivery",
+          "05:42 07 - Period Role Leaderboards & /slboss stats"
+        ],
+        "tags": [
+          "slbossspawner",
+          "mythicmobs boss spawner",
+          "minecraft world boss plugin",
+          "mythicmobs schedule timer",
+          "dps tank support leaderboard",
+          "mmoitems boss rewards",
+          "minecraft loot protection",
+          "paper 1.21 boss plugin",
+          "omnisamp"
+        ],
+        "tags_csv": "slbossspawner, mythicmobs boss spawner, minecraft world boss plugin, mythicmobs schedule timer, dps tank support leaderboard, mmoitems boss rewards, minecraft loot protection, paper 1.21 boss plugin, omnisamp",
+        "bgm_track": "Vn Chill 02 Dalat Morning",
+        "bgm_file": "vn_chill_02_dalat_morning.wav",
+        "thumbnail_url": "https://omnisamp.github.io/omni-media/collages/slspawner_bento_6in1.png?v=3"
+      }
+    },
+    {
+      "slug": "omnilootengine",
+      "name": "OmniLootEngine",
+      "version": "v1.0.0",
+      "group": "COMBINED_SUITE",
+      "group_label": "Bộ Ghép Mới - Draft",
+      "modrinth_status": "SUBMITTED",
+      "project_id": "9OEGGkUE",
+      "modrinth_slug": "omnilootengine",
+      "modrinth_url": "https://modrinth.com/plugin/omnilootengine",
+      "version_id": "3shSp8Oi",
+      "seo_title": "OmniLootEngine - RPG Loot Beams, Pity & Drop Announcer",
+      "subtitle": "Rarity Loot Beams, Pity Protection & Rare Drop Broadcasts",
+      "summary_en": "Modular Paper and Folia 1.21+ RPG loot suite with Display Entity rarity beams, bad-luck pity pools, hoverable drop broadcasts, Discord webhooks, and admin GUI.",
+      "tagline_vi": "Bộ động cơ rơi đồ RPG toàn diện: tia sáng độ hiếm, bảo hiểm pity, thông báo đồ hiếm và bảng drop tùy chỉnh.",
+      "loaders": [
+        "folia",
+        "paper",
+        "purpur",
+        "spigot"
+      ],
+      "folia_ready": true,
+      "mc_versions": "MC 1.21 - 26.1+",
+      "jar_file": "OmniLootEngine-1.0.0.jar",
+      "jar_path": "omnibundle_lab/combined/OmniLootEngine/build/libs/OmniLootEngine-1.0.0.jar",
+      "jar_bytes": 1946317,
+      "jar_size_label": "1.86 MB",
+      "audit_badge": "PASS --strict | 0 Errors | Folia Ready",
+      "merged_plugins": [
+        "OmniLootBeam",
+        "OmniLootPity",
+        "OmniRareAnnounce",
+        "OmniDrop"
+      ],
+      "commands": [
+        "/omniloot",
+        "/omniloot admin",
+        "/omniloot status [player]",
+        "/omniloot roll <player> <pool>",
+        "/omniloot reset <player> [pool]",
+        "/omniloot toggle <module>",
+        "/omniloot test [tier]",
+        "/omniloot reload"
+      ],
+      "target_keywords": [
+        "minecraft loot beam plugin",
+        "minecraft pity system rpg",
+        "rare drop announcer mmoitems",
+        "folia loot engine paper 1.21",
+        "mythicmobs drop tables discord webhook"
+      ],
+      "cadence_note": "Đã gửi duyệt mở công khai trên Modrinth (status=processing -> approved, không để Draft)",
+      "media_rel": {
+        "mp4": "videos/omnilootengine_showcase.mp4",
+        "bento_2x2": "collages/omnilootengine_bento_2x2.png",
+        "bento_strip": "collages/omnilootengine_bento_strip.png",
+        "webp": "webp/omnilootengine_showcase.webp",
+        "icon_png": "icons/omnilootengine.png",
+        "icon_svg": "icons/omnilootengine.svg",
+        "bento_6in1": "collages/omnilootengine_bento_6in1.png"
+      },
+      "media_public": {
+        "mp4": "https://omnisamp.github.io/omni-media/videos/omnilootengine_showcase.mp4?v=3",
+        "bento_2x2": "https://omnisamp.github.io/omni-media/collages/omnilootengine_bento_2x2.png?v=3",
+        "bento_strip": "https://omnisamp.github.io/omni-media/collages/omnilootengine_bento_strip.png?v=3",
+        "webp": "https://omnisamp.github.io/omni-media/webp/omnilootengine_showcase.webp?v=3",
+        "icon_png": "https://omnisamp.github.io/omni-media/icons/omnilootengine.png?v=3",
+        "icon_svg": "https://omnisamp.github.io/omni-media/icons/omnilootengine.svg?v=3",
+        "bento_6in1": "https://omnisamp.github.io/omni-media/collages/omnilootengine_bento_6in1.png?v=3"
+      },
+      "gallery_cdn": {
+        "bento_6in1": "https://cdn.modrinth.com/data/9OEGGkUE/images/dd1ca9906f0d4cecf2a41d2a3d124a3095e61e7c.png",
+        "showcase_webp": "https://cdn.modrinth.com/data/9OEGGkUE/images/60dc0611bc5788353b0b7ae1a92107e326995a28.webp",
+        "bento_2x2": "https://cdn.modrinth.com/data/9OEGGkUE/images/6e3b468877749026ab9634f9e495090ca678917a.png"
+      },
+      "video": {
+        "width": 1920,
+        "height": 1080,
+        "fps": 30.0,
+        "codec": "h264",
+        "audio_codec": "aac",
+        "duration_s": 407.333,
+        "size_bytes": 49763820,
+        "size_mib": 47.46,
+        "bgm_code": "vn_chill_03",
+        "bgm_file": "vn_chill_03_hoian_lanterns.wav",
+        "bgm_display": "Vn Chill 03 Hoian Lanterns (4-Track VN Chill Playlist)",
+        "bento_2x2_size": "766.7 KB",
+        "bento_strip_size": "483.1 KB",
+        "webp_size": "1.69 MB",
+        "icon_png_bytes": 3002,
+        "icon_svg_bytes": 25636,
+        "chapters": [
+          {
+            "id": "intro",
+            "feature_num": 0,
+            "title": "Intro & Plugin Overview",
+            "subtitle": "Rarity Loot Beams, MythicMobs Hard-Pity & Rare Drop Broadcasts",
+            "start_s": 0.0,
+            "timestamp_mmss": "00:00"
+          },
+          {
+            "id": "feature_01",
+            "feature_num": 1,
+            "title": "Pity Pools & Rarity Drop Rates GUI",
+            "subtitle": "Inspect live pity pools, streak counters, and 6 rarity tier weights",
+            "start_s": 2.4,
+            "timestamp_mmss": "00:02"
+          },
+          {
+            "id": "feature_02",
+            "feature_num": 2,
+            "title": "Admin Control Panel & Live Module Toggles",
+            "subtitle": "Hot-toggle Loot Beams, Pity Tracker, Rare Announcer, and Drop Tables",
+            "start_s": 63.933,
+            "timestamp_mmss": "01:03"
+          },
+          {
+            "id": "feature_03",
+            "feature_num": 3,
+            "title": "Rare, Epic, Legendary & Mythic Loot Beams",
+            "subtitle": "Compare 4 colored BlockDisplay pillars and floating TextDisplay item labels",
+            "start_s": 119.733,
+            "timestamp_mmss": "01:59"
+          },
+          {
+            "id": "feature_04",
+            "feature_num": 4,
+            "title": "MythicMobs Pity Escalation (1/4 -> 4/4 Hard-Pity)",
+            "subtitle": "Slay 4 Pity Sentinels to trigger guaranteed Hard-Pity Crimson Reaver drop",
+            "start_s": 189.4,
+            "timestamp_mmss": "03:09"
+          },
+          {
+            "id": "feature_05",
+            "feature_num": 5,
+            "title": "Hoverable Chat Preview, Title & ActionBar Broadcasts",
+            "subtitle": "Read Mythic Crimson Reaver stats, hover chat announcements, and cast ability",
+            "start_s": 265.267,
+            "timestamp_mmss": "04:25"
+          },
+          {
+            "id": "feature_06",
+            "feature_num": 6,
+            "title": "Entity Drop Tables, Updated Ledger & PAPI Status",
+            "subtitle": "Review reset pity ledger, Drop Tables module, and PlaceholderAPI output",
+            "start_s": 329.933,
+            "timestamp_mmss": "05:29"
+          }
+        ],
+        "embed_html": "<video controls preload=\"metadata\" width=\"100%\" poster=\"https://omnisamp.github.io/omni-media/collages/omnilootengine_bento_6in1.png?v=3\">\n  <source src=\"https://omnisamp.github.io/omni-media/videos/omnilootengine_showcase.mp4?v=3\" type=\"video/mp4\">\n</video>",
+        "pages_mp4_bytes": 49763820,
+        "pages_mp4_mib": 47.46,
+        "bento_6in1_size": "898.1 KB"
+      },
+      "youtube_kit": {
+        "title": "OmniLootEngine v1.0.0 Full Showcase - RPG Loot Beams, Pity & Drop Announcer (Paper & Folia 1.21+)",
+        "description": "OmniLootEngine consolidates rarity loot beams, per-player bad-luck pity protection, server-wide rare drop broadcasts, entity drop tables, and live in-game management GUIs into one modular Paper and Folia 1.21+ plugin. Every module can be toggled at runtime with zero hard dependencies.\n\nSupported Platforms: Paper, Purpur, Folia | MC 1.21 - 26.1+\nModrinth Page: https://modrinth.com/plugin/omnilootengine\nDirect Showcase Portal: https://omnisamp.github.io/omni-media/\nDiscord Support: https://discord.gg/WMFcNr23kJ\n\nChapters:\n00:00 Intro & Plugin Overview\n00:02 01 - Pity Pools & Rarity Drop Rates GUI\n01:03 02 - Admin Control Panel & Live Module Toggles\n01:59 03 - Rare, Epic, Legendary & Mythic Loot Beams\n03:09 04 - MythicMobs Pity Escalation (1/4 -> 4/4 Hard-Pity)\n04:25 05 - Hoverable Chat Preview, Title & ActionBar Broadcasts\n05:29 06 - Entity Drop Tables, Updated Ledger & PAPI Status\n\nBackground Music: Original 4-Track Vietnamese Chill Playlist (Hanoi Autumn, Da Lat Morning, Hoi An Lanterns, Nha Trang Breeze)\n",
+        "chapters": [
+          "00:00 Intro & Plugin Overview",
+          "00:02 01 - Pity Pools & Rarity Drop Rates GUI",
+          "01:03 02 - Admin Control Panel & Live Module Toggles",
+          "01:59 03 - Rare, Epic, Legendary & Mythic Loot Beams",
+          "03:09 04 - MythicMobs Pity Escalation (1/4 -> 4/4 Hard-Pity)",
+          "04:25 05 - Hoverable Chat Preview, Title & ActionBar Broadcasts",
+          "05:29 06 - Entity Drop Tables, Updated Ledger & PAPI Status"
+        ],
+        "tags": [
+          "minecraft plugin",
+          "paper 1.21 plugin",
+          "folia plugin",
+          "minecraft loot beam",
+          "minecraft pity system",
+          "rare drop announcer",
+          "mmoitems addon",
+          "mythicmobs loot",
+          "omnilootengine",
+          "omnisamp",
+          "rpg minecraft server"
+        ],
+        "tags_csv": "minecraft plugin, paper 1.21 plugin, folia plugin, minecraft loot beam, minecraft pity system, rare drop announcer, mmoitems addon, mythicmobs loot, omnilootengine, omnisamp, rpg minecraft server",
+        "bgm_track": "Vn Chill 03 Hoian Lanterns",
+        "bgm_file": "vn_chill_03_hoian_lanterns.wav",
+        "thumbnail_url": "https://omnisamp.github.io/omni-media/collages/omnilootengine_bento_6in1.png?v=3"
+      }
+    },
+    {
+      "slug": "omniblacksmith",
+      "name": "OmniBlacksmith",
+      "version": "v1.0.0",
+      "group": "COMBINED_SUITE",
+      "group_label": "Bộ Ghép Mới - Draft",
+      "modrinth_status": "SUBMITTED",
+      "project_id": "TY3W3eAM",
+      "modrinth_slug": "omniblacksmith",
+      "modrinth_url": "https://modrinth.com/plugin/omniblacksmith",
+      "version_id": "9AtBVLCD",
+      "seo_title": "OmniBlacksmith - Star-Force Forge, Gems, Sets & Soulbind",
+      "subtitle": "Star-Force Forging, Gems, Appraisal, Set Bonuses & Soulbind",
+      "summary_en": "Complete Paper and Folia 1.21+ RPG gear upgrade suite: +0 to +15 Star-Force forging, gemstone sockets and fusion, item appraisal, armor set bonuses, and soulbinding.",
+      "tagline_vi": "Xưởng rèn trang bị MMOItems trọn gói: cường hóa, khảm và ghép ngọc, giám định, kích hoạt bộ đồ và khóa linh hồn.",
+      "loaders": [
+        "folia",
+        "paper",
+        "purpur",
+        "spigot"
+      ],
+      "folia_ready": true,
+      "mc_versions": "MC 1.21 - 26.1+",
+      "jar_file": "OmniBlacksmith-1.0.0.jar",
+      "jar_path": "omnibundle_lab/combined/OmniBlacksmith/build/libs/OmniBlacksmith-1.0.0.jar",
+      "jar_bytes": 1971644,
+      "jar_size_label": "1.88 MB",
+      "audit_badge": "PASS --strict | 0 Errors | Folia Ready",
+      "merged_plugins": [
+        "OmniForge",
+        "OmniGemStone",
+        "OmniGemLevel",
+        "OmniIdentify",
+        "OmniSet",
+        "OmniSoulbind"
+      ],
+      "commands": [
+        "/omniblacksmith",
+        "/omniblacksmith forge",
+        "/omniblacksmith identify",
+        "/omniblacksmith gems",
+        "/omniblacksmith soulbind",
+        "/omniblacksmith admin"
+      ],
+      "target_keywords": [
+        "mmoitems upgrade plugin",
+        "minecraft star force enhancement",
+        "minecraft gem fusion socket plugin",
+        "wynncraft item identification paper",
+        "mmoitems set bonus soulbind"
+      ],
+      "cadence_note": "Đã gửi duyệt mở công khai trên Modrinth (status=processing -> approved, không để Draft)",
+      "media_rel": {
+        "mp4": "videos/omniblacksmith_showcase.mp4",
+        "bento_2x2": "collages/omniblacksmith_bento_2x2.png",
+        "bento_strip": "collages/omniblacksmith_bento_strip.png",
+        "webp": "webp/omniblacksmith_showcase.webp",
+        "icon_png": "icons/omniblacksmith.png",
+        "icon_svg": "icons/omniblacksmith.svg",
+        "bento_6in1": "collages/omniblacksmith_bento_6in1.png"
+      },
+      "media_public": {
+        "mp4": "https://omnisamp.github.io/omni-media/videos/omniblacksmith_showcase.mp4?v=3",
+        "bento_2x2": "https://omnisamp.github.io/omni-media/collages/omniblacksmith_bento_2x2.png?v=3",
+        "bento_strip": "https://omnisamp.github.io/omni-media/collages/omniblacksmith_bento_strip.png?v=3",
+        "webp": "https://omnisamp.github.io/omni-media/webp/omniblacksmith_showcase.webp?v=3",
+        "icon_png": "https://omnisamp.github.io/omni-media/icons/omniblacksmith.png?v=3",
+        "icon_svg": "https://omnisamp.github.io/omni-media/icons/omniblacksmith.svg?v=3",
+        "bento_6in1": "https://omnisamp.github.io/omni-media/collages/omniblacksmith_bento_6in1.png?v=3"
+      },
+      "gallery_cdn": {
+        "bento_6in1": "https://cdn.modrinth.com/data/TY3W3eAM/images/533193e4984e7d2b483bdedb175c1ee638433fb4.png",
+        "showcase_webp": "https://cdn.modrinth.com/data/TY3W3eAM/images/474c94266d699e2201384efcf082d0fd54c40e24.webp",
+        "bento_2x2": "https://cdn.modrinth.com/data/TY3W3eAM/images/cdf3fed6ffa9f213592743608fa2b29332be139c.png"
+      },
+      "video": {
+        "width": 1920,
+        "height": 1080,
+        "fps": 30.0,
+        "codec": "h264",
+        "audio_codec": "aac",
+        "duration_s": 489.867,
+        "size_bytes": 46947032,
+        "size_mib": 44.77,
+        "bgm_code": "vn_chill_04",
+        "bgm_file": "vn_chill_04_nhatrang_breeze.wav",
+        "bgm_display": "Vn Chill 04 Nhatrang Breeze (4-Track VN Chill Playlist)",
+        "bento_2x2_size": "411.7 KB",
+        "bento_strip_size": "406.8 KB",
+        "webp_size": "1.44 MB",
+        "icon_png_bytes": 2909,
+        "icon_svg_bytes": 26591,
+        "chapters": [
+          {
+            "id": "intro",
+            "feature_num": 0,
+            "title": "Intro & Plugin Overview",
+            "subtitle": "Appraisal, Star-Force Forging, Gems, Fusion, Set Bonuses & Soulbind",
+            "start_s": 0.0,
+            "timestamp_mmss": "00:00"
+          },
+          {
+            "id": "feature_01",
+            "feature_num": 1,
+            "title": "Artisan Hub & Admin Workshop Minting",
+            "subtitle": "Tour 5 forging stations and mint unidentified blades, gems, scrolls, and sets",
+            "start_s": 2.4,
+            "timestamp_mmss": "00:02"
+          },
+          {
+            "id": "feature_02",
+            "feature_num": 2,
+            "title": "Unidentified Item Appraisal (Mystery Relics)",
+            "subtitle": "Appraise mystery relics at the station and via /bs identify into rolled tiers",
+            "start_s": 76.833,
+            "timestamp_mmss": "01:16"
+          },
+          {
+            "id": "feature_03",
+            "feature_num": 3,
+            "title": "Star-Force Enhancement (+0 -> +8) & Protection Scroll",
+            "subtitle": "Forge weapon to +8 and test Protection Scroll safeguard preventing downgrade",
+            "start_s": 172.4,
+            "timestamp_mmss": "02:52"
+          },
+          {
+            "id": "feature_04",
+            "feature_num": 4,
+            "title": "Gemstone Socketing (Ruby, Sapphire & Emerald)",
+            "subtitle": "Socket 3 RPG gems into the +8 blade and inspect stacking stat bonuses",
+            "start_s": 246.467,
+            "timestamp_mmss": "04:06"
+          },
+          {
+            "id": "feature_05",
+            "feature_num": 5,
+            "title": "Gemstone Tier Fusion (Tier-1 -> Tier-2 -> Tier-3)",
+            "subtitle": "Fuse matching Tier-1 Rubies into Tier-2, forge Tier-3 Ruby, and fuse Sapphire",
+            "start_s": 311.4,
+            "timestamp_mmss": "05:11"
+          },
+          {
+            "id": "feature_06",
+            "feature_num": 6,
+            "title": "Sunforged Vanguard 2-Piece & 4-Piece Set Bonuses",
+            "subtitle": "Equip armor progressively and verify live 2-piece and 4-piece passive activations",
+            "start_s": 374.567,
+            "timestamp_mmss": "06:14"
+          },
+          {
+            "id": "feature_07",
+            "feature_num": 7,
+            "title": "Soulbind Altar & Rival_Tester Anti-Steal Test",
+            "subtitle": "Soulbind the +8 blade and watch Rival_Tester fail to pick up the dropped sword",
+            "start_s": 443.167,
+            "timestamp_mmss": "07:23"
+          }
+        ],
+        "embed_html": "<video controls preload=\"metadata\" width=\"100%\" poster=\"https://omnisamp.github.io/omni-media/collages/omniblacksmith_bento_6in1.png?v=3\">\n  <source src=\"https://omnisamp.github.io/omni-media/videos/omniblacksmith_showcase.mp4?v=3\" type=\"video/mp4\">\n</video>",
+        "pages_mp4_bytes": 46947032,
+        "pages_mp4_mib": 44.77,
+        "bento_6in1_size": "427.6 KB"
+      },
+      "youtube_kit": {
+        "title": "OmniBlacksmith v1.0.0 Full Showcase - Star-Force Forge, Gems, Sets & Soulbind (Paper & Folia 1.21+)",
+        "description": "OmniBlacksmith combines six RPG blacksmithing and gear progression systems into one lightweight Paper and Folia 1.21+ plugin with zero hard dependencies. Players enhance weapons and armor with Star-Force levels, socket and fuse five gemstone tiers, appraise unidentified relics, activate armor set bonuses, and soulbind prized equipment from a single Artisan Station Hub.\n\nSupported Platforms: Paper, Purpur, Folia | MC 1.21 - 26.1+\nModrinth Page: https://modrinth.com/plugin/omniblacksmith\nDirect Showcase Portal: https://omnisamp.github.io/omni-media/\nDiscord Support: https://discord.gg/WMFcNr23kJ\n\nChapters:\n00:00 Intro & Plugin Overview\n00:02 01 - Artisan Hub & Admin Workshop Minting\n01:16 02 - Unidentified Item Appraisal (Mystery Relics)\n02:52 03 - Star-Force Enhancement (+0 -> +8) & Protection Scroll\n04:06 04 - Gemstone Socketing (Ruby, Sapphire & Emerald)\n05:11 05 - Gemstone Tier Fusion (Tier-1 -> Tier-2 -> Tier-3)\n06:14 06 - Sunforged Vanguard 2-Piece & 4-Piece Set Bonuses\n07:23 07 - Soulbind Altar & Rival_Tester Anti-Steal Test\n\nBackground Music: Original 4-Track Vietnamese Chill Playlist (Hanoi Autumn, Da Lat Morning, Hoi An Lanterns, Nha Trang Breeze)\n",
+        "chapters": [
+          "00:00 Intro & Plugin Overview",
+          "00:02 01 - Artisan Hub & Admin Workshop Minting",
+          "01:16 02 - Unidentified Item Appraisal (Mystery Relics)",
+          "02:52 03 - Star-Force Enhancement (+0 -> +8) & Protection Scroll",
+          "04:06 04 - Gemstone Socketing (Ruby, Sapphire & Emerald)",
+          "05:11 05 - Gemstone Tier Fusion (Tier-1 -> Tier-2 -> Tier-3)",
+          "06:14 06 - Sunforged Vanguard 2-Piece & 4-Piece Set Bonuses",
+          "07:23 07 - Soulbind Altar & Rival_Tester Anti-Steal Test"
+        ],
+        "tags": [
+          "minecraft blacksmith plugin",
+          "minecraft star force",
+          "minecraft gem socket plugin",
+          "item appraisal minecraft",
+          "armor set bonus plugin",
+          "minecraft soulbind",
+          "paper 1.21 rpg plugin",
+          "folia plugin",
+          "omniblacksmith",
+          "omnisamp"
+        ],
+        "tags_csv": "minecraft blacksmith plugin, minecraft star force, minecraft gem socket plugin, item appraisal minecraft, armor set bonus plugin, minecraft soulbind, paper 1.21 rpg plugin, folia plugin, omniblacksmith, omnisamp",
+        "bgm_track": "Vn Chill 04 Nhatrang Breeze",
+        "bgm_file": "vn_chill_04_nhatrang_breeze.wav",
+        "thumbnail_url": "https://omnisamp.github.io/omni-media/collages/omniblacksmith_bento_6in1.png?v=3"
+      }
+    },
+    {
+      "slug": "omnicombatcore",
+      "name": "OmniCombatCore",
+      "version": "v1.0.0",
+      "group": "COMBINED_SUITE",
+      "group_label": "Bộ Ghép Mới - Draft",
+      "modrinth_status": "SUBMITTED",
+      "project_id": "PxbNnrDu",
+      "modrinth_slug": "omnicombatcore",
+      "modrinth_url": "https://modrinth.com/plugin/omnicombatcore",
+      "version_id": "zFDgDF5Q",
+      "seo_title": "OmniCombatCore - Affinities, Stances, Momentum & Hexes",
+      "subtitle": "Elemental Affinities, Combat Stances, Momentum HUD & Hex Curses",
+      "summary_en": "Unified Paper and Folia 1.21+ RPG combat engine combining elemental damage matrices, combat stances, combo momentum HUD, stacking PvP hexes, Gear Score, and killstreaks.",
+      "tagline_vi": "Hệ thống chiến đấu ARPG sâu sắc: khắc chế nguyên tố, thế đánh, nhịp combo, lời nguyền PvP, lực chiến và chuỗi hạ gục.",
+      "loaders": [
+        "folia",
+        "paper",
+        "purpur",
+        "spigot"
+      ],
+      "folia_ready": true,
+      "mc_versions": "MC 1.21 - 26.1+",
+      "jar_file": "OmniCombatCore-1.0.0.jar",
+      "jar_path": "omnibundle_lab/combined/OmniCombatCore/build/libs/OmniCombatCore-1.0.0.jar",
+      "jar_bytes": 1959008,
+      "jar_size_label": "1.87 MB",
+      "audit_badge": "PASS --strict | 0 Errors | Folia Ready",
+      "merged_plugins": [
+        "OmniAffinity",
+        "OmniStance",
+        "OmniMomentum",
+        "OmniHex",
+        "OmniCombatPower",
+        "OmniKillStreak"
+      ],
+      "commands": [
+        "/omnicombat",
+        "/omnicombat stance [name]",
+        "/omnicombat power [player]",
+        "/omnicombat streak [player]",
+        "/omnicombat admin"
+      ],
+      "target_keywords": [
+        "minecraft rpg combat plugin",
+        "elemental damage matrix paper",
+        "minecraft combat stances momentum",
+        "minecraft gear score combat power",
+        "pvp killstreak hex debuff plugin"
+      ],
+      "cadence_note": "Đã gửi duyệt mở công khai trên Modrinth (status=processing -> approved, không để Draft)",
+      "media_rel": {
+        "mp4": "videos/omnicombatcore_showcase.mp4",
+        "bento_2x2": "collages/omnicombatcore_bento_2x2.png",
+        "bento_strip": "collages/omnicombatcore_bento_strip.png",
+        "webp": "webp/omnicombatcore_showcase.webp",
+        "icon_png": "icons/omnicombatcore.png",
+        "icon_svg": "icons/omnicombatcore.svg",
+        "bento_6in1": "collages/omnicombatcore_bento_6in1.png"
+      },
+      "media_public": {
+        "mp4": "https://omnisamp.github.io/omni-media/videos/omnicombatcore_showcase.mp4?v=3",
+        "bento_2x2": "https://omnisamp.github.io/omni-media/collages/omnicombatcore_bento_2x2.png?v=3",
+        "bento_strip": "https://omnisamp.github.io/omni-media/collages/omnicombatcore_bento_strip.png?v=3",
+        "webp": "https://omnisamp.github.io/omni-media/webp/omnicombatcore_showcase.webp?v=3",
+        "icon_png": "https://omnisamp.github.io/omni-media/icons/omnicombatcore.png?v=3",
+        "icon_svg": "https://omnisamp.github.io/omni-media/icons/omnicombatcore.svg?v=3",
+        "bento_6in1": "https://omnisamp.github.io/omni-media/collages/omnicombatcore_bento_6in1.png?v=3"
+      },
+      "gallery_cdn": {
+        "bento_6in1": "https://cdn.modrinth.com/data/PxbNnrDu/images/4a13939a276e28efcd8dfcda2201aad25c8dc471.png",
+        "showcase_webp": "https://cdn.modrinth.com/data/PxbNnrDu/images/a23b30e8b013437ea5a4722e2c9001d9496c3a0d.webp",
+        "bento_2x2": "https://cdn.modrinth.com/data/PxbNnrDu/images/7e0ebc0779f269bdcbd432f839a99dec3149acdd.png"
+      },
+      "video": {
+        "width": 1920,
+        "height": 1080,
+        "fps": 30.0,
+        "codec": "h264",
+        "audio_codec": "aac",
+        "duration_s": 394.367,
+        "size_bytes": 48997436,
+        "size_mib": 46.73,
+        "bgm_code": "vn_chill_01",
+        "bgm_file": "vn_chill_01_hanoi_autumn.wav",
+        "bgm_display": "Vn Chill 01 Hanoi Autumn (4-Track VN Chill Playlist)",
+        "bento_2x2_size": "725.5 KB",
+        "bento_strip_size": "642.0 KB",
+        "webp_size": "1.67 MB",
+        "icon_png_bytes": 2988,
+        "icon_svg_bytes": 28268,
+        "chapters": [
+          {
+            "id": "intro",
+            "feature_num": 0,
+            "title": "Intro & Plugin Overview",
+            "subtitle": "Combat Power, Elemental Affinities, Stances, Momentum & Hex Curses",
+            "start_s": 0.0,
+            "timestamp_mmss": "00:00"
+          },
+          {
+            "id": "feature_01",
+            "feature_num": 1,
+            "title": "Tactical Hub & Weighted Combat Power Jump",
+            "subtitle": "Compare unarmored baseline CP vs full enchanted armor and Crimson Reaver",
+            "start_s": 2.4,
+            "timestamp_mmss": "00:02"
+          },
+          {
+            "id": "feature_02",
+            "feature_num": 2,
+            "title": "Elemental Affinity Matrix (FIRE / WATER / EARTH)",
+            "subtitle": "Test 1.25x elemental matchups with FLAME, SPLASH, and EARTH bursts on Rival_Tester",
+            "start_s": 76.667,
+            "timestamp_mmss": "01:16"
+          },
+          {
+            "id": "feature_03",
+            "feature_num": 3,
+            "title": "Swappable Combat Stances (Berserker / Guardian / Tempest)",
+            "subtitle": "Swap tactical stances live with distinct attack, defense, and speed profiles",
+            "start_s": 146.4,
+            "timestamp_mmss": "02:26"
+          },
+          {
+            "id": "feature_04",
+            "feature_num": 4,
+            "title": "Momentum Combo Meter (Tier 1 -> Tier 5 HUD)",
+            "subtitle": "Chain strikes to climb Momentum Tier 1 through Tier 5 with live ActionBar HUD",
+            "start_s": 214.267,
+            "timestamp_mmss": "03:34"
+          },
+          {
+            "id": "feature_05",
+            "feature_num": 5,
+            "title": "Stacking Hex Curses & Cleanse Draught",
+            "subtitle": "Receive BLEED, WEAKEN, and MARK stacks from Rival_Tester and purge with Cleanse Draught",
+            "start_s": 274.067,
+            "timestamp_mmss": "04:34"
+          },
+          {
+            "id": "feature_06",
+            "feature_num": 6,
+            "title": "Killstreak Milestones, Anti-Farm & Admin Panel",
+            "subtitle": "Trigger 3-kill Blooded milestone, verify anti-farm guard, and tour /combat admin",
+            "start_s": 325.5,
+            "timestamp_mmss": "05:25"
+          }
+        ],
+        "embed_html": "<video controls preload=\"metadata\" width=\"100%\" poster=\"https://omnisamp.github.io/omni-media/collages/omnicombatcore_bento_6in1.png?v=3\">\n  <source src=\"https://omnisamp.github.io/omni-media/videos/omnicombatcore_showcase.mp4?v=3\" type=\"video/mp4\">\n</video>",
+        "pages_mp4_bytes": 48997436,
+        "pages_mp4_mib": 46.73,
+        "bento_6in1_size": "872.8 KB"
+      },
+      "youtube_kit": {
+        "title": "OmniCombatCore v1.0.0 Full Showcase - Affinities, Stances, Momentum & Hexes (Paper & Folia 1.21+)",
+        "description": "OmniCombatCore unites six modular RPG combat mechanics into one coordinated Paper and Folia 1.21+ engine. Reduce listener conflicts and unify combat placeholders across elemental affinities, swappable stances, combo momentum tiers, stacking hex curses, weighted Combat Power scoring, and killstreak milestones.\n\nSupported Platforms: Paper, Purpur, Folia | MC 1.21 - 26.1+\nModrinth Page: https://modrinth.com/plugin/omnicombatcore\nDirect Showcase Portal: https://omnisamp.github.io/omni-media/\nDiscord Support: https://discord.gg/WMFcNr23kJ\n\nChapters:\n00:00 Intro & Plugin Overview\n00:02 01 - Tactical Hub & Weighted Combat Power Jump\n01:16 02 - Elemental Affinity Matrix (FIRE / WATER / EARTH)\n02:26 03 - Swappable Combat Stances (Berserker / Guardian / Tempest)\n03:34 04 - Momentum Combo Meter (Tier 1 -> Tier 5 HUD)\n04:34 05 - Stacking Hex Curses & Cleanse Draught\n05:25 06 - Killstreak Milestones, Anti-Farm & Admin Panel\n\nBackground Music: Original 4-Track Vietnamese Chill Playlist (Hanoi Autumn, Da Lat Morning, Hoi An Lanterns, Nha Trang Breeze)\n",
+        "chapters": [
+          "00:00 Intro & Plugin Overview",
+          "00:02 01 - Tactical Hub & Weighted Combat Power Jump",
+          "01:16 02 - Elemental Affinity Matrix (FIRE / WATER / EARTH)",
+          "02:26 03 - Swappable Combat Stances (Berserker / Guardian / Tempest)",
+          "03:34 04 - Momentum Combo Meter (Tier 1 -> Tier 5 HUD)",
+          "04:34 05 - Stacking Hex Curses & Cleanse Draught",
+          "05:25 06 - Killstreak Milestones, Anti-Farm & Admin Panel"
+        ],
+        "tags": [
+          "minecraft rpg combat plugin",
+          "elemental affinity minecraft",
+          "combat stances paper",
+          "combo momentum hud",
+          "minecraft gear score plugin",
+          "pvp killstreak plugin",
+          "folia combat plugin",
+          "omnicombatcore",
+          "omnisamp"
+        ],
+        "tags_csv": "minecraft rpg combat plugin, elemental affinity minecraft, combat stances paper, combo momentum hud, minecraft gear score plugin, pvp killstreak plugin, folia combat plugin, omnicombatcore, omnisamp",
+        "bgm_track": "Vn Chill 01 Hanoi Autumn",
+        "bgm_file": "vn_chill_01_hanoi_autumn.wav",
+        "thumbnail_url": "https://omnisamp.github.io/omni-media/collages/omnicombatcore_bento_6in1.png?v=3"
+      }
+    },
+    {
+      "slug": "omniascension",
+      "name": "OmniAscension",
+      "version": "v1.0.0",
+      "group": "COMBINED_SUITE",
+      "group_label": "Bộ Ghép Mới - Draft",
+      "modrinth_status": "SUBMITTED",
+      "project_id": "jhnPqV4T",
+      "modrinth_slug": "omniascension",
+      "modrinth_url": "https://modrinth.com/plugin/omniascension",
+      "version_id": "GRNyYsd7",
+      "seo_title": "OmniAscension - Insignia, Blood Pacts, Relics & Loadouts",
+      "subtitle": "Insignia Emblems, Blood Pacts, Active Relics & 41-Slot Loadouts",
+      "summary_en": "Paper and Folia 1.21+ character progression suite combining milestone Insignia slots, risk-reward Blood Pacts, kill-charged Active Relics, Stat Tomes, and 41-slot Loadouts.",
+      "tagline_vi": "Hệ thống phát triển nhân vật RPG: huy hiệu, khế ước huyết, di vật kích hoạt, sách chỉ số và bộ trang bị nhanh.",
+      "loaders": [
+        "folia",
+        "paper",
+        "purpur",
+        "spigot"
+      ],
+      "folia_ready": true,
+      "mc_versions": "MC 1.21 - 26.1+",
+      "jar_file": "OmniAscension-1.0.0.jar",
+      "jar_path": "omnibundle_lab/combined/OmniAscension/build/libs/OmniAscension-1.0.0.jar",
+      "jar_bytes": 1971056,
+      "jar_size_label": "1.88 MB",
+      "audit_badge": "PASS --strict | 0 Errors | Folia Ready",
+      "merged_plugins": [
+        "OmniInsignia",
+        "OmniBloodPact",
+        "OmniRelic",
+        "OmniStatTome",
+        "OmniLoadouts"
+      ],
+      "commands": [
+        "/omniascension",
+        "/omniascension insignia",
+        "/omniascension pact",
+        "/omniascension loadouts",
+        "/omniascension admin"
+      ],
+      "target_keywords": [
+        "minecraft rpg progression plugin",
+        "mythiclib stat tomes plugin",
+        "minecraft active relics abilities",
+        "minecraft gear loadouts gui",
+        "folia rpg character build"
+      ],
+      "cadence_note": "Đã gửi duyệt mở công khai trên Modrinth (status=processing -> approved, không để Draft)",
+      "media_rel": {
+        "mp4": "videos/omniascension_showcase.mp4",
+        "bento_2x2": "collages/omniascension_bento_2x2.png",
+        "bento_strip": "collages/omniascension_bento_strip.png",
+        "webp": "webp/omniascension_showcase.webp",
+        "icon_png": "icons/omniascension.png",
+        "icon_svg": "icons/omniascension.svg",
+        "bento_6in1": "collages/omniascension_bento_6in1.png"
+      },
+      "media_public": {
+        "mp4": "https://omnisamp.github.io/omni-media/videos/omniascension_showcase.mp4?v=3",
+        "bento_2x2": "https://omnisamp.github.io/omni-media/collages/omniascension_bento_2x2.png?v=3",
+        "bento_strip": "https://omnisamp.github.io/omni-media/collages/omniascension_bento_strip.png?v=3",
+        "webp": "https://omnisamp.github.io/omni-media/webp/omniascension_showcase.webp?v=3",
+        "icon_png": "https://omnisamp.github.io/omni-media/icons/omniascension.png?v=3",
+        "icon_svg": "https://omnisamp.github.io/omni-media/icons/omniascension.svg?v=3",
+        "bento_6in1": "https://omnisamp.github.io/omni-media/collages/omniascension_bento_6in1.png?v=3"
+      },
+      "gallery_cdn": {
+        "bento_6in1": "https://cdn.modrinth.com/data/jhnPqV4T/images/9dcc58a2d2e0b870523f0b211719300860957715.png",
+        "showcase_webp": "https://cdn.modrinth.com/data/jhnPqV4T/images/7048e3c9e207144ce6365a7c0715089411d65352.webp",
+        "bento_2x2": "https://cdn.modrinth.com/data/jhnPqV4T/images/677540a6afefed29fef7bf66f76214ed6801bb78.png"
+      },
+      "video": {
+        "width": 1920,
+        "height": 1080,
+        "fps": 30.0,
+        "codec": "h264",
+        "audio_codec": "aac",
+        "duration_s": 427.067,
+        "size_bytes": 46864775,
+        "size_mib": 44.69,
+        "bgm_code": "vn_chill_02",
+        "bgm_file": "vn_chill_02_dalat_morning.wav",
+        "bgm_display": "Vn Chill 02 Dalat Morning (4-Track VN Chill Playlist)",
+        "bento_2x2_size": "682.4 KB",
+        "bento_strip_size": "430.5 KB",
+        "webp_size": "1.76 MB",
+        "icon_png_bytes": 2962,
+        "icon_svg_bytes": 25042,
+        "chapters": [
+          {
+            "id": "intro",
+            "feature_num": 0,
+            "title": "Intro & Plugin Overview",
+            "subtitle": "Insignia Emblems, Blood Pacts, Active Relics, Tomes & 41-Slot Loadouts",
+            "start_s": 0.0,
+            "timestamp_mmss": "00:00"
+          },
+          {
+            "id": "feature_01",
+            "feature_num": 1,
+            "title": "Build Hub & Milestone Insignia Emblems",
+            "subtitle": "Inspect all 5 character build systems and equip 3 passive Insignia emblems",
+            "start_s": 2.4,
+            "timestamp_mmss": "00:02"
+          },
+          {
+            "id": "feature_02",
+            "feature_num": 2,
+            "title": "Risk/Reward Blood Pacts & Lifesteal Combat",
+            "subtitle": "Sacrifice max HP for Reaper Vow melee damage and lifesteal, then revoke pact",
+            "start_s": 78.8,
+            "timestamp_mmss": "01:18"
+          },
+          {
+            "id": "feature_03",
+            "feature_num": 3,
+            "title": "Active Relics: Windstep Dash & Skyvault Leap",
+            "subtitle": "Inspect Relic Armory and activate Windstep Dash and Skyvault Leap mobility",
+            "start_s": 144.0,
+            "timestamp_mmss": "02:24"
+          },
+          {
+            "id": "feature_04",
+            "feature_num": 4,
+            "title": "Active Relics: Earthbreaker Slam & Lifebloom Heal",
+            "subtitle": "Trigger AoE Ground Slam shockwaves on mobs and cast Lifebloom Heal aura",
+            "start_s": 206.033,
+            "timestamp_mmss": "03:26"
+          },
+          {
+            "id": "feature_05",
+            "feature_num": 5,
+            "title": "Permanent Consumable Stat Tomes & Ledger",
+            "subtitle": "Consume Vitality, Might, Agility, and Fortitude tomes and verify ledger caps",
+            "start_s": 266.267,
+            "timestamp_mmss": "04:26"
+          },
+          {
+            "id": "feature_06",
+            "feature_num": 6,
+            "title": "Lossless 41-Slot Gear Loadouts & Admin Panel",
+            "subtitle": "Save Tank and Assassin MMOItems presets, 1-click hot-swap, and tour Admin GUI",
+            "start_s": 336.833,
+            "timestamp_mmss": "05:36"
+          }
+        ],
+        "embed_html": "<video controls preload=\"metadata\" width=\"100%\" poster=\"https://omnisamp.github.io/omni-media/collages/omniascension_bento_6in1.png?v=3\">\n  <source src=\"https://omnisamp.github.io/omni-media/videos/omniascension_showcase.mp4?v=3\" type=\"video/mp4\">\n</video>",
+        "pages_mp4_bytes": 46864775,
+        "pages_mp4_mib": 44.69,
+        "bento_6in1_size": "833.2 KB"
+      },
+      "youtube_kit": {
+        "title": "OmniAscension v1.0.0 Full Showcase - Insignia, Blood Pacts, Relics & Loadouts (Paper & Folia 1.21+)",
+        "description": "OmniAscension consolidates five character progression and build customization systems into one Paper and Folia 1.21+ plugin. Players equip milestone-earned Insignia emblems, accept high-risk Blood Pacts, trigger charge-based Active Relics, consume permanent Stat Tomes, and swap complete 41-slot gear loadouts with zero item loss.\n\nSupported Platforms: Paper, Purpur, Folia | MC 1.21 - 26.1+\nModrinth Page: https://modrinth.com/plugin/omniascension\nDirect Showcase Portal: https://omnisamp.github.io/omni-media/\nDiscord Support: https://discord.gg/WMFcNr23kJ\n\nChapters:\n00:00 Intro & Plugin Overview\n00:02 01 - Build Hub & Milestone Insignia Emblems\n01:18 02 - Risk/Reward Blood Pacts & Lifesteal Combat\n02:24 03 - Active Relics: Windstep Dash & Skyvault Leap\n03:26 04 - Active Relics: Earthbreaker Slam & Lifebloom Heal\n04:26 05 - Permanent Consumable Stat Tomes & Ledger\n05:36 06 - Lossless 41-Slot Gear Loadouts & Admin Panel\n\nBackground Music: Original 4-Track Vietnamese Chill Playlist (Hanoi Autumn, Da Lat Morning, Hoi An Lanterns, Nha Trang Breeze)\n",
+        "chapters": [
+          "00:00 Intro & Plugin Overview",
+          "00:02 01 - Build Hub & Milestone Insignia Emblems",
+          "01:18 02 - Risk/Reward Blood Pacts & Lifesteal Combat",
+          "02:24 03 - Active Relics: Windstep Dash & Skyvault Leap",
+          "03:26 04 - Active Relics: Earthbreaker Slam & Lifebloom Heal",
+          "04:26 05 - Permanent Consumable Stat Tomes & Ledger",
+          "05:36 06 - Lossless 41-Slot Gear Loadouts & Admin Panel"
+        ],
+        "tags": [
+          "minecraft rpg progression",
+          "minecraft loadouts plugin",
+          "minecraft active relics",
+          "minecraft stat tomes",
+          "blood pact rpg plugin",
+          "paper 1.21 rpg",
+          "folia plugin",
+          "omniascension",
+          "omnisamp"
+        ],
+        "tags_csv": "minecraft rpg progression, minecraft loadouts plugin, minecraft active relics, minecraft stat tomes, blood pact rpg plugin, paper 1.21 rpg, folia plugin, omniascension, omnisamp",
+        "bgm_track": "Vn Chill 02 Dalat Morning",
+        "bgm_file": "vn_chill_02_dalat_morning.wav",
+        "thumbnail_url": "https://omnisamp.github.io/omni-media/collages/omniascension_bento_6in1.png?v=3"
+      }
+    },
+    {
+      "slug": "omniwarfront",
+      "name": "OmniWarfront",
+      "version": "v1.0.0",
+      "group": "COMBINED_SUITE",
+      "group_label": "Bộ Ghép Mới - Draft",
+      "modrinth_status": "SUBMITTED",
+      "project_id": "OdrVrxtt",
+      "modrinth_slug": "omniwarfront",
+      "modrinth_url": "https://modrinth.com/plugin/omniwarfront",
+      "version_id": "NrsAaly1",
+      "seo_title": "OmniWarfront - Control Wards, Death Echo & PvP Aura",
+      "subtitle": "Control Wards, Death Echo Recovery & PvP Aura Progression",
+      "summary_en": "Open-world PvP and objective suite for Paper and Folia 1.21+: Display Entity Control Wards, Souls-like Death Echo recovery crystals, PvP Aura tiers, and Boss Contribution HUD.",
+      "tagline_vi": "Hệ thống tranh chấp PvP và chiến trường: trụ kiểm soát bản đồ, nhặt xác Souls, hệ thống Aura PvP và tích hợp đóng góp boss.",
+      "loaders": [
+        "folia",
+        "paper",
+        "purpur",
+        "spigot"
+      ],
+      "folia_ready": true,
+      "mc_versions": "MC 1.21 - 26.1+",
+      "jar_file": "OmniWarfront-1.0.0.jar",
+      "jar_path": "omnibundle_lab/combined/OmniWarfront/build/libs/OmniWarfront-1.0.0.jar",
+      "jar_bytes": 1971288,
+      "jar_size_label": "1.88 MB",
+      "audit_badge": "PASS --strict | 0 Errors | Folia Ready",
+      "merged_plugins": [
+        "OmniWard",
+        "OmniEcho",
+        "OmniAura",
+        "OmniBossContribution"
+      ],
+      "commands": [
+        "/omniwarfront",
+        "/omniwarfront ward",
+        "/omniwarfront echo",
+        "/omniwarfront aura",
+        "/omniwarfront admin"
+      ],
+      "target_keywords": [
+        "minecraft pvp map control plugin",
+        "souls corpse run minecraft paper",
+        "minecraft pvp aura lifesteal alternative",
+        "world boss damage contribution paper",
+        "folia pvp warfront events"
+      ],
+      "cadence_note": "Đã gửi duyệt mở công khai trên Modrinth (status=processing -> approved, không để Draft)",
+      "media_rel": {
+        "mp4": "videos/omniwarfront_showcase.mp4",
+        "bento_2x2": "collages/omniwarfront_bento_2x2.png",
+        "bento_strip": "collages/omniwarfront_bento_strip.png",
+        "webp": "webp/omniwarfront_showcase.webp",
+        "icon_png": "icons/omniwarfront.png",
+        "icon_svg": "icons/omniwarfront.svg",
+        "bento_6in1": "collages/omniwarfront_bento_6in1.png"
+      },
+      "media_public": {
+        "mp4": "https://omnisamp.github.io/omni-media/videos/omniwarfront_showcase.mp4?v=3",
+        "bento_2x2": "https://omnisamp.github.io/omni-media/collages/omniwarfront_bento_2x2.png?v=3",
+        "bento_strip": "https://omnisamp.github.io/omni-media/collages/omniwarfront_bento_strip.png?v=3",
+        "webp": "https://omnisamp.github.io/omni-media/webp/omniwarfront_showcase.webp?v=3",
+        "icon_png": "https://omnisamp.github.io/omni-media/icons/omniwarfront.png?v=3",
+        "icon_svg": "https://omnisamp.github.io/omni-media/icons/omniwarfront.svg?v=3",
+        "bento_6in1": "https://omnisamp.github.io/omni-media/collages/omniwarfront_bento_6in1.png?v=3"
+      },
+      "gallery_cdn": {
+        "bento_6in1": "https://cdn.modrinth.com/data/OdrVrxtt/images/54928b598776630ccfba532b3244005c8a37b7f3.png",
+        "showcase_webp": "https://cdn.modrinth.com/data/OdrVrxtt/images/3decf5fa8a7e3fe835353137b539f6c22c263668.webp",
+        "bento_2x2": "https://cdn.modrinth.com/data/OdrVrxtt/images/43ca85dce0201897a9887892ebaa7dae645d0083.png"
+      },
+      "video": {
+        "width": 1920,
+        "height": 1080,
+        "fps": 30.0,
+        "codec": "h264",
+        "audio_codec": "aac",
+        "duration_s": 357.5,
+        "size_bytes": 51778721,
+        "size_mib": 49.38,
+        "bgm_code": "vn_chill_01",
+        "bgm_file": "vn_chill_01_hanoi_autumn.wav",
+        "bgm_display": "Vn Chill 01 Hanoi Autumn (4-Track VN Chill Playlist)",
+        "bento_2x2_size": "510.6 KB",
+        "bento_strip_size": "627.7 KB",
+        "webp_size": "1.71 MB",
+        "icon_png_bytes": 2939,
+        "icon_svg_bytes": 26594,
+        "chapters": [
+          {
+            "id": "intro",
+            "feature_num": 0,
+            "title": "Intro & Plugin Overview",
+            "subtitle": "Control Wards, Death Echo Recovery, PvP Aura & Boss Contribution",
+            "start_s": 0.0,
+            "timestamp_mmss": "00:00"
+          },
+          {
+            "id": "feature_01",
+            "feature_num": 1,
+            "title": "Conquest Hub (/warfront) & PvP Aura Tiers",
+            "subtitle": "Tour Conquest Hub, Novice -> Sovereign Aura tiers, and Boss Contribution milestones",
+            "start_s": 2.4,
+            "timestamp_mmss": "00:02"
+          },
+          {
+            "id": "feature_02",
+            "feature_num": 2,
+            "title": "Planting Glowing Team Control Wards & Ally Buffs",
+            "subtitle": "Deploy a Control Ward crystal with floating TextDisplay status and ally aura buffs",
+            "start_s": 66.8,
+            "timestamp_mmss": "01:06"
+          },
+          {
+            "id": "feature_03",
+            "feature_num": 3,
+            "title": "Live Enemy Channel-Capture Contest (0% -> 100% FLIP)",
+            "subtitle": "Rival_Tester contests Control Ward, gets interrupted, then completes 100% FLIP",
+            "start_s": 119.967,
+            "timestamp_mmss": "01:59"
+          },
+          {
+            "id": "feature_04",
+            "feature_num": 4,
+            "title": "Souls-Like Death Echo Corpse-Run & Recovery",
+            "subtitle": "Glowing Death Echo crystal, rival grace protection, and owner XP recovery",
+            "start_s": 183.033,
+            "timestamp_mmss": "03:03"
+          },
+          {
+            "id": "feature_05",
+            "feature_num": 5,
+            "title": "Player World-Boss Contribution Leaderboard",
+            "subtitle": "Live % BossBar tracking SalyVn & Rival_Tester with tiered XP reward payouts",
+            "start_s": 238.7,
+            "timestamp_mmss": "03:58"
+          },
+          {
+            "id": "feature_06",
+            "feature_num": 6,
+            "title": "In-Game Warfront Admin Panel (/warfront admin)",
+            "subtitle": "Toggle modules, boost PvP Aura tiers live, spawn test events, and reload",
+            "start_s": 298.767,
+            "timestamp_mmss": "04:58"
+          }
+        ],
+        "embed_html": "<video controls preload=\"metadata\" width=\"100%\" poster=\"https://omnisamp.github.io/omni-media/collages/omniwarfront_bento_6in1.png?v=3\">\n  <source src=\"https://omnisamp.github.io/omni-media/videos/omniwarfront_showcase.mp4?v=3\" type=\"video/mp4\">\n</video>",
+        "pages_mp4_bytes": 51778721,
+        "pages_mp4_mib": 49.38,
+        "bento_6in1_size": "695.0 KB"
+      },
+      "youtube_kit": {
+        "title": "OmniWarfront v1.0.0 Full Showcase - Control Wards, Death Echo & PvP Aura (Paper & Folia 1.21+)",
+        "description": "OmniWarfront brings high-stakes open-world PvP objectives and survival loops to Paper and Folia 1.21+ servers. Plant team Control Wards rendered with BlockDisplay crystals, recover XP and items from glowing Death Echo markers, climb four PvP Aura tiers, and track boss damage contribution on live Adventure BossBars.\n\nSupported Platforms: Paper, Purpur, Folia | MC 1.21 - 26.1+\nModrinth Page: https://modrinth.com/plugin/omniwarfront\nDirect Showcase Portal: https://omnisamp.github.io/omni-media/\nDiscord Support: https://discord.gg/WMFcNr23kJ\n\nChapters:\n00:00 Intro & Plugin Overview\n00:02 01 - Conquest Hub (/warfront) & PvP Aura Tiers\n01:06 02 - Planting Glowing Team Control Wards & Ally Buffs\n01:59 03 - Live Enemy Channel-Capture Contest (0% -> 100% FLIP)\n03:03 04 - Souls-Like Death Echo Corpse-Run & Recovery\n03:58 05 - Player World-Boss Contribution Leaderboard\n04:58 06 - In-Game Warfront Admin Panel (/warfront admin)\n\nBackground Music: Original 4-Track Vietnamese Chill Playlist (Hanoi Autumn, Da Lat Morning, Hoi An Lanterns, Nha Trang Breeze)\n",
+        "chapters": [
+          "00:00 Intro & Plugin Overview",
+          "00:02 01 - Conquest Hub (/warfront) & PvP Aura Tiers",
+          "01:06 02 - Planting Glowing Team Control Wards & Ally Buffs",
+          "01:59 03 - Live Enemy Channel-Capture Contest (0% -> 100% FLIP)",
+          "03:03 04 - Souls-Like Death Echo Corpse-Run & Recovery",
+          "03:58 05 - Player World-Boss Contribution Leaderboard",
+          "04:58 06 - In-Game Warfront Admin Panel (/warfront admin)"
+        ],
+        "tags": [
+          "minecraft pvp plugin",
+          "minecraft control wards",
+          "souls death echo minecraft",
+          "pvp aura plugin",
+          "boss damage leaderboard",
+          "paper 1.21 pvp",
+          "folia pvp plugin",
+          "omniwarfront",
+          "omnisamp"
+        ],
+        "tags_csv": "minecraft pvp plugin, minecraft control wards, souls death echo minecraft, pvp aura plugin, boss damage leaderboard, paper 1.21 pvp, folia pvp plugin, omniwarfront, omnisamp",
+        "bgm_track": "Vn Chill 01 Hanoi Autumn",
+        "bgm_file": "vn_chill_01_hanoi_autumn.wav",
+        "thumbnail_url": "https://omnisamp.github.io/omni-media/collages/omniwarfront_bento_6in1.png?v=3"
+      }
+    },
+    {
+      "slug": "omnipet",
+      "name": "OmniPet",
+      "version": "v1.0.0",
+      "group": "STANDALONE_FLAGSHIP",
+      "group_label": "Flagship Độc Lập - Draft",
+      "modrinth_status": "SUBMITTED",
+      "project_id": "s54qsMPQ",
+      "modrinth_slug": "omnipet",
+      "modrinth_url": "https://modrinth.com/plugin/omnipet",
+      "version_id": "f6EzEYdr",
+      "seo_title": "OmniPet - RPG Companion Pets, Eggs & Admin Pet Studio",
+      "subtitle": "Companion Pet Vault, Egg Incubation & In-Game Pet Studio",
+      "summary_en": "Modular Paper 1.21+ RPG companion pet framework with in-game Admin Pet Studio, egg incubation, expandable active slots, progression skills, and optional ModelEngine support.",
+      "tagline_vi": "Hệ thống thú cưng RPG quy mô lớn (65k+ LOC) với Admin Pet Studio trong game, ấp trứng và hỗ trợ ModelEngine.",
+      "loaders": [
+        "paper",
+        "purpur",
+        "spigot"
+      ],
+      "folia_ready": false,
+      "mc_versions": "MC 1.21 - 26.1+",
+      "jar_file": "OmniPet-1.0.0.jar",
+      "jar_path": "omnibundle_lab/active/OmniPet/dist/OmniPet-1.0.0.jar",
+      "jar_bytes": 1712544,
+      "jar_size_label": "1.63 MB",
+      "audit_badge": "PASS --strict | 0 Errors | Paper 1.21+",
+      "merged_plugins": [],
+      "commands": [
+        "/pet",
+        "/petadmin"
+      ],
+      "target_keywords": [
+        "minecraft pet plugin",
+        "paper 1.21 rpg pets",
+        "modelengine companion pets",
+        "mmoitems pet stats",
+        "minecraft egg incubation plugin"
+      ],
+      "cadence_note": "Đã gửi duyệt mở công khai trên Modrinth (status=processing -> approved, không để Draft)",
+      "media_rel": {
+        "mp4": "videos/omnipet_showcase.mp4",
+        "bento_2x2": "collages/omnipet_bento_2x2.png",
+        "bento_strip": "collages/omnipet_bento_strip.png",
+        "webp": "webp/omnipet_showcase.webp",
+        "icon_png": "icons/omnipet.png",
+        "icon_svg": "icons/omnipet.svg",
+        "bento_6in1": "collages/omnipet_bento_6in1.png"
+      },
+      "media_public": {
+        "mp4": "https://omnisamp.github.io/omni-media/videos/omnipet_showcase.mp4?v=3",
+        "bento_2x2": "https://omnisamp.github.io/omni-media/collages/omnipet_bento_2x2.png?v=3",
+        "bento_strip": "https://omnisamp.github.io/omni-media/collages/omnipet_bento_strip.png?v=3",
+        "webp": "https://omnisamp.github.io/omni-media/webp/omnipet_showcase.webp?v=3",
+        "icon_png": "https://omnisamp.github.io/omni-media/icons/omnipet.png?v=3",
+        "icon_svg": "https://omnisamp.github.io/omni-media/icons/omnipet.svg?v=3",
+        "bento_6in1": "https://omnisamp.github.io/omni-media/collages/omnipet_bento_6in1.png?v=3"
+      },
+      "gallery_cdn": {
+        "bento_6in1": "https://cdn.modrinth.com/data/s54qsMPQ/images/e34e93be6c84e29871750b8ae2fdd8c8bdcdcd0a.png",
+        "showcase_webp": "https://cdn.modrinth.com/data/s54qsMPQ/images/9b0b8afc8d4c4b3128371952d7099612166ca46d.webp",
+        "bento_2x2": "https://cdn.modrinth.com/data/s54qsMPQ/images/d5110d735da5088e54479ce316fd3652c1607cf0.png"
+      },
+      "video": {
+        "width": 1920,
+        "height": 1080,
+        "fps": 30.0,
+        "codec": "h264",
+        "audio_codec": "aac",
+        "duration_s": 358.2,
+        "size_bytes": 82157649,
+        "size_mib": 78.35,
+        "bgm_code": "vn_chill_04",
+        "bgm_file": "vn_chill_04_nhatrang_breeze.wav",
+        "bgm_display": "Vn Chill 04 Nhatrang Breeze (4-Track VN Chill Playlist)",
+        "bento_2x2_size": "667.5 KB",
+        "bento_strip_size": "595.2 KB",
+        "webp_size": "1.77 MB",
+        "icon_png_bytes": 3164,
+        "icon_svg_bytes": 27841,
+        "chapters": [
+          {
+            "id": "intro",
+            "feature_num": 0,
+            "title": "Intro & Plugin Overview",
+            "subtitle": "Companion Pets, Egg Hatchery, Active Slots & In-Game Pet Studio",
+            "start_s": 0.0,
+            "timestamp_mmss": "00:00"
+          },
+          {
+            "id": "feature_01",
+            "feature_num": 1,
+            "title": "Companion Pet Hub (/pet) & Starter Profiles",
+            "subtitle": "Inspect Ember Fox, Frost Owl, and Moss Golem rarity, quality, and stat profiles",
+            "start_s": 2.4,
+            "timestamp_mmss": "00:02"
+          },
+          {
+            "id": "feature_02",
+            "feature_num": 2,
+            "title": "Egg Hatchery & Live Incubation Workflow",
+            "subtitle": "Incubate Ember Fox and Frost Owl eggs and hatch new companions into the Vault",
+            "start_s": 65.833,
+            "timestamp_mmss": "01:05"
+          },
+          {
+            "id": "feature_03",
+            "feature_num": 3,
+            "title": "Pet Vault Browser & Active Slot Equipping",
+            "subtitle": "Sort and filter hatched pets in the Vault and equip active companion slots",
+            "start_s": 127.367,
+            "timestamp_mmss": "02:07"
+          },
+          {
+            "id": "feature_04",
+            "feature_num": 4,
+            "title": "In-World Active Companion Showcase & Swapping",
+            "subtitle": "Active companions follow in-world with nameplates and live multi-slot swapping",
+            "start_s": 185.067,
+            "timestamp_mmss": "03:05"
+          },
+          {
+            "id": "feature_05",
+            "feature_num": 5,
+            "title": "In-Game Admin Pet Studio (/pet Studio)",
+            "subtitle": "Configure pet definitions, stats, behavior, visuals, and rarity bands in-game",
+            "start_s": 242.0,
+            "timestamp_mmss": "04:02"
+          },
+          {
+            "id": "feature_06",
+            "feature_num": 6,
+            "title": "Storage Diagnostics, Reload & /pet version",
+            "subtitle": "Inspect player pet storage telemetry, live reload definitions, and version status",
+            "start_s": 300.6,
+            "timestamp_mmss": "05:00"
+          }
+        ],
+        "embed_html": "<video controls preload=\"metadata\" width=\"100%\" poster=\"https://omnisamp.github.io/omni-media/collages/omnipet_bento_6in1.png?v=3\">\n  <source src=\"https://omnisamp.github.io/omni-media/videos/omnipet_showcase.mp4?v=3\" type=\"video/mp4\">\n</video>",
+        "pages_mp4_bytes": 82157649,
+        "pages_mp4_mib": 78.35,
+        "bento_6in1_size": "717.5 KB"
+      },
+      "youtube_kit": {
+        "title": "OmniPet v1.0.0 Full Showcase - RPG Companion Pets, Eggs & Admin Pet Studio (Paper & Folia 1.21+)",
+        "description": "OmniPet is a modular companion pet framework for Paper 1.21+ RPG servers. It ships ready out of the box with three starter pets (Ember Fox, Frost Owl, Moss Golem), four hatchable eggs, a built-in player-head companion renderer, an in-game Admin Pet Studio editor, transactional active-slot unlocks, and optional ModelEngine and MythicMobs hooks.\n\nSupported Platforms: Paper, Purpur, Spigot | MC 1.21 - 26.1+\nModrinth Page: https://modrinth.com/plugin/omnipet\nDirect Showcase Portal: https://omnisamp.github.io/omni-media/\nDiscord Support: https://discord.gg/WMFcNr23kJ\n\nChapters:\n00:00 Intro & Plugin Overview\n00:02 01 - Companion Pet Hub (/pet) & Starter Profiles\n01:05 02 - Egg Hatchery & Live Incubation Workflow\n02:07 03 - Pet Vault Browser & Active Slot Equipping\n03:05 04 - In-World Active Companion Showcase & Swapping\n04:02 05 - In-Game Admin Pet Studio (/pet Studio)\n05:00 06 - Storage Diagnostics, Reload & /pet version\n\nBackground Music: Original 4-Track Vietnamese Chill Playlist (Hanoi Autumn, Da Lat Morning, Hoi An Lanterns, Nha Trang Breeze)\n",
+        "chapters": [
+          "00:00 Intro & Plugin Overview",
+          "00:02 01 - Companion Pet Hub (/pet) & Starter Profiles",
+          "01:05 02 - Egg Hatchery & Live Incubation Workflow",
+          "02:07 03 - Pet Vault Browser & Active Slot Equipping",
+          "03:05 04 - In-World Active Companion Showcase & Swapping",
+          "04:02 05 - In-Game Admin Pet Studio (/pet Studio)",
+          "05:00 06 - Storage Diagnostics, Reload & /pet version"
+        ],
+        "tags": [
+          "minecraft pet plugin",
+          "paper 1.21 pets",
+          "rpg companion pets minecraft",
+          "minecraft egg incubation",
+          "modelengine pets",
+          "pet studio gui",
+          "omnipet",
+          "omnisamp",
+          "minecraft rpg server"
+        ],
+        "tags_csv": "minecraft pet plugin, paper 1.21 pets, rpg companion pets minecraft, minecraft egg incubation, modelengine pets, pet studio gui, omnipet, omnisamp, minecraft rpg server",
+        "bgm_track": "Vn Chill 04 Nhatrang Breeze",
+        "bgm_file": "vn_chill_04_nhatrang_breeze.wav",
+        "thumbnail_url": "https://omnisamp.github.io/omni-media/collages/omnipet_bento_6in1.png?v=3"
+      }
+    },
+    {
+      "slug": "omnicodex",
+      "name": "OmniCodex",
+      "version": "v1.0.0",
+      "group": "STANDALONE_FLAGSHIP",
+      "group_label": "Flagship Độc Lập - Draft",
+      "modrinth_status": "SUBMITTED",
+      "project_id": "NMxzag4I",
+      "modrinth_slug": "omnicodex",
+      "modrinth_url": "https://modrinth.com/plugin/omnicodex",
+      "version_id": "ex48giSo",
+      "seo_title": "OmniCodex - RPG Discovery Encyclopedia & Milestones",
+      "subtitle": "RPG Discovery Encyclopedia, Bundles, Milestones & Reward Inbox",
+      "summary_en": "SQLite-backed RPG collection codex for Paper and Folia 1.21+: track unique item, monster, and exploration discoveries with silhouette previews, bundles, milestones, and Reward Inbox.",
+      "tagline_vi": "Bách khoa sưu tập RPG dùng SQLite theo dõi khám phá vật phẩm/quái vật, bộ sưu tập, mốc thưởng và Reward Inbox.",
+      "loaders": [
+        "folia",
+        "paper",
+        "purpur",
+        "spigot"
+      ],
+      "folia_ready": true,
+      "mc_versions": "MC 1.21 - 26.1+",
+      "jar_file": "OmniCodex-1.0.0.jar",
+      "jar_path": "omnibundle_lab/active/OmniCodex/dist/OmniCodex-1.0.0.jar",
+      "jar_bytes": 2026993,
+      "jar_size_label": "1.93 MB",
+      "audit_badge": "PASS --strict | 0 Errors | Folia Ready",
+      "merged_plugins": [],
+      "commands": [
+        "/omnicodex",
+        "/omnicodex admin"
+      ],
+      "target_keywords": [
+        "minecraft collection plugin",
+        "rpg codex bestiary paper",
+        "mmoitems encyclopedia gui",
+        "mythicmobs discovery tracker",
+        "minecraft completionist milestones"
+      ],
+      "cadence_note": "Đã gửi duyệt mở công khai trên Modrinth (status=processing -> approved, không để Draft)",
+      "media_rel": {
+        "mp4": "videos/omnicodex_showcase.mp4",
+        "bento_2x2": "collages/omnicodex_bento_2x2.png",
+        "bento_strip": "collages/omnicodex_bento_strip.png",
+        "webp": "webp/omnicodex_showcase.webp",
+        "icon_png": "icons/omnicodex.png",
+        "icon_svg": "icons/omnicodex.svg",
+        "bento_6in1": "collages/omnicodex_bento_6in1.png"
+      },
+      "media_public": {
+        "mp4": "https://omnisamp.github.io/omni-media/videos/omnicodex_showcase.mp4?v=3",
+        "bento_2x2": "https://omnisamp.github.io/omni-media/collages/omnicodex_bento_2x2.png?v=3",
+        "bento_strip": "https://omnisamp.github.io/omni-media/collages/omnicodex_bento_strip.png?v=3",
+        "webp": "https://omnisamp.github.io/omni-media/webp/omnicodex_showcase.webp?v=3",
+        "icon_png": "https://omnisamp.github.io/omni-media/icons/omnicodex.png?v=3",
+        "icon_svg": "https://omnisamp.github.io/omni-media/icons/omnicodex.svg?v=3",
+        "bento_6in1": "https://omnisamp.github.io/omni-media/collages/omnicodex_bento_6in1.png?v=3"
+      },
+      "gallery_cdn": {
+        "bento_6in1": "https://cdn.modrinth.com/data/NMxzag4I/images/b8c3ec0fadbd87a17ea05a52d30705b31b030a40.png",
+        "showcase_webp": "https://cdn.modrinth.com/data/NMxzag4I/images/e33263cadd25018f9fc623977ec2686a4f4ee437.webp",
+        "bento_2x2": "https://cdn.modrinth.com/data/NMxzag4I/images/222b8c289e1593d9505f742239c4364395683aa4.png"
+      },
+      "video": {
+        "width": 1920,
+        "height": 1080,
+        "fps": 30.0,
+        "codec": "h264",
+        "audio_codec": "aac",
+        "duration_s": 322.933,
+        "size_bytes": 65585620,
+        "size_mib": 62.55,
+        "bgm_code": "vn_chill_03",
+        "bgm_file": "vn_chill_03_hoian_lanterns.wav",
+        "bgm_display": "Vn Chill 03 Hoian Lanterns (4-Track VN Chill Playlist)",
+        "bento_2x2_size": "777.9 KB",
+        "bento_strip_size": "402.4 KB",
+        "webp_size": "1.64 MB",
+        "icon_png_bytes": 2908,
+        "icon_svg_bytes": 25818,
+        "chapters": [
+          {
+            "id": "intro",
+            "feature_num": 0,
+            "title": "Intro & Plugin Overview",
+            "subtitle": "RPG Discovery Encyclopedia, Bundles, Milestones & Reward Inbox",
+            "start_s": 0.0,
+            "timestamp_mmss": "00:00"
+          },
+          {
+            "id": "feature_01",
+            "feature_num": 1,
+            "title": "RPG Discovery Encyclopedia Hub (/omnicodex)",
+            "subtitle": "Explore Monsters, Weapons & Relics, and Exploration silhouette catalogs",
+            "start_s": 2.4,
+            "timestamp_mmss": "00:02"
+          },
+          {
+            "id": "feature_02",
+            "feature_num": 2,
+            "title": "Live Monster & MythicMobs Bestiary Discovery",
+            "subtitle": "Slay vanilla & MythicMobs targets in-world for real-time Bestiary unlocks",
+            "start_s": 59.9,
+            "timestamp_mmss": "00:59"
+          },
+          {
+            "id": "feature_03",
+            "feature_num": 3,
+            "title": "Weapons, Relics & MMOItems Discovery Pages",
+            "subtitle": "Obtain vanilla relics and MMOItems gear to unlock Weapons & Relics lore entries",
+            "start_s": 93.567,
+            "timestamp_mmss": "01:33"
+          },
+          {
+            "id": "feature_04",
+            "feature_num": 4,
+            "title": "Collection Bundles & Threshold Rewards",
+            "subtitle": "Inspect Bestiary Vanguard, Armory of Relics, and Explorer's Atlas bundles",
+            "start_s": 151.067,
+            "timestamp_mmss": "02:31"
+          },
+          {
+            "id": "feature_05",
+            "feature_num": 5,
+            "title": "Global Milestones & Reward Inbox Claiming",
+            "subtitle": "Review Novice -> Grand Chronicler milestones and claim unlocked Reward Inbox payouts",
+            "start_s": 206.833,
+            "timestamp_mmss": "03:26"
+          },
+          {
+            "id": "feature_06",
+            "feature_num": 6,
+            "title": "In-Game Admin Codex Panel & Config Validator",
+            "subtitle": "Unlock sample entries, audit player discovery telemetry, and validate catalog YAML",
+            "start_s": 263.8,
+            "timestamp_mmss": "04:23"
+          }
+        ],
+        "embed_html": "<video controls preload=\"metadata\" width=\"100%\" poster=\"https://omnisamp.github.io/omni-media/collages/omnicodex_bento_6in1.png?v=3\">\n  <source src=\"https://omnisamp.github.io/omni-media/videos/omnicodex_showcase.mp4?v=3\" type=\"video/mp4\">\n</video>",
+        "pages_mp4_bytes": 65585620,
+        "pages_mp4_mib": 62.55,
+        "bento_6in1_size": "561.6 KB"
+      },
+      "youtube_kit": {
+        "title": "OmniCodex v1.0.0 Full Showcase - RPG Discovery Encyclopedia & Milestones (Paper & Folia 1.21+)",
+        "description": "OmniCodex is a SQLite-backed RPG collection and discovery encyclopedia for Paper, Purpur, and Folia 1.21+ servers. Players unlock unique monster, weapon, relic, and exploration entries once per identity, complete thematic collection bundles and milestones, and claim payouts from an in-game Reward Inbox.\n\nSupported Platforms: Paper, Purpur, Folia | MC 1.21 - 26.1+\nModrinth Page: https://modrinth.com/plugin/omnicodex\nDirect Showcase Portal: https://omnisamp.github.io/omni-media/\nDiscord Support: https://discord.gg/WMFcNr23kJ\n\nChapters:\n00:00 Intro & Plugin Overview\n00:02 01 - RPG Discovery Encyclopedia Hub (/omnicodex)\n00:59 02 - Live Monster & MythicMobs Bestiary Discovery\n01:33 03 - Weapons, Relics & MMOItems Discovery Pages\n02:31 04 - Collection Bundles & Threshold Rewards\n03:26 05 - Global Milestones & Reward Inbox Claiming\n04:23 06 - In-Game Admin Codex Panel & Config Validator\n\nBackground Music: Original 4-Track Vietnamese Chill Playlist (Hanoi Autumn, Da Lat Morning, Hoi An Lanterns, Nha Trang Breeze)\n",
+        "chapters": [
+          "00:00 Intro & Plugin Overview",
+          "00:02 01 - RPG Discovery Encyclopedia Hub (/omnicodex)",
+          "00:59 02 - Live Monster & MythicMobs Bestiary Discovery",
+          "01:33 03 - Weapons, Relics & MMOItems Discovery Pages",
+          "02:31 04 - Collection Bundles & Threshold Rewards",
+          "03:26 05 - Global Milestones & Reward Inbox Claiming",
+          "04:23 06 - In-Game Admin Codex Panel & Config Validator"
+        ],
+        "tags": [
+          "minecraft codex plugin",
+          "minecraft bestiary plugin",
+          "rpg collection encyclopedia",
+          "mmoitems discovery tracker",
+          "mythicmobs bestiary",
+          "paper 1.21 rpg",
+          "folia plugin",
+          "omnicodex",
+          "omnisamp"
+        ],
+        "tags_csv": "minecraft codex plugin, minecraft bestiary plugin, rpg collection encyclopedia, mmoitems discovery tracker, mythicmobs bestiary, paper 1.21 rpg, folia plugin, omnicodex, omnisamp",
+        "bgm_track": "Vn Chill 03 Hoian Lanterns",
+        "bgm_file": "vn_chill_03_hoian_lanterns.wav",
+        "thumbnail_url": "https://omnisamp.github.io/omni-media/collages/omnicodex_bento_6in1.png?v=3"
+      }
+    },
+    {
+      "slug": "omnianimation",
+      "name": "OmniAnimation",
+      "version": "v1.0.0",
+      "group": "STANDALONE_FLAGSHIP",
+      "group_label": "Flagship Độc Lập - Draft",
+      "modrinth_status": "SUBMITTED",
+      "project_id": "VTJ4nUSA",
+      "modrinth_slug": "omnianimation",
+      "modrinth_url": "https://modrinth.com/plugin/omnianimation",
+      "version_id": "Wceo8jz9",
+      "seo_title": "OmniAnimation - 3D Weapon Slash Combos & ModelEngine",
+      "subtitle": "3D Particle Weapon Slash Combos & ModelEngine R4 Rigs",
+      "summary_en": "Paper and Folia 1.21+ weapon combo animation plugin with built-in 3D particle slash arcs, directional swing audio, ActionBar combo HUD, and optional ModelEngine R4 arm rigs.",
+      "tagline_vi": "Hoạt ảnh combo chém vũ khí 3D bằng particle arc, âm thanh theo hướng và tùy chọn rig tay ModelEngine R4.",
+      "loaders": [
+        "folia",
+        "paper",
+        "purpur",
+        "spigot"
+      ],
+      "folia_ready": true,
+      "mc_versions": "MC 1.21 - 26.1+",
+      "jar_file": "OmniAnimation-1.0.0.jar",
+      "jar_path": "omnibundle_lab/active/OmniAnimation/dist/OmniAnimation-1.0.0.jar",
+      "jar_bytes": 1959380,
+      "jar_size_label": "1.87 MB",
+      "audit_badge": "PASS --strict | 0 Errors | Folia Ready",
+      "merged_plugins": [],
+      "commands": [
+        "/omnianim",
+        "/omnianim admin"
+      ],
+      "target_keywords": [
+        "minecraft weapon animation plugin",
+        "modelengine weapon combo",
+        "paper 1.21 combat animations",
+        "rpg slash combo plugin",
+        "player skin arms modelengine"
+      ],
+      "cadence_note": "Đã gửi duyệt mở công khai trên Modrinth (status=processing -> approved, không để Draft)",
+      "media_rel": {
+        "mp4": "videos/omnianimation_showcase.mp4",
+        "bento_2x2": "collages/omnianimation_bento_2x2.png",
+        "bento_strip": "collages/omnianimation_bento_strip.png",
+        "webp": "webp/omnianimation_showcase.webp",
+        "icon_png": "icons/omnianimation.png",
+        "icon_svg": "icons/omnianimation.svg",
+        "bento_6in1": "collages/omnianimation_bento_6in1.png"
+      },
+      "media_public": {
+        "mp4": "https://omnisamp.github.io/omni-media/videos/omnianimation_showcase.mp4?v=3",
+        "bento_2x2": "https://omnisamp.github.io/omni-media/collages/omnianimation_bento_2x2.png?v=3",
+        "bento_strip": "https://omnisamp.github.io/omni-media/collages/omnianimation_bento_strip.png?v=3",
+        "webp": "https://omnisamp.github.io/omni-media/webp/omnianimation_showcase.webp?v=3",
+        "icon_png": "https://omnisamp.github.io/omni-media/icons/omnianimation.png?v=3",
+        "icon_svg": "https://omnisamp.github.io/omni-media/icons/omnianimation.svg?v=3",
+        "bento_6in1": "https://omnisamp.github.io/omni-media/collages/omnianimation_bento_6in1.png?v=3"
+      },
+      "gallery_cdn": {
+        "bento_6in1": "https://cdn.modrinth.com/data/VTJ4nUSA/images/59373bef0d20df9eef7ea9cea81eeb9f8c3b7dab.png",
+        "showcase_webp": "https://cdn.modrinth.com/data/VTJ4nUSA/images/5a57c2940cc2b3756029a659fbefe1c1666dafe8.webp",
+        "bento_2x2": "https://cdn.modrinth.com/data/VTJ4nUSA/images/ad9f6fd107fcfc6d3b582bc9263d6cc513cc441d.png"
+      },
+      "video": {
+        "width": 1920,
+        "height": 1080,
+        "fps": 30.0,
+        "codec": "h264",
+        "audio_codec": "aac",
+        "duration_s": 352.1,
+        "size_bytes": 50905469,
+        "size_mib": 48.55,
+        "bgm_code": "vn_chill_04",
+        "bgm_file": "vn_chill_04_nhatrang_breeze.wav",
+        "bgm_display": "Vn Chill 04 Nhatrang Breeze (4-Track VN Chill Playlist)",
+        "bento_2x2_size": "725.6 KB",
+        "bento_strip_size": "446.1 KB",
+        "webp_size": "1.70 MB",
+        "icon_png_bytes": 3452,
+        "icon_svg_bytes": 29870,
+        "chapters": [
+          {
+            "id": "intro",
+            "feature_num": 0,
+            "title": "Intro & Plugin Overview",
+            "subtitle": "5 Weapon Combo Categories, 3D Particle Slash Arcs & MMOItems Binding",
+            "start_s": 0.0,
+            "timestamp_mmss": "00:00"
+          },
+          {
+            "id": "feature_01",
+            "feature_num": 1,
+            "title": "Weapon Style Browser (/omnianim gui) - 5 Styles",
+            "subtitle": "Inspect Greatsword, Katana, Scythe, Spear, and Dual Daggers combo configs",
+            "start_s": 2.4,
+            "timestamp_mmss": "00:02"
+          },
+          {
+            "id": "feature_02",
+            "feature_num": 2,
+            "title": "Katana Rapid 3-Hit Combo & Crescent Finisher",
+            "subtitle": "Execute 1/3 -> 2/3 -> 3/3 Katana crescent slash arcs and Special Strike",
+            "start_s": 58.333,
+            "timestamp_mmss": "00:58"
+          },
+          {
+            "id": "feature_03",
+            "feature_num": 3,
+            "title": "Heavy Greatsword Cleave & Scythe Reaping Arcs",
+            "subtitle": "Compare amber Greatsword shockwave cleaves and 180-degree purple Scythe sweeps",
+            "start_s": 116.1,
+            "timestamp_mmss": "01:56"
+          },
+          {
+            "id": "feature_04",
+            "feature_num": 4,
+            "title": "Spear Precision Thrusts & Dual Daggers Flurry",
+            "subtitle": "Long-reach Spear spiral lance bursts and rapid emerald Dual Daggers X-slashes",
+            "start_s": 176.9,
+            "timestamp_mmss": "02:56"
+          },
+          {
+            "id": "feature_05",
+            "feature_num": 5,
+            "title": "Automatic MMOItems Weapon Binding",
+            "subtitle": "Equip stock MMOItems Katana & Sword for instant combo binding without skill files",
+            "start_s": 235.267,
+            "timestamp_mmss": "03:55"
+          },
+          {
+            "id": "feature_06",
+            "feature_num": 6,
+            "title": "In-Game Admin Animation Controls (/omnianim admin)",
+            "subtitle": "Toggle weapon categories, particle fallback, combat mode, damage scaling, and reload",
+            "start_s": 292.933,
+            "timestamp_mmss": "04:52"
+          }
+        ],
+        "embed_html": "<video controls preload=\"metadata\" width=\"100%\" poster=\"https://omnisamp.github.io/omni-media/collages/omnianimation_bento_6in1.png?v=3\">\n  <source src=\"https://omnisamp.github.io/omni-media/videos/omnianimation_showcase.mp4?v=3\" type=\"video/mp4\">\n</video>",
+        "pages_mp4_bytes": 50905469,
+        "pages_mp4_mib": 48.55,
+        "bento_6in1_size": "416.4 KB"
+      },
+      "youtube_kit": {
+        "title": "OmniAnimation v1.0.0 Full Showcase - 3D Weapon Slash Combos & ModelEngine (Paper & Folia 1.21+)",
+        "description": "OmniAnimation brings multi-hit RPG weapon combo animations to Paper, Purpur, and Folia 1.21+ servers with zero required dependencies. Out of the box, five weapon categories (Greatsword, Katana, Scythe, Spear, Dual Daggers) render 3D world-space particle slash arcs, directional swing sounds, and ActionBar combo counters, with optional ModelEngine R4 player-skin arm rig integration.\n\nSupported Platforms: Paper, Purpur, Folia | MC 1.21 - 26.1+\nModrinth Page: https://modrinth.com/plugin/omnianimation\nDirect Showcase Portal: https://omnisamp.github.io/omni-media/\nDiscord Support: https://discord.gg/WMFcNr23kJ\n\nChapters:\n00:00 Intro & Plugin Overview\n00:02 01 - Weapon Style Browser (/omnianim gui) - 5 Styles\n00:58 02 - Katana Rapid 3-Hit Combo & Crescent Finisher\n01:56 03 - Heavy Greatsword Cleave & Scythe Reaping Arcs\n02:56 04 - Spear Precision Thrusts & Dual Daggers Flurry\n03:55 05 - Automatic MMOItems Weapon Binding\n04:52 06 - In-Game Admin Animation Controls (/omnianim admin)\n\nBackground Music: Original 4-Track Vietnamese Chill Playlist (Hanoi Autumn, Da Lat Morning, Hoi An Lanterns, Nha Trang Breeze)\n",
+        "chapters": [
+          "00:00 Intro & Plugin Overview",
+          "00:02 01 - Weapon Style Browser (/omnianim gui) - 5 Styles",
+          "00:58 02 - Katana Rapid 3-Hit Combo & Crescent Finisher",
+          "01:56 03 - Heavy Greatsword Cleave & Scythe Reaping Arcs",
+          "02:56 04 - Spear Precision Thrusts & Dual Daggers Flurry",
+          "03:55 05 - Automatic MMOItems Weapon Binding",
+          "04:52 06 - In-Game Admin Animation Controls (/omnianim admin)"
+        ],
+        "tags": [
+          "minecraft weapon animation plugin",
+          "3d slash combo minecraft",
+          "modelengine weapon rig",
+          "paper 1.21 combat animation",
+          "rpg weapon combos",
+          "folia plugin",
+          "omnianimation",
+          "omnisamp"
+        ],
+        "tags_csv": "minecraft weapon animation plugin, 3d slash combo minecraft, modelengine weapon rig, paper 1.21 combat animation, rpg weapon combos, folia plugin, omnianimation, omnisamp",
+        "bgm_track": "Vn Chill 04 Nhatrang Breeze",
+        "bgm_file": "vn_chill_04_nhatrang_breeze.wav",
+        "thumbnail_url": "https://omnisamp.github.io/omni-media/collages/omnianimation_bento_6in1.png?v=3"
+      }
+    },
+    {
+      "slug": "omnibounties",
+      "name": "OmniBounties",
+      "version": "v1.0.0",
+      "group": "STANDALONE_FLAGSHIP",
+      "group_label": "Flagship Độc Lập - Draft",
+      "modrinth_status": "SUBMITTED",
+      "project_id": "NI7eQ4cg",
+      "modrinth_slug": "omnibounties",
+      "modrinth_url": "https://modrinth.com/plugin/omnibounties",
+      "version_id": "aDqcczyC",
+      "seo_title": "OmniBounties - Daily & Weekly RPG Hunt Contracts",
+      "subtitle": "Rotating Daily & Weekly RPG Contracts with One-Click Claims",
+      "summary_en": "Folia-safe daily and weekly RPG bounty board for Paper 1.21+: weighted mob, MythicMobs, PvP, mining, fishing, and crafting contracts with GUI board and 1-click reward claims.",
+      "tagline_vi": "Bảng hợp đồng săn thưởng Daily & Weekly xoay vòng trên Paper/Folia với nhận thưởng 1-click và hỗ trợ MythicMobs.",
+      "loaders": [
+        "folia",
+        "paper",
+        "purpur",
+        "spigot"
+      ],
+      "folia_ready": true,
+      "mc_versions": "MC 1.21 - 26.1+",
+      "jar_file": "OmniBounties-1.0.0.jar",
+      "jar_path": "omnibundle_lab/active/OmniBounties/dist/OmniBounties-1.0.0.jar",
+      "jar_bytes": 1914279,
+      "jar_size_label": "1.83 MB",
+      "audit_badge": "PASS --strict | 0 Errors | Folia Ready",
+      "merged_plugins": [],
+      "commands": [
+        "/bounty",
+        "/bounty admin"
+      ],
+      "target_keywords": [
+        "minecraft bounty plugin",
+        "daily weekly quests paper 1.21",
+        "mythicmobs hunt contracts",
+        "folia rpg quests gui",
+        "minecraft rotating contracts"
+      ],
+      "cadence_note": "Đã gửi duyệt mở công khai trên Modrinth (status=processing -> approved, không để Draft)",
+      "media_rel": {
+        "mp4": "videos/omnibounties_showcase.mp4",
+        "bento_2x2": "collages/omnibounties_bento_2x2.png",
+        "bento_strip": "collages/omnibounties_bento_strip.png",
+        "webp": "webp/omnibounties_showcase.webp",
+        "icon_png": "icons/omnibounties.png",
+        "icon_svg": "icons/omnibounties.svg",
+        "bento_6in1": "collages/omnibounties_bento_6in1.png"
+      },
+      "media_public": {
+        "mp4": "https://omnisamp.github.io/omni-media/videos/omnibounties_showcase.mp4?v=3",
+        "bento_2x2": "https://omnisamp.github.io/omni-media/collages/omnibounties_bento_2x2.png?v=3",
+        "bento_strip": "https://omnisamp.github.io/omni-media/collages/omnibounties_bento_strip.png?v=3",
+        "webp": "https://omnisamp.github.io/omni-media/webp/omnibounties_showcase.webp?v=3",
+        "icon_png": "https://omnisamp.github.io/omni-media/icons/omnibounties.png?v=3",
+        "icon_svg": "https://omnisamp.github.io/omni-media/icons/omnibounties.svg?v=3",
+        "bento_6in1": "https://omnisamp.github.io/omni-media/collages/omnibounties_bento_6in1.png?v=3"
+      },
+      "gallery_cdn": {
+        "bento_6in1": "https://cdn.modrinth.com/data/NI7eQ4cg/images/7e78edee1ccb9c98bdd5941feca193dd61dd6dd8.png",
+        "showcase_webp": "https://cdn.modrinth.com/data/NI7eQ4cg/images/cb24020540f3ed81536e98de7ab19fc2388bbbf6.webp",
+        "bento_2x2": "https://cdn.modrinth.com/data/NI7eQ4cg/images/c2a0e7e6dbf1a0e3be9cc188612702e2648035bf.png"
+      },
+      "video": {
+        "width": 1920,
+        "height": 1080,
+        "fps": 30.0,
+        "codec": "h264",
+        "audio_codec": "aac",
+        "duration_s": 343.733,
+        "size_bytes": 79389318,
+        "size_mib": 75.71,
+        "bgm_code": "vn_chill_01",
+        "bgm_file": "vn_chill_01_hanoi_autumn.wav",
+        "bgm_display": "Vn Chill 01 Hanoi Autumn (4-Track VN Chill Playlist)",
+        "bento_2x2_size": "822.2 KB",
+        "bento_strip_size": "695.0 KB",
+        "webp_size": "1.67 MB",
+        "icon_png_bytes": 2746,
+        "icon_svg_bytes": 23660,
+        "chapters": [
+          {
+            "id": "intro",
+            "feature_num": 0,
+            "title": "Intro & Plugin Overview",
+            "subtitle": "Rotating Daily & Weekly RPG Hunt, Gather & Craft Contracts",
+            "start_s": 0.0,
+            "timestamp_mmss": "00:00"
+          },
+          {
+            "id": "feature_01",
+            "feature_num": 1,
+            "title": "Rotating Daily & Weekly Contract Board (/bounty)",
+            "subtitle": "Tour all 6 objective types, rarity weights, reset timers, and Vault/XP rewards",
+            "start_s": 2.4,
+            "timestamp_mmss": "00:02"
+          },
+          {
+            "id": "feature_02",
+            "feature_num": 2,
+            "title": "Live Mob & MythicMobs Hunt Progression",
+            "subtitle": "Defeat arena mobs & MythicMobs in-world and watch live ASCII progress bars climb",
+            "start_s": 59.1,
+            "timestamp_mmss": "00:59"
+          },
+          {
+            "id": "feature_03",
+            "feature_num": 3,
+            "title": "Mining & Crafting Gathering Progression",
+            "subtitle": "Mine placed ore veins and craft oak planks to advance non-combat contracts live",
+            "start_s": 114.6,
+            "timestamp_mmss": "01:54"
+          },
+          {
+            "id": "feature_04",
+            "feature_num": 4,
+            "title": "Single-Click & Claim-All Reward Payouts",
+            "subtitle": "Claim completed Daily & Weekly contracts individually or all at once with instant XP/Vault payouts",
+            "start_s": 172.567,
+            "timestamp_mmss": "02:52"
+          },
+          {
+            "id": "feature_05",
+            "feature_num": 5,
+            "title": "Admin Pool Rotation & Live Testing Panel",
+            "subtitle": "Force-rotate Daily & Weekly pools, run Complete & Claim tests, and inspect status",
+            "start_s": 229.667,
+            "timestamp_mmss": "03:49"
+          },
+          {
+            "id": "feature_06",
+            "feature_num": 6,
+            "title": "Per-Player Persistence, Reload & /bounty version",
+            "subtitle": "Reload config live, verify Folia-safe persistence, and inspect Vault hook telemetry",
+            "start_s": 286.6,
+            "timestamp_mmss": "04:46"
+          }
+        ],
+        "embed_html": "<video controls preload=\"metadata\" width=\"100%\" poster=\"https://omnisamp.github.io/omni-media/collages/omnibounties_bento_6in1.png?v=3\">\n  <source src=\"https://omnisamp.github.io/omni-media/videos/omnibounties_showcase.mp4?v=3\" type=\"video/mp4\">\n</video>",
+        "pages_mp4_bytes": 79389318,
+        "pages_mp4_mib": 75.71,
+        "bento_6in1_size": "914.3 KB"
+      },
+      "youtube_kit": {
+        "title": "OmniBounties v1.0.0 Full Showcase - Daily & Weekly RPG Hunt Contracts (Paper & Folia 1.21+)",
+        "description": "OmniBounties adds rotating daily and weekly hunt, gathering, fishing, and crafting contracts to Paper, Purpur, and Folia 1.21+ servers. Players open a config-driven Contract Board GUI with live reset timers and ASCII progress bars, then claim currency, XP, and command rewards in one click.\n\nSupported Platforms: Paper, Purpur, Folia | MC 1.21 - 26.1+\nModrinth Page: https://modrinth.com/plugin/omnibounties\nDirect Showcase Portal: https://omnisamp.github.io/omni-media/\nDiscord Support: https://discord.gg/WMFcNr23kJ\n\nChapters:\n00:00 Intro & Plugin Overview\n00:02 01 - Rotating Daily & Weekly Contract Board (/bounty)\n00:59 02 - Live Mob & MythicMobs Hunt Progression\n01:54 03 - Mining & Crafting Gathering Progression\n02:52 04 - Single-Click & Claim-All Reward Payouts\n03:49 05 - Admin Pool Rotation & Live Testing Panel\n04:46 06 - Per-Player Persistence, Reload & /bounty version\n\nBackground Music: Original 4-Track Vietnamese Chill Playlist (Hanoi Autumn, Da Lat Morning, Hoi An Lanterns, Nha Trang Breeze)\n",
+        "chapters": [
+          "00:00 Intro & Plugin Overview",
+          "00:02 01 - Rotating Daily & Weekly Contract Board (/bounty)",
+          "00:59 02 - Live Mob & MythicMobs Hunt Progression",
+          "01:54 03 - Mining & Crafting Gathering Progression",
+          "02:52 04 - Single-Click & Claim-All Reward Payouts",
+          "03:49 05 - Admin Pool Rotation & Live Testing Panel",
+          "04:46 06 - Per-Player Persistence, Reload & /bounty version"
+        ],
+        "tags": [
+          "minecraft bounty plugin",
+          "daily weekly quests minecraft",
+          "paper 1.21 contracts",
+          "folia quests plugin",
+          "mythicmobs bounties",
+          "rpg hunt contracts",
+          "omnibounties",
+          "omnisamp"
+        ],
+        "tags_csv": "minecraft bounty plugin, daily weekly quests minecraft, paper 1.21 contracts, folia quests plugin, mythicmobs bounties, rpg hunt contracts, omnibounties, omnisamp",
+        "bgm_track": "Vn Chill 01 Hanoi Autumn",
+        "bgm_file": "vn_chill_01_hanoi_autumn.wav",
+        "thumbnail_url": "https://omnisamp.github.io/omni-media/collages/omnibounties_bento_6in1.png?v=3"
+      }
+    }
+  ],
+  "seo_benchmark": [
+    {
+      "query": "omnicraft",
+      "target_plugin": "OmniCraft",
+      "before_total": 1,
+      "after_total": 1,
+      "rank_before": 1,
+      "rank_after": 1,
+      "delta": "0 (#1)",
+      "improved": false,
+      "is_top1": true
+    },
+    {
+      "query": "omicraft",
+      "target_plugin": "OmniCraft",
+      "before_total": 1,
+      "after_total": 1,
+      "rank_before": 1,
+      "rank_after": 1,
+      "delta": "0 (#1)",
+      "improved": false,
+      "is_top1": true
+    },
+    {
+      "query": "custom crafting",
+      "target_plugin": "OmniCraft",
+      "before_total": 54,
+      "after_total": 55,
+      "rank_before": null,
+      "rank_after": 3,
+      "delta": "NEW -> #3",
+      "improved": true,
+      "is_top1": false
+    },
+    {
+      "query": "rpg crafting",
+      "target_plugin": "OmniCraft",
+      "before_total": null,
+      "after_total": 2,
+      "rank_before": null,
+      "rank_after": 1,
+      "delta": "NEW -> #1",
+      "improved": true,
+      "is_top1": true
+    },
+    {
+      "query": "recipe gui",
+      "target_plugin": "OmniCraft",
+      "before_total": null,
+      "after_total": 11,
+      "rank_before": null,
+      "rank_after": 1,
+      "delta": "NEW -> #1",
+      "improved": true,
+      "is_top1": true
+    },
+    {
+      "query": "crafting station",
+      "target_plugin": "OmniCraft",
+      "before_total": 4,
+      "after_total": 4,
+      "rank_before": 2,
+      "rank_after": 2,
+      "delta": "0 (#2)",
+      "improved": false,
+      "is_top1": false
+    },
+    {
+      "query": "mmoitems",
+      "target_plugin": "OmniCraft",
+      "before_total": 10,
+      "after_total": 10,
+      "rank_before": 6,
+      "rank_after": 6,
+      "delta": "0 (#6)",
+      "improved": false,
+      "is_top1": false
+    },
+    {
+      "query": "slspawner",
+      "target_plugin": "SLBossSpawner",
+      "before_total": 1,
+      "after_total": 1,
+      "rank_before": 1,
+      "rank_after": 1,
+      "delta": "0 (#1)",
+      "improved": false,
+      "is_top1": true
+    },
+    {
+      "query": "slbossspawner",
+      "target_plugin": "SLBossSpawner",
+      "before_total": 0,
+      "after_total": 1,
+      "rank_before": null,
+      "rank_after": 1,
+      "delta": "NEW -> #1",
+      "improved": true,
+      "is_top1": true
+    },
+    {
+      "query": "boss spawner",
+      "target_plugin": "SLBossSpawner",
+      "before_total": 0,
+      "after_total": 1,
+      "rank_before": null,
+      "rank_after": 1,
+      "delta": "NEW -> #1",
+      "improved": true,
+      "is_top1": true
+    },
+    {
+      "query": "mythicmobs spawner",
+      "target_plugin": "SLBossSpawner",
+      "before_total": 0,
+      "after_total": 1,
+      "rank_before": null,
+      "rank_after": 1,
+      "delta": "NEW -> #1",
+      "improved": true,
+      "is_top1": true
+    },
+    {
+      "query": "boss timer",
+      "target_plugin": "SLBossSpawner",
+      "before_total": null,
+      "after_total": 5,
+      "rank_before": null,
+      "rank_after": 1,
+      "delta": "NEW -> #1",
+      "improved": true,
+      "is_top1": true
+    },
+    {
+      "query": "mythicmobs",
+      "target_plugin": "SLBossSpawner",
+      "before_total": 29,
+      "after_total": 29,
+      "rank_before": 20,
+      "rank_after": 4,
+      "delta": "+16 (#20 -> #4)",
+      "improved": true,
+      "is_top1": false
+    },
+    {
+      "query": "auto spawn",
+      "target_plugin": "SLBossSpawner",
+      "before_total": null,
+      "after_total": 7,
+      "rank_before": null,
+      "rank_after": 5,
+      "delta": "NEW -> #5",
+      "improved": true,
+      "is_top1": false
+    }
+  ],
+  "audit_summary": {
+    "total_audited_plugins": 31,
+    "total_source_files": 1229,
+    "total_kotlin_files": 391,
+    "total_java_files": 838,
+    "total_loc": 102546,
+    "folia_supported_count": 20,
+    "english_ready_count": 25,
+    "plugins_with_vietnamese_traces": [
+      "OmniAnimation",
+      "OmniAura",
+      "OmniGemStone",
+      "OmniIdentify",
+      "OmniPet",
+      "SLSpawner"
+    ],
+    "plugins_with_legacy_brand_traces": [],
+    "dispositions": {
+      "UPDATED_LIVE": 2,
+      "STANDALONE_FLAGSHIP": 4,
+      "MERGED_SUITE": 25
+    },
+    "flagship_standalone_count": 4,
+    "combined_suite_count": 5
+  },
+  "audit_plugins": [
+    {
+      "name": "OmniAffinity",
+      "dir_name": "OmniAffinity",
+      "version": "1.0.0",
+      "api_version": "1.21",
+      "descriptor": "paper-plugin.yml",
+      "folia_supported": true,
+      "depend": [],
+      "softdepend": [
+        "MMOItems",
+        "PlaceholderAPI",
+        "Vault"
+      ],
+      "commands": [
+        "affinity"
+      ],
+      "kotlin_files": 15,
+      "java_files": 0,
+      "source_files": 15,
+      "loc": 854,
+      "has_readme": true,
+      "has_tests": false,
+      "vi_src_files": [],
+      "vi_readme_files": [],
+      "english_ready": true,
+      "summary_en": "Elemental affinity rock-paper-scissors damage matrix scaling melee and projectile combat on Paper 1.21+ and Folia.",
+      "summary_vi": "Hệ thống khắc chế nguyên tố kiểu kéo-búa-bao điều chỉnh sát thương cận chiến và tầm xa trên Paper 1.21+ và Folia.",
+      "market_potential": "MERGE_CANDIDATE",
+      "recommended_disposition": "MERGED_SUITE",
+      "target_suite": "OmniCombatCore",
+      "readiness_score": 93
+    },
+    {
+      "name": "OmniAnimation",
+      "dir_name": "OmniAnimation",
+      "version": "1.0.0",
+      "api_version": "1.21",
+      "descriptor": "plugin.yml",
+      "folia_supported": false,
+      "depend": [
+        "ModelEngine"
+      ],
+      "softdepend": [],
+      "commands": [
+        "omnianim"
+      ],
+      "kotlin_files": 18,
+      "java_files": 0,
+      "source_files": 18,
+      "loc": 1370,
+      "has_readme": true,
+      "has_tests": true,
+      "vi_src_files": [],
+      "vi_readme_files": [
+        "README.md"
+      ],
+      "english_ready": false,
+      "summary_en": "ModelEngine weapon animation layer rendering player-skin arms, real held items, and keyframe slash combos without custom models per weapon.",
+      "summary_vi": "Plugin hoạt ảnh vũ khí qua ModelEngine hiển thị tay theo skin người chơi, vật phẩm cầm thật và combo chém theo keyframe mà không cần tạo model riêng.",
+      "market_potential": "HIGH",
+      "recommended_disposition": "STANDALONE_FLAGSHIP",
+      "target_suite": "-",
+      "readiness_score": 75
+    },
+    {
+      "name": "OmniAura",
+      "dir_name": "OmniAura",
+      "version": "1.0.0",
+      "api_version": "1.21",
+      "descriptor": "plugin.yml",
+      "folia_supported": false,
+      "depend": [],
+      "softdepend": [
+        "PlaceholderAPI"
+      ],
+      "commands": [
+        "aura"
+      ],
+      "kotlin_files": 13,
+      "java_files": 0,
+      "source_files": 13,
+      "loc": 1598,
+      "has_readme": false,
+      "has_tests": false,
+      "vi_src_files": [
+        "src/main/kotlin/com/omni/aura/display/DisplayManager.kt",
+        "src/main/kotlin/com/omni/aura/milestone/MilestoneManager.kt",
+        "src/main/resources/config.yml"
+      ],
+      "vi_readme_files": [],
+      "english_ready": false,
+      "summary_en": "PvP-driven Aura progression system with kill gain, death loss, tiered milestones, elimination lockouts, and craftable revival items.",
+      "summary_vi": "Hệ thống chỉ số Aura PvP tăng khi hạ gục, giảm khi chết, kèm mốc thưởng, cơ chế loại bỏ và vật phẩm hồi sinh chế tạo được.",
+      "market_potential": "MERGE_CANDIDATE",
+      "recommended_disposition": "MERGED_SUITE",
+      "target_suite": "OmniWarfront",
+      "readiness_score": 50
+    },
+    {
+      "name": "OmniBloodPact",
+      "dir_name": "OmniBloodPact",
+      "version": "1.0.0",
+      "api_version": "1.21",
+      "descriptor": "paper-plugin.yml",
+      "folia_supported": true,
+      "depend": [],
+      "softdepend": [
+        "PlaceholderAPI",
+        "Vault"
+      ],
+      "commands": [
+        "bloodpact"
+      ],
+      "kotlin_files": 12,
+      "java_files": 0,
+      "source_files": 12,
+      "loc": 892,
+      "has_readme": true,
+      "has_tests": false,
+      "vi_src_files": [],
+      "vi_readme_files": [],
+      "english_ready": true,
+      "summary_en": "Risk-reward blood pact system trading permanent-until-broken health or curse penalties for combat attribute boons.",
+      "summary_vi": "Hệ thống khế ước huyết trao đổi chi phí máu tối đa hoặc lời nguyền để nhận buff chỉ số chiến đấu mạnh mẽ.",
+      "market_potential": "MERGE_CANDIDATE",
+      "recommended_disposition": "MERGED_SUITE",
+      "target_suite": "OmniAscension",
+      "readiness_score": 93
+    },
+    {
+      "name": "OmniBossContribution",
+      "dir_name": "OmniBossContribution",
+      "version": "1.0.0",
+      "api_version": "1.21",
+      "descriptor": "paper-plugin.yml",
+      "folia_supported": true,
+      "depend": [],
+      "softdepend": [
+        "MythicLib",
+        "MythicMobs",
+        "PlaceholderAPI",
+        "Vault"
+      ],
+      "commands": [
+        "bosscontrib"
+      ],
+      "kotlin_files": 13,
+      "java_files": 0,
+      "source_files": 13,
+      "loc": 908,
+      "has_readme": true,
+      "has_tests": false,
+      "vi_src_files": [],
+      "vi_readme_files": [],
+      "english_ready": true,
+      "summary_en": "Per-player boss damage contribution tracker with live leaderboards and tiered loot distribution; folds into OmniWarfront and SLBossSpawner.",
+      "summary_vi": "Theo dõi sát thương đóng góp đánh boss theo từng người chơi với bảng xếp hạng trực tiếp và chia phần thưởng theo top; gộp vào OmniWarfront và SLBossSpawner.",
+      "market_potential": "MERGE_CANDIDATE",
+      "recommended_disposition": "MERGED_SUITE",
+      "target_suite": "OmniWarfront",
+      "readiness_score": 93
+    },
+    {
+      "name": "OmniBounties",
+      "dir_name": "OmniBounties",
+      "version": "1.0.0",
+      "api_version": "1.21",
+      "descriptor": "paper-plugin.yml",
+      "folia_supported": true,
+      "depend": [],
+      "softdepend": [
+        "MMOItems",
+        "MythicMobs",
+        "PlaceholderAPI",
+        "Vault"
+      ],
+      "commands": [
+        "bounty"
+      ],
+      "kotlin_files": 11,
+      "java_files": 0,
+      "source_files": 11,
+      "loc": 636,
+      "has_readme": true,
+      "has_tests": false,
+      "vi_src_files": [],
+      "vi_readme_files": [],
+      "english_ready": true,
+      "summary_en": "Rotating daily and weekly hunt contracts for mobs, MythicMobs bosses, mining, fishing, and delivery with a Chest GUI board and Vault/MMOItems rewards.",
+      "summary_vi": "Hệ thống hợp đồng săn thưởng xoay vòng hàng ngày và hàng tuần cho quái, boss MythicMobs, đào mỏ, câu cá với giao diện GUI và thưởng Vault/MMOItems.",
+      "market_potential": "HIGH",
+      "recommended_disposition": "STANDALONE_FLAGSHIP",
+      "target_suite": "-",
+      "readiness_score": 93
+    },
+    {
+      "name": "OmniCodex",
+      "dir_name": "OmniCodex",
+      "version": "0.1.0",
+      "api_version": "1.21",
+      "descriptor": "plugin.yml",
+      "folia_supported": false,
+      "depend": [],
+      "softdepend": [
+        "MMOItems",
+        "MythicLib",
+        "MythicMobs",
+        "OmniDungeon",
+        "PlaceholderAPI",
+        "SLSilentMobs",
+        "Vault"
+      ],
+      "commands": [
+        "omnicodex"
+      ],
+      "kotlin_files": 39,
+      "java_files": 0,
+      "source_files": 39,
+      "loc": 2071,
+      "has_readme": false,
+      "has_tests": true,
+      "vi_src_files": [],
+      "vi_readme_files": [],
+      "english_ready": true,
+      "summary_en": "SQLite-backed RPG collection encyclopedia tracking unique item, mob, and dungeon discoveries with silhouette previews, bundle sets, and milestone rewards.",
+      "summary_vi": "Bách khoa sưu tập RPG dùng SQLite theo dõi đồ, quái và hầm ngục đã khám phá với chế độ hình bóng ẩn, bộ sưu tập và mốc thưởng.",
+      "market_potential": "HIGH",
+      "recommended_disposition": "STANDALONE_FLAGSHIP",
+      "target_suite": "-",
+      "readiness_score": 77
+    },
+    {
+      "name": "OmniCombatPower",
+      "dir_name": "OmniCombatPower",
+      "version": "1.0.0",
+      "api_version": "1.21",
+      "descriptor": "paper-plugin.yml",
+      "folia_supported": true,
+      "depend": [],
+      "softdepend": [
+        "MMOItems",
+        "MythicLib",
+        "PlaceholderAPI"
+      ],
+      "commands": [
+        "combatpower"
+      ],
+      "kotlin_files": 10,
+      "java_files": 0,
+      "source_files": 10,
+      "loc": 659,
+      "has_readme": true,
+      "has_tests": false,
+      "vi_src_files": [],
+      "vi_readme_files": [],
+      "english_ready": true,
+      "summary_en": "Weighted Combat Power and Gear Score calculator aggregating equipped item stats with PlaceholderAPI and scoreboard integration.",
+      "summary_vi": "Bộ tính lực chiến và điểm trang bị theo công thức trọng số từ chỉ số trang bị đang mặc, hỗ trợ PlaceholderAPI.",
+      "market_potential": "MERGE_CANDIDATE",
+      "recommended_disposition": "MERGED_SUITE",
+      "target_suite": "OmniCombatCore",
+      "readiness_score": 93
+    },
+    {
+      "name": "OmniCraft",
+      "dir_name": "OmniCraft",
+      "version": "0.1.0",
+      "api_version": "1.20",
+      "descriptor": "plugin.yml",
+      "folia_supported": false,
+      "depend": [],
+      "softdepend": [
+        "AdvancedEnchantments",
+        "AuraSkills",
+        "MMOItems",
+        "MythicLib",
+        "OmniDelta",
+        "OmniEnchants",
+        "OmniGemStone",
+        "OmniLore",
+        "OmniMinMax",
+        "OmniModifier",
+        "OmniPopupPickup",
+        "OmniSet",
+        "OmniTooltips",
+        "OmniTotalStats",
+        "PlaceholderAPI",
+        "Vault"
+      ],
+      "commands": [
+        "omnicraft"
+      ],
+      "kotlin_files": 39,
+      "java_files": 0,
+      "source_files": 39,
+      "loc": 4113,
+      "has_readme": true,
+      "has_tests": true,
+      "vi_src_files": [],
+      "vi_readme_files": [],
+      "english_ready": true,
+      "summary_en": "MMOItems-style custom crafting station plugin with recipe menus, server-side anti-dupe transactions, Vault/economy hooks, and AdvancedEnchantments support.",
+      "summary_vi": "Plugin bàn chế tạo RPG phong cách MMOItems với menu công thức, giao dịch chống dupe phía server, tích hợp Vault và AdvancedEnchantments.",
+      "market_potential": "HIGH",
+      "recommended_disposition": "UPDATED_LIVE",
+      "target_suite": "-",
+      "readiness_score": 85
+    },
+    {
+      "name": "OmniDrop",
+      "dir_name": "OmniDrop",
+      "version": "-",
+      "api_version": "-",
+      "descriptor": "-",
+      "folia_supported": false,
+      "depend": [],
+      "softdepend": [],
+      "commands": [],
+      "kotlin_files": 0,
+      "java_files": 0,
+      "source_files": 0,
+      "loc": 0,
+      "has_readme": false,
+      "has_tests": false,
+      "vi_src_files": [],
+      "vi_readme_files": [],
+      "english_ready": true,
+      "summary_en": "Design brief stub (0 source files) specifying ARPG instanced loot tables and MythicMobs drop hooks; realized inside OmniLootEngine.",
+      "summary_vi": "Bản mô tả thiết kế chưa có mã nguồn (0 tệp) về hệ thống rơi đồ ARPG cho MythicMobs; đã được hiện thực hóa trong OmniLootEngine.",
+      "market_potential": "STUB",
+      "recommended_disposition": "MERGED_SUITE",
+      "target_suite": "OmniLootEngine",
+      "readiness_score": 10
+    },
+    {
+      "name": "OmniEcho",
+      "dir_name": "OmniEcho",
+      "version": "1.0.0",
+      "api_version": "1.21",
+      "descriptor": "paper-plugin.yml",
+      "folia_supported": true,
+      "depend": [],
+      "softdepend": [
+        "MythicMobs",
+        "PlaceholderAPI",
+        "Vault"
+      ],
+      "commands": [
+        "echo"
+      ],
+      "kotlin_files": 13,
+      "java_files": 0,
+      "source_files": 13,
+      "loc": 890,
+      "has_readme": true,
+      "has_tests": false,
+      "vi_src_files": [],
+      "vi_readme_files": [],
+      "english_ready": true,
+      "summary_en": "Souls-like corpse run system leaving a reclaimable soul marker holding configurable XP and drops where a player died.",
+      "summary_vi": "Cơ chế nhặt xác kiểu Souls để lại linh hồn giữ phần trăm kinh nghiệm và vật phẩm tại vị trí người chơi hy sinh.",
+      "market_potential": "MERGE_CANDIDATE",
+      "recommended_disposition": "MERGED_SUITE",
+      "target_suite": "OmniWarfront",
+      "readiness_score": 93
+    },
+    {
+      "name": "OmniForge",
+      "dir_name": "OmniForge",
+      "version": "1.0.0",
+      "api_version": "1.21",
+      "descriptor": "paper-plugin.yml",
+      "folia_supported": true,
+      "depend": [],
+      "softdepend": [
+        "MMOItems",
+        "MythicLib",
+        "PlaceholderAPI",
+        "Vault"
+      ],
+      "commands": [
+        "forge"
+      ],
+      "kotlin_files": 12,
+      "java_files": 0,
+      "source_files": 12,
+      "loc": 910,
+      "has_readme": true,
+      "has_tests": false,
+      "vi_src_files": [],
+      "vi_readme_files": [],
+      "english_ready": true,
+      "summary_en": "Push-your-luck star-force gear enhancement (+0 to max) with per-level odds tables, downgrade/destroy risks, and protection scrolls.",
+      "summary_vi": "Hệ thống cường hóa trang bị kiểu star-force từ +0 với bảng tỷ lệ theo cấp, rủi ro tụt cấp hoặc vỡ đồ và bùa bảo vệ.",
+      "market_potential": "MERGE_CANDIDATE",
+      "recommended_disposition": "MERGED_SUITE",
+      "target_suite": "OmniBlacksmith",
+      "readiness_score": 93
+    },
+    {
+      "name": "OmniGemLevel",
+      "dir_name": "OmniGemLevel",
+      "version": "1.0.0",
+      "api_version": "1.21",
+      "descriptor": "plugin.yml",
+      "folia_supported": false,
+      "depend": [
+        "MMOItems",
+        "MythicLib"
+      ],
+      "softdepend": [],
+      "commands": [
+        "omnigemlevel"
+      ],
+      "kotlin_files": 14,
+      "java_files": 0,
+      "source_files": 14,
+      "loc": 987,
+      "has_readme": false,
+      "has_tests": true,
+      "vi_src_files": [],
+      "vi_readme_files": [],
+      "english_ready": true,
+      "summary_en": "MMOItems gem upgrade and fusion addon combining duplicate gems with level-scaling roll odds and convention-based tier resolution.",
+      "summary_vi": "Addon nâng cấp và hợp nhất ngọc MMOItems theo tỷ lệ cường hóa giảm dần theo cấp độ.",
+      "market_potential": "MERGE_CANDIDATE",
+      "recommended_disposition": "MERGED_SUITE",
+      "target_suite": "OmniBlacksmith",
+      "readiness_score": 77
+    },
+    {
+      "name": "OmniGemStone",
+      "dir_name": "OmniGemStone",
+      "version": "0.2.1",
+      "api_version": "1.21",
+      "descriptor": "plugin.yml",
+      "folia_supported": false,
+      "depend": [
+        "MMOItems",
+        "MythicLib"
+      ],
+      "softdepend": [
+        "OmniDelta",
+        "OmniEnchants",
+        "OmniLore",
+        "OmniMinMax",
+        "OmniModifier",
+        "OmniPopupPickup",
+        "OmniSet",
+        "OmniTooltips",
+        "OmniTotalStats"
+      ],
+      "commands": [
+        "omnigemstone"
+      ],
+      "kotlin_files": 18,
+      "java_files": 0,
+      "source_files": 18,
+      "loc": 2153,
+      "has_readme": false,
+      "has_tests": true,
+      "vi_src_files": [
+        "src/main/kotlin/com/omni/gemstone/config/StoneSettings.kt",
+        "src/main/resources/config.yml",
+        "src/main/resources/plugin.yml",
+        "src/test/kotlin/com/omni/gemstone/config/StoneSettingsTest.kt"
+      ],
+      "vi_readme_files": [],
+      "english_ready": false,
+      "summary_en": "MMOItems gemstone socket manager rewriting socketed gem lore into compact applied stat lines with protection stones and death safeguards.",
+      "summary_vi": "Quản lý ô khảm ngọc MMOItems viết lại lore hiển thị trực tiếp chỉ số ngọc, hỗ trợ đá bảo vệ khi chết.",
+      "market_potential": "MERGE_CANDIDATE",
+      "recommended_disposition": "MERGED_SUITE",
+      "target_suite": "OmniBlacksmith",
+      "readiness_score": 57
+    },
+    {
+      "name": "OmniHex",
+      "dir_name": "OmniHex",
+      "version": "1.0.0",
+      "api_version": "1.21",
+      "descriptor": "paper-plugin.yml",
+      "folia_supported": true,
+      "depend": [],
+      "softdepend": [
+        "MythicMobs",
+        "PlaceholderAPI",
+        "Vault"
+      ],
+      "commands": [
+        "hex"
+      ],
+      "kotlin_files": 14,
+      "java_files": 0,
+      "source_files": 14,
+      "loc": 1055,
+      "has_readme": true,
+      "has_tests": false,
+      "vi_src_files": [],
+      "vi_readme_files": [],
+      "english_ready": true,
+      "summary_en": "Stacking PvP curse and status-effect layer applying configurable bleed, weaken, mark, and timed potion debuffs on hit.",
+      "summary_vi": "Hệ thống lời nguyền và trạng thái xấu cộng dồn trong PvP như chảy máu, suy yếu, đánh dấu với thời lượng riêng.",
+      "market_potential": "MERGE_CANDIDATE",
+      "recommended_disposition": "MERGED_SUITE",
+      "target_suite": "OmniCombatCore",
+      "readiness_score": 93
+    },
+    {
+      "name": "OmniIdentify",
+      "dir_name": "OmniIdentify",
+      "version": "1.0.0",
+      "api_version": "1.21",
+      "descriptor": "plugin.yml",
+      "folia_supported": false,
+      "depend": [
+        "MMOItems",
+        "MythicLib"
+      ],
+      "softdepend": [
+        "ItemsAdder",
+        "OmniCraft",
+        "OmniEnchant",
+        "OmniLore",
+        "OmniModifier",
+        "OmniOwner",
+        "OmniPopupPickup",
+        "OmniSelectClass",
+        "OmniSkin",
+        "OmniSpawner",
+        "OmniTooltips",
+        "OmniTotalStats",
+        "PlaceholderAPI"
+      ],
+      "commands": [
+        "omniidentify"
+      ],
+      "kotlin_files": 0,
+      "java_files": 13,
+      "source_files": 13,
+      "loc": 2533,
+      "has_readme": false,
+      "has_tests": false,
+      "vi_src_files": [
+        "src/main/java/com/omni/identify/model/StarRating.java",
+        "src/main/resources/config.yml"
+      ],
+      "vi_readme_files": [],
+      "english_ready": false,
+      "summary_en": "Wynncraft-style dynamic MMOItems item identification rolling stat multipliers, star ratings, and animated reveal GUIs.",
+      "summary_vi": "Hệ thống giám định vật phẩm MMOItems kiểu Wynncraft quay ngẫu nhiên hệ số chỉ số, xếp hạng sao và GUI giám định có hoạt ảnh.",
+      "market_potential": "MERGE_CANDIDATE",
+      "recommended_disposition": "MERGED_SUITE",
+      "target_suite": "OmniBlacksmith",
+      "readiness_score": 55
+    },
+    {
+      "name": "OmniInsignia",
+      "dir_name": "OmniInsignia",
+      "version": "1.0.0",
+      "api_version": "1.21",
+      "descriptor": "paper-plugin.yml",
+      "folia_supported": true,
+      "depend": [],
+      "softdepend": [
+        "PlaceholderAPI"
+      ],
+      "commands": [
+        "insignia"
+      ],
+      "kotlin_files": 13,
+      "java_files": 0,
+      "source_files": 13,
+      "loc": 1066,
+      "has_readme": true,
+      "has_tests": false,
+      "vi_src_files": [],
+      "vi_readme_files": [],
+      "english_ready": true,
+      "summary_en": "Milestone-earned insignia emblems equippable into limited player slots for passive vanilla attribute bonuses.",
+      "summary_vi": "Hệ thống huy hiệu mở khóa theo cột mốc cho phép trang bị vào các ô giới hạn để nhận thuộc tính bị động.",
+      "market_potential": "MERGE_CANDIDATE",
+      "recommended_disposition": "MERGED_SUITE",
+      "target_suite": "OmniAscension",
+      "readiness_score": 93
+    },
+    {
+      "name": "OmniKillStreak",
+      "dir_name": "OmniKillStreak",
+      "version": "1.0.0",
+      "api_version": "1.21",
+      "descriptor": "paper-plugin.yml",
+      "folia_supported": true,
+      "depend": [],
+      "softdepend": [
+        "PlaceholderAPI",
+        "Vault"
+      ],
+      "commands": [
+        "killstreak"
+      ],
+      "kotlin_files": 11,
+      "java_files": 0,
+      "source_files": 11,
+      "loc": 570,
+      "has_readme": true,
+      "has_tests": false,
+      "vi_src_files": [],
+      "vi_readme_files": [],
+      "english_ready": true,
+      "summary_en": "PvP and mob kill-streak tracker with escalating milestone broadcasts, reward tables, and combat multiplier placeholders.",
+      "summary_vi": "Theo dõi chuỗi hạ gục PvP và quái với thông báo cột mốc leo thang, phần thưởng và hệ số chiến đấu.",
+      "market_potential": "MERGE_CANDIDATE",
+      "recommended_disposition": "MERGED_SUITE",
+      "target_suite": "OmniCombatCore",
+      "readiness_score": 93
+    },
+    {
+      "name": "OmniLoadouts",
+      "dir_name": "OmniLoadouts",
+      "version": "1.0.0",
+      "api_version": "1.21",
+      "descriptor": "paper-plugin.yml",
+      "folia_supported": true,
+      "depend": [],
+      "softdepend": [],
+      "commands": [
+        "loadout"
+      ],
+      "kotlin_files": 10,
+      "java_files": 0,
+      "source_files": 10,
+      "loc": 686,
+      "has_readme": true,
+      "has_tests": false,
+      "vi_src_files": [],
+      "vi_readme_files": [],
+      "english_ready": true,
+      "summary_en": "Named inventory, hotbar, armor, and off-hand gear preset snapshots with one-click Chest GUI swapping.",
+      "summary_vi": "Lưu và chuyển đổi nhanh các bộ trang bị đặt tên gồm túi đồ, thanh nhanh, giáp và tay phụ qua GUI.",
+      "market_potential": "MERGE_CANDIDATE",
+      "recommended_disposition": "MERGED_SUITE",
+      "target_suite": "OmniAscension",
+      "readiness_score": 93
+    },
+    {
+      "name": "OmniLootBeam",
+      "dir_name": "OmniLootBeam",
+      "version": "1.0.0",
+      "api_version": "1.21",
+      "descriptor": "paper-plugin.yml",
+      "folia_supported": true,
+      "depend": [],
+      "softdepend": [
+        "MMOItems",
+        "MythicLib",
+        "PlaceholderAPI"
+      ],
+      "commands": [
+        "omnilootbeam"
+      ],
+      "kotlin_files": 9,
+      "java_files": 0,
+      "source_files": 9,
+      "loc": 587,
+      "has_readme": true,
+      "has_tests": false,
+      "vi_src_files": [],
+      "vi_readme_files": [],
+      "english_ready": true,
+      "summary_en": "Folia-safe Display Entity loot beams and floating item labels colored by MMOItems tier or material/enchant fallback.",
+      "summary_vi": "Tia sáng cột vật phẩm và nhãn tên nổi dùng Display Entity an toàn trên Folia theo độ hiếm MMOItems hoặc quy tắc dự phòng.",
+      "market_potential": "MERGE_CANDIDATE",
+      "recommended_disposition": "MERGED_SUITE",
+      "target_suite": "OmniLootEngine",
+      "readiness_score": 93
+    },
+    {
+      "name": "OmniLootPity",
+      "dir_name": "OmniLootPity",
+      "version": "1.0.0",
+      "api_version": "1.21",
+      "descriptor": "paper-plugin.yml",
+      "folia_supported": true,
+      "depend": [],
+      "softdepend": [
+        "MMOItems",
+        "MythicMobs",
+        "PlaceholderAPI",
+        "Vault"
+      ],
+      "commands": [
+        "lootpity"
+      ],
+      "kotlin_files": 11,
+      "java_files": 0,
+      "source_files": 11,
+      "loc": 789,
+      "has_readme": true,
+      "has_tests": false,
+      "vi_src_files": [],
+      "vi_readme_files": [],
+      "english_ready": true,
+      "summary_en": "Per-player bad-luck protection (pity) pools with escalating drop probability, hard-pity caps, atomic YAML storage, and MythicMobs triggers.",
+      "summary_vi": "Hệ thống bảo hiểm đồ hiếm theo người chơi tăng dần tỷ lệ trúng thưởng, mốc bảo đảm hard-pity, lưu YAML an toàn và kết nối MythicMobs.",
+      "market_potential": "MERGE_CANDIDATE",
+      "recommended_disposition": "MERGED_SUITE",
+      "target_suite": "OmniLootEngine",
+      "readiness_score": 93
+    },
+    {
+      "name": "OmniMomentum",
+      "dir_name": "OmniMomentum",
+      "version": "1.0.0",
+      "api_version": "1.21",
+      "descriptor": "paper-plugin.yml",
+      "folia_supported": true,
+      "depend": [],
+      "softdepend": [
+        "MMOItems",
+        "MythicLib",
+        "PlaceholderAPI"
+      ],
+      "commands": [
+        "momentum"
+      ],
+      "kotlin_files": 13,
+      "java_files": 0,
+      "source_files": 13,
+      "loc": 741,
+      "has_readme": true,
+      "has_tests": false,
+      "vi_src_files": [],
+      "vi_readme_files": [],
+      "english_ready": true,
+      "summary_en": "Combat combo momentum meter that charges on hits, decays when idle or damaged, and unlocks tiered combat buffs on an actionbar.",
+      "summary_vi": "Thanh nhịp độ chiến đấu tích lũy khi đánh trúng, giảm khi đứng yên hoặc trúng đòn, mở khóa các tầng buff chiến đấu.",
+      "market_potential": "MERGE_CANDIDATE",
+      "recommended_disposition": "MERGED_SUITE",
+      "target_suite": "OmniCombatCore",
+      "readiness_score": 93
+    },
+    {
+      "name": "OmniPet",
+      "dir_name": "OmniPet",
+      "version": "3.0.0-SNAPSHOT",
+      "api_version": "1.21",
+      "descriptor": "paper-plugin.yml",
+      "folia_supported": false,
+      "depend": [],
+      "softdepend": [
+        "LuckPerms",
+        "MMOItems",
+        "ModelEngine",
+        "MythicLib",
+        "MythicMobs",
+        "PlayerPoints",
+        "Vault"
+      ],
+      "commands": [
+        "pet",
+        "petadmin"
+      ],
+      "kotlin_files": 0,
+      "java_files": 780,
+      "source_files": 780,
+      "loc": 65435,
+      "has_readme": true,
+      "has_tests": true,
+      "vi_src_files": [
+        "omnipet-core/src/test/java/io/github/salyvn/omnipet/core/persistence/BoundedFilesTest.java",
+        "omnipet-paper/src/main/java/io/github/salyvn/omnipet/paper/render/BukkitPaperHeadRendererBackend.java",
+        "omnipet-paper/src/main/java/io/github/salyvn/omnipet/paper/runtime/PaperRuntimeNameResolver.java",
+        "omnipet-paper/src/main/resources/config.yml",
+        "omnipet-paper/src/main/resources/lang/vi.yml",
+        "omnipet-paper/src/test/java/io/github/salyvn/omnipet/paper/gui/RendererTextContractTest.java",
+        "omnipet-paper/src/test/java/io/github/salyvn/omnipet/paper/render/HeadFacingTest.java",
+        "omnipet-paper/src/test/java/io/github/salyvn/omnipet/paper/render/PaperHeadRendererTest.java"
+      ],
+      "vi_readme_files": [],
+      "english_ready": false,
+      "summary_en": "Large-scale modular companion pet framework (65k+ LOC) with dependency-neutral core, Admin Pet Studio, egg incubation, cultivation, skills, and ModelEngine rendering.",
+      "summary_vi": "Hệ thống thú cưng RPG quy mô lớn (hơn 65k dòng code) có lõi độc lập, Admin Pet Studio, ấp trứng, tu luyện, kỹ năng và hiển thị ModelEngine.",
+      "market_potential": "HIGH",
+      "recommended_disposition": "STANDALONE_FLAGSHIP",
+      "target_suite": "-",
+      "readiness_score": 65
+    },
+    {
+      "name": "OmniRareAnnounce",
+      "dir_name": "OmniRareAnnounce",
+      "version": "1.0.0",
+      "api_version": "1.21",
+      "descriptor": "paper-plugin.yml",
+      "folia_supported": true,
+      "depend": [],
+      "softdepend": [
+        "MMOItems",
+        "MythicMobs",
+        "PlaceholderAPI",
+        "Vault"
+      ],
+      "commands": [
+        "omnirareannounce"
+      ],
+      "kotlin_files": 11,
+      "java_files": 0,
+      "source_files": 11,
+      "loc": 709,
+      "has_readme": true,
+      "has_tests": false,
+      "vi_src_files": [],
+      "vi_readme_files": [],
+      "english_ready": true,
+      "summary_en": "Server-wide rare drop broadcaster with hoverable item chat previews, titles, actionbars, anti-spam cooldowns, and async Discord webhooks.",
+      "summary_vi": "Thông báo rơi đồ hiếm toàn server qua chat hover vật phẩm, title, actionbar, chống spam và gửi embed Discord webhook bất đồng bộ.",
+      "market_potential": "MERGE_CANDIDATE",
+      "recommended_disposition": "MERGED_SUITE",
+      "target_suite": "OmniLootEngine",
+      "readiness_score": 93
+    },
+    {
+      "name": "OmniRelic",
+      "dir_name": "OmniRelic",
+      "version": "1.0.0",
+      "api_version": "1.21",
+      "descriptor": "paper-plugin.yml",
+      "folia_supported": true,
+      "depend": [],
+      "softdepend": [
+        "MMOItems",
+        "PlaceholderAPI",
+        "Vault"
+      ],
+      "commands": [
+        "relic"
+      ],
+      "kotlin_files": 15,
+      "java_files": 0,
+      "source_files": 15,
+      "loc": 700,
+      "has_readme": true,
+      "has_tests": false,
+      "vi_src_files": [],
+      "vi_readme_files": [],
+      "english_ready": true,
+      "summary_en": "Charge-based world-drop relics with right-click active abilities, cooldown tracking, and kill-powered charge regeneration.",
+      "summary_vi": "Di vật rơi thế giới có số lần tích điện, kích hoạt kỹ năng bằng chuột phải, hồi chiêu và nạp lại năng lượng bằng hạ gục.",
+      "market_potential": "MERGE_CANDIDATE",
+      "recommended_disposition": "MERGED_SUITE",
+      "target_suite": "OmniAscension",
+      "readiness_score": 93
+    },
+    {
+      "name": "OmniSet",
+      "dir_name": "OmniSet",
+      "version": "0.1.0",
+      "api_version": "1.21",
+      "descriptor": "plugin.yml",
+      "folia_supported": false,
+      "depend": [
+        "MMOItems",
+        "MythicLib",
+        "packetevents"
+      ],
+      "softdepend": [
+        "OmniDelta",
+        "OmniMinMax",
+        "OmniTooltips",
+        "PlaceholderAPI"
+      ],
+      "commands": [
+        "omniset"
+      ],
+      "kotlin_files": 11,
+      "java_files": 0,
+      "source_files": 11,
+      "loc": 1195,
+      "has_readme": false,
+      "has_tests": false,
+      "vi_src_files": [],
+      "vi_readme_files": [],
+      "english_ready": true,
+      "summary_en": "MMOItems equipment set-bonus engine using PacketEvents for zero-flicker set lore injection and event-driven MythicLib stat application.",
+      "summary_vi": "Hệ thống kích hoạt bộ trang bị MMOItems dùng PacketEvents chèn lore đồng bộ không nhấp nháy và áp chỉ số MythicLib theo sự kiện.",
+      "market_potential": "MERGE_CANDIDATE",
+      "recommended_disposition": "MERGED_SUITE",
+      "target_suite": "OmniBlacksmith",
+      "readiness_score": 70
+    },
+    {
+      "name": "OmniSoulbind",
+      "dir_name": "OmniSoulbind",
+      "version": "1.0.0",
+      "api_version": "1.21",
+      "descriptor": "paper-plugin.yml",
+      "folia_supported": true,
+      "depend": [],
+      "softdepend": [
+        "MMOItems",
+        "PlaceholderAPI"
+      ],
+      "commands": [
+        "soulbind"
+      ],
+      "kotlin_files": 8,
+      "java_files": 0,
+      "source_files": 8,
+      "loc": 560,
+      "has_readme": true,
+      "has_tests": false,
+      "vi_src_files": [],
+      "vi_readme_files": [],
+      "english_ready": true,
+      "summary_en": "Item soulbinding system keeping bound gear on death and preventing pickup or usage by other players with MMOItems awareness.",
+      "summary_vi": "Cơ chế khóa linh hồn vật phẩm giữ đồ khi chết và chặn người chơi khác nhặt hoặc sử dụng, tương thích MMOItems.",
+      "market_potential": "MERGE_CANDIDATE",
+      "recommended_disposition": "MERGED_SUITE",
+      "target_suite": "OmniBlacksmith",
+      "readiness_score": 93
+    },
+    {
+      "name": "OmniStance",
+      "dir_name": "OmniStance",
+      "version": "1.0.0",
+      "api_version": "1.21",
+      "descriptor": "paper-plugin.yml",
+      "folia_supported": true,
+      "depend": [],
+      "softdepend": [
+        "MMOItems",
+        "MythicLib",
+        "PlaceholderAPI"
+      ],
+      "commands": [
+        "stance"
+      ],
+      "kotlin_files": 12,
+      "java_files": 0,
+      "source_files": 12,
+      "loc": 794,
+      "has_readme": true,
+      "has_tests": false,
+      "vi_src_files": [],
+      "vi_readme_files": [],
+      "english_ready": true,
+      "summary_en": "Swappable combat stances letting players switch between offense, defense, and mobility stat profiles on a shared cooldown.",
+      "summary_vi": "Chuyển đổi thế chiến đấu linh hoạt giữa công, thủ và tốc độ với hồi chiêu dùng chung.",
+      "market_potential": "MERGE_CANDIDATE",
+      "recommended_disposition": "MERGED_SUITE",
+      "target_suite": "OmniCombatCore",
+      "readiness_score": 93
+    },
+    {
+      "name": "OmniStatTome",
+      "dir_name": "OmniStatTome",
+      "version": "1.0.0",
+      "api_version": "1.21",
+      "descriptor": "paper-plugin.yml",
+      "folia_supported": true,
+      "depend": [],
+      "softdepend": [
+        "MMOItems",
+        "MythicLib",
+        "PlaceholderAPI",
+        "Vault"
+      ],
+      "commands": [
+        "statome"
+      ],
+      "kotlin_files": 14,
+      "java_files": 0,
+      "source_files": 14,
+      "loc": 900,
+      "has_readme": true,
+      "has_tests": false,
+      "vi_src_files": [],
+      "vi_readme_files": [],
+      "english_ready": true,
+      "summary_en": "Consumable stat tomes granting permanent per-player stat points applied via MythicLib with configurable caps.",
+      "summary_vi": "Sách chỉ số tiêu hao cộng điểm thuộc tính vĩnh viễn theo người chơi qua MythicLib có giới hạn tùy chỉnh.",
+      "market_potential": "MERGE_CANDIDATE",
+      "recommended_disposition": "MERGED_SUITE",
+      "target_suite": "OmniAscension",
+      "readiness_score": 93
+    },
+    {
+      "name": "OmniWard",
+      "dir_name": "OmniWard",
+      "version": "1.0.0",
+      "api_version": "1.21",
+      "descriptor": "paper-plugin.yml",
+      "folia_supported": true,
+      "depend": [],
+      "softdepend": [
+        "PlaceholderAPI",
+        "Vault"
+      ],
+      "commands": [
+        "ward"
+      ],
+      "kotlin_files": 12,
+      "java_files": 0,
+      "source_files": 12,
+      "loc": 873,
+      "has_readme": true,
+      "has_tests": false,
+      "vi_src_files": [],
+      "vi_readme_files": [],
+      "english_ready": true,
+      "summary_en": "PvP map-control ward objectives projecting team aura buffs while enemies channel-capture or destroy them.",
+      "summary_vi": "Trụ kiểm soát bản đồ PvP phát hào quang buff cho đồng đội và cho phép kẻ địch vận công chiếm hoặc phá hủy.",
+      "market_potential": "MERGE_CANDIDATE",
+      "recommended_disposition": "MERGED_SUITE",
+      "target_suite": "OmniWarfront",
+      "readiness_score": 93
+    },
+    {
+      "name": "SLBossSpawner",
+      "dir_name": "SLSpawner",
+      "version": "3.0.0",
+      "api_version": "1.21",
+      "descriptor": "plugin.yml",
+      "folia_supported": false,
+      "depend": [
+        "MythicMobs"
+      ],
+      "softdepend": [
+        "MMOItems",
+        "PlaceholderAPI"
+      ],
+      "commands": [
+        "slboss"
+      ],
+      "kotlin_files": 0,
+      "java_files": 45,
+      "source_files": 45,
+      "loc": 5312,
+      "has_readme": true,
+      "has_tests": false,
+      "vi_src_files": [
+        "src/main/resources/message-vi.yml"
+      ],
+      "vi_readme_files": [],
+      "english_ready": false,
+      "summary_en": "Scheduled MythicMobs boss spawner (evolved into SLBossSpawner) with damage-based reward distribution, countdown warnings, offline queues, and PlaceholderAPI.",
+      "summary_vi": "Plugin triệu hồi boss MythicMobs theo lịch (phát triển thành SLBossSpawner) có chia thưởng theo sát thương, đếm ngược, hàng đợi offline và PlaceholderAPI.",
+      "market_potential": "HIGH",
+      "recommended_disposition": "UPDATED_LIVE",
+      "target_suite": "-",
+      "readiness_score": 68
+    }
+  ],
+  "tools": [
+    {
+      "name": "mc-publish",
+      "type": "git-repo",
+      "repo_url": "https://github.com/Kira-NT/mc-publish.git",
+      "local_path": "tools/modrinth-ecosystem/mc-publish",
+      "status": "installed",
+      "git_commit": "c233765",
+      "version": "cloned",
+      "summary_vi": "GitHub Action & CLI xuất bản plugin Minecraft lên Modrinth, Hangar, CurseForge."
+    },
+    {
+      "name": "minotaur",
+      "type": "git-repo",
+      "repo_url": "https://github.com/modrinth/minotaur.git",
+      "local_path": "tools/modrinth-ecosystem/minotaur",
+      "status": "installed",
+      "git_commit": "b2a9b4d",
+      "version": "cloned",
+      "summary_vi": "Gradle plugin chính thức từ Modrinth để tự động đẩy phiên bản và changelog."
+    },
+    {
+      "name": "mod-publish-plugin",
+      "type": "git-repo",
+      "repo_url": "https://github.com/modmuss50/mod-publish-plugin.git",
+      "local_path": "tools/modrinth-ecosystem/mod-publish-plugin",
+      "status": "installed",
+      "git_commit": "6b79fa1",
+      "version": "cloned",
+      "summary_vi": "Gradle plugin đa nền tảng phát hành bản dựng JAR kèm xác thực hash."
+    },
+    {
+      "name": "modrinth-auto-desc",
+      "type": "git-repo",
+      "repo_url": "https://github.com/funnyboy-roks/modrinth-auto-desc.git",
+      "local_path": "tools/modrinth-ecosystem/modrinth-auto-desc",
+      "status": "installed",
+      "git_commit": "7597837",
+      "version": "cloned",
+      "summary_vi": "Đồng bộ README Markdown từ repository lên phần mô tả dự án Modrinth."
+    },
+    {
+      "name": "modrinth-publish",
+      "type": "git-repo",
+      "repo_url": "https://github.com/cloudnode-pro/modrinth-publish.git",
+      "local_path": "tools/modrinth-ecosystem/modrinth-publish",
+      "status": "installed",
+      "git_commit": "18d7fc4",
+      "version": "cloned",
+      "summary_vi": "Script CLI tối giản dùng API v2 Modrinth cho quy trình CI/CD nhẹ."
+    },
+    {
+      "name": "VersionWatch",
+      "type": "git-repo",
+      "repo_url": "https://github.com/milkdrinkers/VersionWatch.git",
+      "local_path": "tools/modrinth-ecosystem/VersionWatch",
+      "status": "installed",
+      "git_commit": "afac952",
+      "version": "cloned",
+      "summary_vi": "Theo dõi danh sách phiên bản Minecraft và loader mới nhất từ API Modrinth."
+    },
+    {
+      "name": "modrinth-kit",
+      "type": "git-repo",
+      "repo_url": "https://github.com/TejasLamba2006/modrinth-kit.git",
+      "local_path": "tools/modrinth-ecosystem/modrinth-kit",
+      "status": "installed",
+      "git_commit": "145a17a",
+      "version": "0.3.0",
+      "summary_vi": "Bộ công cụ CLI Node/TS thao tác dự án, phiên bản và gallery Modrinth (đã build)."
+    },
+    {
+      "name": "modrinth-mcp",
+      "type": "git-repo",
+      "repo_url": "https://github.com/justinscott12/modrinth-mcp.git",
+      "local_path": "tools/modrinth-ecosystem/modrinth-mcp",
+      "status": "installed",
+      "git_commit": "936b21d",
+      "version": "0.1.3",
+      "summary_vi": "MCP server kết nối trực tiếp AI agent với Modrinth Search & Project API."
+    },
+    {
+      "name": "openscreen",
+      "type": "git-repo",
+      "repo_url": "https://github.com/getopenscreen/openscreen.git",
+      "local_path": "tools/modrinth-ecosystem/openscreen",
+      "status": "installed",
+      "git_commit": "7949d40",
+      "version": "cloned",
+      "summary_vi": "Studio đóng khung video 1080p60, hiệu ứng phóng to mượt và thẻ tiêu đề chương."
+    },
+    {
+      "name": "mcman",
+      "type": "cli-binary",
+      "repo_url": "https://github.com/deniz-blue/mcman",
+      "local_path": "/usr/local/bin/mcman",
+      "status": "installed",
+      "git_commit": "",
+      "version": "mcman 0.4.5",
+      "summary_vi": "Trình quản lý server Minecraft đa nền tảng dùng cấu hình TOML cho Modrinth/Paper."
+    },
+    {
+      "name": "ferium",
+      "type": "cli-binary",
+      "repo_url": "https://github.com/gorilla-devs/ferium",
+      "local_path": "/usr/local/bin/ferium",
+      "status": "installed",
+      "git_commit": "",
+      "version": "ferium 4.7.1",
+      "summary_vi": "CLI Rust tốc độ cao quản lý, tải và kiểm tra cập nhật mod/plugin từ Modrinth."
+    },
+    {
+      "name": "omni_vn_chill_bgm.py",
+      "type": "studio-script",
+      "repo_url": "",
+      "local_path": "tools/omni-factory/omni_vn_chill_bgm.py",
+      "status": "active",
+      "git_commit": "v2.0",
+      "version": "4 tracks (48kHz stereo)",
+      "summary_vi": "Bộ tổng hợp 4 bản nhạc nền Việt chill lo-fi không bản quyền (Hanoi Autumn, Dalat Morning, Hoian Lanterns, Nhatrang Breeze) cho 11 video showcase."
+    },
+    {
+      "name": "omni_signature_logo.py",
+      "type": "studio-script",
+      "repo_url": "",
+      "local_path": "tools/omni-factory/omni_signature_logo.py",
+      "status": "active",
+      "git_commit": "Rule 6.2",
+      "version": "11 icons (512px PNG + SVG)",
+      "summary_vi": "Dựng 11 logo Signature pixel-art 32x32 xác định (deterministic) phóng đại 16x sang PNG 512x512 kèm SVG vector chứng minh 0% AI."
+    },
+    {
+      "name": "omni_openscreen_studio.py",
+      "type": "studio-script",
+      "repo_url": "",
+      "local_path": "tools/omni-factory/omni_openscreen_studio.py",
+      "status": "active",
+      "git_commit": "v2.0",
+      "version": "1080p60 + Bento + WebP",
+      "summary_vi": "Pipeline dựng video OpenScreen v2.0 (khóa khung hình mượt không rung quái, hòa âm nhạc Việt chill + OpenAL, xuất MP4 faststart, Bento 2x2, 3-Panel Strip và WebP)."
+    }
+  ],
+  "cdn_inventory": {
+    "total_files": 77,
+    "total_bytes": 703309038,
+    "total_label": "670.73 MB",
+    "plugins": [
+      {
+        "slug": "omnicraft",
+        "name": "OmniCraft",
+        "status": "LIVE",
+        "total_bytes": 90974891,
+        "total_label": "86.76 MB",
+        "assets": {
+          "mp4": {
+            "url": "https://omnisamp.github.io/omni-media/videos/omnicraft_showcase.mp4?v=3",
+            "size_bytes": 87643636,
+            "size_label": "83.58 MB"
+          },
+          "bento_6in1": {
+            "url": "https://omnisamp.github.io/omni-media/collages/omnicraft_bento_6in1.png?v=3",
+            "size_bytes": 687368,
+            "size_label": "671.3 KB"
+          },
+          "bento_2x2": {
+            "url": "https://omnisamp.github.io/omni-media/collages/omnicraft_bento_2x2.png?v=3",
+            "size_bytes": 502464,
+            "size_label": "490.7 KB"
+          },
+          "bento_strip": {
+            "url": "https://omnisamp.github.io/omni-media/collages/omnicraft_bento_strip.png?v=3",
+            "size_bytes": 549450,
+            "size_label": "536.6 KB"
+          },
+          "webp": {
+            "url": "https://omnisamp.github.io/omni-media/webp/omnicraft_showcase.webp?v=3",
+            "size_bytes": 1562800,
+            "size_label": "1.49 MB"
+          },
+          "icon_png": {
+            "url": "https://omnisamp.github.io/omni-media/icons/omnicraft.png?v=3",
+            "size_bytes": 3199,
+            "size_label": "3.1 KB"
+          },
+          "icon_svg": {
+            "url": "https://omnisamp.github.io/omni-media/icons/omnicraft.svg?v=3",
+            "size_bytes": 25974,
+            "size_label": "25.4 KB"
+          }
+        }
+      },
+      {
+        "slug": "slspawner",
+        "name": "SLBossSpawner",
+        "status": "LIVE",
+        "total_bytes": 56326562,
+        "total_label": "53.72 MB",
+        "assets": {
+          "mp4": {
+            "url": "https://omnisamp.github.io/omni-media/videos/slspawner_showcase.mp4?v=3",
+            "size_bytes": 52176573,
+            "size_label": "49.76 MB"
+          },
+          "bento_6in1": {
+            "url": "https://omnisamp.github.io/omni-media/collages/slspawner_bento_6in1.png?v=3",
+            "size_bytes": 941040,
+            "size_label": "919.0 KB"
+          },
+          "bento_2x2": {
+            "url": "https://omnisamp.github.io/omni-media/collages/slspawner_bento_2x2.png?v=3",
+            "size_bytes": 748513,
+            "size_label": "731.0 KB"
+          },
+          "bento_strip": {
+            "url": "https://omnisamp.github.io/omni-media/collages/slspawner_bento_strip.png?v=3",
+            "size_bytes": 734888,
+            "size_label": "717.7 KB"
+          },
+          "webp": {
+            "url": "https://omnisamp.github.io/omni-media/webp/slspawner_showcase.webp?v=3",
+            "size_bytes": 1693048,
+            "size_label": "1.61 MB"
+          },
+          "icon_png": {
+            "url": "https://omnisamp.github.io/omni-media/icons/slspawner.png?v=3",
+            "size_bytes": 3223,
+            "size_label": "3.1 KB"
+          },
+          "icon_svg": {
+            "url": "https://omnisamp.github.io/omni-media/icons/slspawner.svg?v=3",
+            "size_bytes": 29277,
+            "size_label": "28.6 KB"
+          }
+        }
+      },
+      {
+        "slug": "omnilootengine",
+        "name": "OmniLootEngine",
+        "status": "SUBMITTED",
+        "total_bytes": 53760082,
+        "total_label": "51.27 MB",
+        "assets": {
+          "mp4": {
+            "url": "https://omnisamp.github.io/omni-media/videos/omnilootengine_showcase.mp4?v=3",
+            "size_bytes": 49763820,
+            "size_label": "47.46 MB"
+          },
+          "bento_6in1": {
+            "url": "https://omnisamp.github.io/omni-media/collages/omnilootengine_bento_6in1.png?v=3",
+            "size_bytes": 919637,
+            "size_label": "898.1 KB"
+          },
+          "bento_2x2": {
+            "url": "https://omnisamp.github.io/omni-media/collages/omnilootengine_bento_2x2.png?v=3",
+            "size_bytes": 785075,
+            "size_label": "766.7 KB"
+          },
+          "bento_strip": {
+            "url": "https://omnisamp.github.io/omni-media/collages/omnilootengine_bento_strip.png?v=3",
+            "size_bytes": 494666,
+            "size_label": "483.1 KB"
+          },
+          "webp": {
+            "url": "https://omnisamp.github.io/omni-media/webp/omnilootengine_showcase.webp?v=3",
+            "size_bytes": 1768246,
+            "size_label": "1.69 MB"
+          },
+          "icon_png": {
+            "url": "https://omnisamp.github.io/omni-media/icons/omnilootengine.png?v=3",
+            "size_bytes": 3002,
+            "size_label": "2.9 KB"
+          },
+          "icon_svg": {
+            "url": "https://omnisamp.github.io/omni-media/icons/omnilootengine.svg?v=3",
+            "size_bytes": 25636,
+            "size_label": "25.0 KB"
+          }
+        }
+      },
+      {
+        "slug": "omniblacksmith",
+        "name": "OmniBlacksmith",
+        "status": "SUBMITTED",
+        "total_bytes": 49760660,
+        "total_label": "47.46 MB",
+        "assets": {
+          "mp4": {
+            "url": "https://omnisamp.github.io/omni-media/videos/omniblacksmith_showcase.mp4?v=3",
+            "size_bytes": 46947032,
+            "size_label": "44.77 MB"
+          },
+          "bento_6in1": {
+            "url": "https://omnisamp.github.io/omni-media/collages/omniblacksmith_bento_6in1.png?v=3",
+            "size_bytes": 437858,
+            "size_label": "427.6 KB"
+          },
+          "bento_2x2": {
+            "url": "https://omnisamp.github.io/omni-media/collages/omniblacksmith_bento_2x2.png?v=3",
+            "size_bytes": 421586,
+            "size_label": "411.7 KB"
+          },
+          "bento_strip": {
+            "url": "https://omnisamp.github.io/omni-media/collages/omniblacksmith_bento_strip.png?v=3",
+            "size_bytes": 416564,
+            "size_label": "406.8 KB"
+          },
+          "webp": {
+            "url": "https://omnisamp.github.io/omni-media/webp/omniblacksmith_showcase.webp?v=3",
+            "size_bytes": 1508120,
+            "size_label": "1.44 MB"
+          },
+          "icon_png": {
+            "url": "https://omnisamp.github.io/omni-media/icons/omniblacksmith.png?v=3",
+            "size_bytes": 2909,
+            "size_label": "2.8 KB"
+          },
+          "icon_svg": {
+            "url": "https://omnisamp.github.io/omni-media/icons/omniblacksmith.svg?v=3",
+            "size_bytes": 26591,
+            "size_label": "26.0 KB"
+          }
+        }
+      },
+      {
+        "slug": "omnicombatcore",
+        "name": "OmniCombatCore",
+        "status": "SUBMITTED",
+        "total_bytes": 53078890,
+        "total_label": "50.62 MB",
+        "assets": {
+          "mp4": {
+            "url": "https://omnisamp.github.io/omni-media/videos/omnicombatcore_showcase.mp4?v=3",
+            "size_bytes": 48997436,
+            "size_label": "46.73 MB"
+          },
+          "bento_6in1": {
+            "url": "https://omnisamp.github.io/omni-media/collages/omnicombatcore_bento_6in1.png?v=3",
+            "size_bytes": 893707,
+            "size_label": "872.8 KB"
+          },
+          "bento_2x2": {
+            "url": "https://omnisamp.github.io/omni-media/collages/omnicombatcore_bento_2x2.png?v=3",
+            "size_bytes": 742959,
+            "size_label": "725.5 KB"
+          },
+          "bento_strip": {
+            "url": "https://omnisamp.github.io/omni-media/collages/omnicombatcore_bento_strip.png?v=3",
+            "size_bytes": 657428,
+            "size_label": "642.0 KB"
+          },
+          "webp": {
+            "url": "https://omnisamp.github.io/omni-media/webp/omnicombatcore_showcase.webp?v=3",
+            "size_bytes": 1756104,
+            "size_label": "1.67 MB"
+          },
+          "icon_png": {
+            "url": "https://omnisamp.github.io/omni-media/icons/omnicombatcore.png?v=3",
+            "size_bytes": 2988,
+            "size_label": "2.9 KB"
+          },
+          "icon_svg": {
+            "url": "https://omnisamp.github.io/omni-media/icons/omnicombatcore.svg?v=3",
+            "size_bytes": 28268,
+            "size_label": "27.6 KB"
+          }
+        }
+      },
+      {
+        "slug": "omniascension",
+        "name": "OmniAscension",
+        "status": "SUBMITTED",
+        "total_bytes": 50731981,
+        "total_label": "48.38 MB",
+        "assets": {
+          "mp4": {
+            "url": "https://omnisamp.github.io/omni-media/videos/omniascension_showcase.mp4?v=3",
+            "size_bytes": 46864775,
+            "size_label": "44.69 MB"
+          },
+          "bento_6in1": {
+            "url": "https://omnisamp.github.io/omni-media/collages/omniascension_bento_6in1.png?v=3",
+            "size_bytes": 853211,
+            "size_label": "833.2 KB"
+          },
+          "bento_2x2": {
+            "url": "https://omnisamp.github.io/omni-media/collages/omniascension_bento_2x2.png?v=3",
+            "size_bytes": 698825,
+            "size_label": "682.4 KB"
+          },
+          "bento_strip": {
+            "url": "https://omnisamp.github.io/omni-media/collages/omniascension_bento_strip.png?v=3",
+            "size_bytes": 440872,
+            "size_label": "430.5 KB"
+          },
+          "webp": {
+            "url": "https://omnisamp.github.io/omni-media/webp/omniascension_showcase.webp?v=3",
+            "size_bytes": 1846294,
+            "size_label": "1.76 MB"
+          },
+          "icon_png": {
+            "url": "https://omnisamp.github.io/omni-media/icons/omniascension.png?v=3",
+            "size_bytes": 2962,
+            "size_label": "2.9 KB"
+          },
+          "icon_svg": {
+            "url": "https://omnisamp.github.io/omni-media/icons/omniascension.svg?v=3",
+            "size_bytes": 25042,
+            "size_label": "24.5 KB"
+          }
+        }
+      },
+      {
+        "slug": "omniwarfront",
+        "name": "OmniWarfront",
+        "status": "SUBMITTED",
+        "total_bytes": 55475664,
+        "total_label": "52.91 MB",
+        "assets": {
+          "mp4": {
+            "url": "https://omnisamp.github.io/omni-media/videos/omniwarfront_showcase.mp4?v=3",
+            "size_bytes": 51778721,
+            "size_label": "49.38 MB"
+          },
+          "bento_6in1": {
+            "url": "https://omnisamp.github.io/omni-media/collages/omniwarfront_bento_6in1.png?v=3",
+            "size_bytes": 711704,
+            "size_label": "695.0 KB"
+          },
+          "bento_2x2": {
+            "url": "https://omnisamp.github.io/omni-media/collages/omniwarfront_bento_2x2.png?v=3",
+            "size_bytes": 522858,
+            "size_label": "510.6 KB"
+          },
+          "bento_strip": {
+            "url": "https://omnisamp.github.io/omni-media/collages/omniwarfront_bento_strip.png?v=3",
+            "size_bytes": 642766,
+            "size_label": "627.7 KB"
+          },
+          "webp": {
+            "url": "https://omnisamp.github.io/omni-media/webp/omniwarfront_showcase.webp?v=3",
+            "size_bytes": 1790082,
+            "size_label": "1.71 MB"
+          },
+          "icon_png": {
+            "url": "https://omnisamp.github.io/omni-media/icons/omniwarfront.png?v=3",
+            "size_bytes": 2939,
+            "size_label": "2.9 KB"
+          },
+          "icon_svg": {
+            "url": "https://omnisamp.github.io/omni-media/icons/omniwarfront.svg?v=3",
+            "size_bytes": 26594,
+            "size_label": "26.0 KB"
+          }
+        }
+      },
+      {
+        "slug": "omnipet",
+        "name": "OmniPet",
+        "status": "SUBMITTED",
+        "total_bytes": 86074473,
+        "total_label": "82.09 MB",
+        "assets": {
+          "mp4": {
+            "url": "https://omnisamp.github.io/omni-media/videos/omnipet_showcase.mp4?v=3",
+            "size_bytes": 82157649,
+            "size_label": "78.35 MB"
+          },
+          "bento_6in1": {
+            "url": "https://omnisamp.github.io/omni-media/collages/omnipet_bento_6in1.png?v=3",
+            "size_bytes": 734687,
+            "size_label": "717.5 KB"
+          },
+          "bento_2x2": {
+            "url": "https://omnisamp.github.io/omni-media/collages/omnipet_bento_2x2.png?v=3",
+            "size_bytes": 683554,
+            "size_label": "667.5 KB"
+          },
+          "bento_strip": {
+            "url": "https://omnisamp.github.io/omni-media/collages/omnipet_bento_strip.png?v=3",
+            "size_bytes": 609440,
+            "size_label": "595.2 KB"
+          },
+          "webp": {
+            "url": "https://omnisamp.github.io/omni-media/webp/omnipet_showcase.webp?v=3",
+            "size_bytes": 1858138,
+            "size_label": "1.77 MB"
+          },
+          "icon_png": {
+            "url": "https://omnisamp.github.io/omni-media/icons/omnipet.png?v=3",
+            "size_bytes": 3164,
+            "size_label": "3.1 KB"
+          },
+          "icon_svg": {
+            "url": "https://omnisamp.github.io/omni-media/icons/omnipet.svg?v=3",
+            "size_bytes": 27841,
+            "size_label": "27.2 KB"
+          }
+        }
+      },
+      {
+        "slug": "omnicodex",
+        "name": "OmniCodex",
+        "status": "SUBMITTED",
+        "total_bytes": 69122250,
+        "total_label": "65.92 MB",
+        "assets": {
+          "mp4": {
+            "url": "https://omnisamp.github.io/omni-media/videos/omnicodex_showcase.mp4?v=3",
+            "size_bytes": 65585620,
+            "size_label": "62.55 MB"
+          },
+          "bento_6in1": {
+            "url": "https://omnisamp.github.io/omni-media/collages/omnicodex_bento_6in1.png?v=3",
+            "size_bytes": 575098,
+            "size_label": "561.6 KB"
+          },
+          "bento_2x2": {
+            "url": "https://omnisamp.github.io/omni-media/collages/omnicodex_bento_2x2.png?v=3",
+            "size_bytes": 796565,
+            "size_label": "777.9 KB"
+          },
+          "bento_strip": {
+            "url": "https://omnisamp.github.io/omni-media/collages/omnicodex_bento_strip.png?v=3",
+            "size_bytes": 412029,
+            "size_label": "402.4 KB"
+          },
+          "webp": {
+            "url": "https://omnisamp.github.io/omni-media/webp/omnicodex_showcase.webp?v=3",
+            "size_bytes": 1724212,
+            "size_label": "1.64 MB"
+          },
+          "icon_png": {
+            "url": "https://omnisamp.github.io/omni-media/icons/omnicodex.png?v=3",
+            "size_bytes": 2908,
+            "size_label": "2.8 KB"
+          },
+          "icon_svg": {
+            "url": "https://omnisamp.github.io/omni-media/icons/omnicodex.svg?v=3",
+            "size_bytes": 25818,
+            "size_label": "25.2 KB"
+          }
+        }
+      },
+      {
+        "slug": "omnianimation",
+        "name": "OmniAnimation",
+        "status": "SUBMITTED",
+        "total_bytes": 54346672,
+        "total_label": "51.83 MB",
+        "assets": {
+          "mp4": {
+            "url": "https://omnisamp.github.io/omni-media/videos/omnianimation_showcase.mp4?v=3",
+            "size_bytes": 50905469,
+            "size_label": "48.55 MB"
+          },
+          "bento_6in1": {
+            "url": "https://omnisamp.github.io/omni-media/collages/omnianimation_bento_6in1.png?v=3",
+            "size_bytes": 426379,
+            "size_label": "416.4 KB"
+          },
+          "bento_2x2": {
+            "url": "https://omnisamp.github.io/omni-media/collages/omnianimation_bento_2x2.png?v=3",
+            "size_bytes": 742996,
+            "size_label": "725.6 KB"
+          },
+          "bento_strip": {
+            "url": "https://omnisamp.github.io/omni-media/collages/omnianimation_bento_strip.png?v=3",
+            "size_bytes": 456856,
+            "size_label": "446.1 KB"
+          },
+          "webp": {
+            "url": "https://omnisamp.github.io/omni-media/webp/omnianimation_showcase.webp?v=3",
+            "size_bytes": 1781650,
+            "size_label": "1.70 MB"
+          },
+          "icon_png": {
+            "url": "https://omnisamp.github.io/omni-media/icons/omnianimation.png?v=3",
+            "size_bytes": 3452,
+            "size_label": "3.4 KB"
+          },
+          "icon_svg": {
+            "url": "https://omnisamp.github.io/omni-media/icons/omnianimation.svg?v=3",
+            "size_bytes": 29870,
+            "size_label": "29.2 KB"
+          }
+        }
+      },
+      {
+        "slug": "omnibounties",
+        "name": "OmniBounties",
+        "status": "SUBMITTED",
+        "total_bytes": 83656913,
+        "total_label": "79.78 MB",
+        "assets": {
+          "mp4": {
+            "url": "https://omnisamp.github.io/omni-media/videos/omnibounties_showcase.mp4?v=3",
+            "size_bytes": 79389318,
+            "size_label": "75.71 MB"
+          },
+          "bento_6in1": {
+            "url": "https://omnisamp.github.io/omni-media/collages/omnibounties_bento_6in1.png?v=3",
+            "size_bytes": 936222,
+            "size_label": "914.3 KB"
+          },
+          "bento_2x2": {
+            "url": "https://omnisamp.github.io/omni-media/collages/omnibounties_bento_2x2.png?v=3",
+            "size_bytes": 841920,
+            "size_label": "822.2 KB"
+          },
+          "bento_strip": {
+            "url": "https://omnisamp.github.io/omni-media/collages/omnibounties_bento_strip.png?v=3",
+            "size_bytes": 711659,
+            "size_label": "695.0 KB"
+          },
+          "webp": {
+            "url": "https://omnisamp.github.io/omni-media/webp/omnibounties_showcase.webp?v=3",
+            "size_bytes": 1751388,
+            "size_label": "1.67 MB"
+          },
+          "icon_png": {
+            "url": "https://omnisamp.github.io/omni-media/icons/omnibounties.png?v=3",
+            "size_bytes": 2746,
+            "size_label": "2.7 KB"
+          },
+          "icon_svg": {
+            "url": "https://omnisamp.github.io/omni-media/icons/omnibounties.svg?v=3",
+            "size_bytes": 23660,
+            "size_label": "23.1 KB"
+          }
+        }
+      }
+    ]
+  }
+}

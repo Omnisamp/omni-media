@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>OmniSMP &amp; Modrinth Studio Hub v3.0</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-media-root="auto">
+  <div class="page-shell">
+    <header class="top-header bento-card">
+      <div class="header-main">
+        <div class="brand-block">
+          <div class="brand-mark">
+            <img id="brand-icon-img" data-media-src="icons/omnicraft.png" src="media/icons/omnicraft.png" alt="OmniSMP Studio" class="pixel-art brand-icon">
+          </div>
+          <div>
+            <div class="brand-eyebrow">OMNISMP STUDIO HUB v3.0 / MODRINTH LIVE, YOUTUBE KIT &amp; GITHUB PAGES CDN</div>
+            <h1 class="brand-title">OmniBundle &amp; Modrinth Studio Portal</h1>
+          </div>
+        </div>
+        <div class="header-meta">
+          <span class="pill pill-green">Modrinth Rule 6.2 - 0% AI Icons</span>
+          <a class="pill pill-blue mono" href="https://omnisamp.github.io/omni-media/" target="_blank" rel="noopener noreferrer">omnisamp.github.io/omni-media</a>
+          <span class="pill pill-neutral mono" id="header-updated">UTC: ...</span>
+        </div>
+      </div>
+
+      <section class="kpi-grid" id="kpi-strip" aria-label="Tong quan chi so">
+        <!-- Populated by app.js -->
+      </section>
+
+      <nav class="tab-bar" role="tablist" aria-label="Dieu huong chinh">
+        <button type="button" class="tab-btn active" role="tab" aria-selected="true" data-tab="showcase">
+          1. 11 Video Showcase &amp; YouTube Kit
+        </button>
+        <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="seo-suite">
+          2. SEO Modrinth &amp; 9 Bộ Plugin Mới
+        </button>
+        <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="audit">
+          3. Kiểm Toán 31 Plugin (OmniBundle)
+        </button>
+        <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="tools">
+          4. Hệ Sinh Thái Công Cụ &amp; GitHub Pages
+        </button>
+      </nav>
+    </header>
+
+    <main class="main-content">
+      <div id="load-error" class="bento-card error-banner hidden" role="alert"></div>
+
+      <!-- TAB 1: 11 VIDEO SHOWCASE & YOUTUBE KIT (DEFAULT) -->
+      <section id="tab-showcase" class="tab-panel active" role="tabpanel">
+        <div class="bento-card toolbar-card">
+          <div class="card-head-row">
+            <div>
+              <h2 class="section-title">11 Video Showcase Dài (5m23s - 8m42s) &amp; YouTube Upload Kit</h2>
+              <p class="section-subtitle">
+                Toàn bộ 11 plugin đã quay video dài 1080p30 (5m23s - 8m42s) thực tế kèm nhạc nền Việt chill 4 track (không rung quái), bộ ảnh Bento 6-in-1, 4-in-1, 3-Panel Strip, Animated WebP và bộ YouTube Kit copy 1-click.
+              </p>
+            </div>
+            <div class="layout-switch-group">
+              <button type="button" class="filter-btn active" data-layout="grid-2">2 cột Bento</button>
+              <button type="button" class="filter-btn" data-layout="grid-1">1 cột Theater</button>
+            </div>
+          </div>
+
+          <div class="toolbar-controls">
+            <div class="filter-group" id="showcase-filters">
+              <button type="button" class="filter-btn active" data-showcase-filter="ALL">Tất cả (11)</button>
+              <button type="button" class="filter-btn" data-showcase-filter="LIVE">Đã Live Modrinth (2)</button>
+              <button type="button" class="filter-btn" data-showcase-filter="COMBINED_SUITE">Bộ Ghép Mới (5)</button>
+              <button type="button" class="filter-btn" data-showcase-filter="STANDALONE_FLAGSHIP">Flagship Độc Lập (4)</button>
+            </div>
+            <div class="search-box compact-search">
+              <input type="search" id="showcase-search" placeholder="Lọc nhanh theo tên plugin, BGM, từ khóa..." autocomplete="off">
+            </div>
+          </div>
+        </div>
+
+        <div id="showcase-grid" class="showcase-grid grid-2"></div>
+      </section>
+
+      <!-- TAB 2: SEO MODRINTH & 9 NEW PLUGIN SUITES -->
+      <section id="tab-seo-suite" class="tab-panel" role="tabpanel">
+        <div class="bento-card seo-card">
+          <div class="card-head-row">
+            <div>
+              <h2 class="section-title">Bảng Xếp Hạng SEO Modrinth (Trước vs Sau - 14 Từ Khóa)</h2>
+              <p class="section-subtitle">
+                Đạt hạng #1 trên boss spawner, mythicmobs spawner, boss timer, rpg crafting, recipe gui; hạng #3 trên custom crafting và tăng +16 bậc lên #4 trên mythicmobs.
+              </p>
+            </div>
+            <div class="filter-group" id="seo-filters">
+              <button type="button" class="filter-btn active" data-seo-filter="ALL">Tất cả (14)</button>
+              <button type="button" class="filter-btn" data-seo-filter="TOP1">Top #1</button>
+              <button type="button" class="filter-btn" data-seo-filter="IMPROVED">Tăng hạng / Mới</button>
+              <button type="button" class="filter-btn" data-seo-filter="OmniCraft">OmniCraft</button>
+              <button type="button" class="filter-btn" data-seo-filter="SLBossSpawner">SLBossSpawner</button>
+            </div>
+          </div>
+          <div class="table-wrap">
+            <table class="data-table" id="seo-table">
+              <thead>
+                <tr>
+                  <th>Từ khóa tìm kiếm</th>
+                  <th>Plugin mục tiêu</th>
+                  <th class="num">Tổng kết quả</th>
+                  <th class="num">Hạng cũ</th>
+                  <th class="num">Hạng live</th>
+                  <th>Biến động</th>
+                </tr>
+              </thead>
+              <tbody id="seo-tbody"></tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="bento-card cadence-card">
+          <div class="card-head-row">
+            <div>
+              <h2 class="section-title">9 Bộ Plugin Mới Đã Gửi Duyệt Công Khai Modrinth (Không Để Draft)</h2>
+              <p class="section-subtitle">
+                5 Bộ Ghép Mới (OmniLootEngine, OmniBlacksmith, OmniCombatCore, OmniAscension, OmniWarfront) và 4 Flagship Độc Lập (OmniPet, OmniCodex, OmniAnimation, OmniBounties) đã có đủ JAR 1.0.0, logo đối xứng v2, video dài 5-9 phút full-width và Bento 6-in-1, đồng thời đã gửi duyệt mở công khai toàn bộ trên Modrinth.
+              </p>
+            </div>
+            <div class="cadence-actions">
+              <a class="btn-primary" href="https://modrinth.com/dashboard/projects" target="_blank" rel="noopener noreferrer">Mở Modrinth Dashboard</a>
+              <div class="filter-group" id="suite-filters">
+                <button type="button" class="filter-btn active" data-suite-filter="ALL">Tất cả (9)</button>
+                <button type="button" class="filter-btn" data-suite-filter="COMBINED_SUITE">Bộ Ghép Mới (5)</button>
+                <button type="button" class="filter-btn" data-suite-filter="STANDALONE_FLAGSHIP">Flagship Độc Lập (4)</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="cadence-strip">
+            <div class="cadence-step">
+              <span class="pill pill-blue mono">Ngày 1</span>
+              <strong>OmniLootEngine + OmniBlacksmith</strong>
+              <span class="muted-sm">2 Suite lõi RPG Loot &amp; Rèn đồ</span>
+            </div>
+            <div class="cadence-step">
+              <span class="pill pill-blue mono">Ngày 2</span>
+              <strong>OmniCombatCore + OmniAscension</strong>
+              <span class="muted-sm">2 Suite Chiến đấu &amp; Tiến trình</span>
+            </div>
+            <div class="cadence-step">
+              <span class="pill pill-blue mono">Ngày 3</span>
+              <strong>OmniWarfront + OmniPet</strong>
+              <span class="muted-sm">PvP Bản đồ + Flagship 65k LOC</span>
+            </div>
+            <div class="cadence-step">
+              <span class="pill pill-blue mono">Ngày 4</span>
+              <strong>OmniCodex + OmniAnimation</strong>
+              <span class="muted-sm">Bách khoa SQLite + Slash 3D</span>
+            </div>
+            <div class="cadence-step">
+              <span class="pill pill-blue mono">Ngày 5</span>
+              <strong>OmniBounties</strong>
+              <span class="muted-sm">Hợp đồng săn thưởng Daily/Weekly</span>
+            </div>
+          </div>
+        </div>
+
+        <div id="suites-grid" class="suites-grid"></div>
+      </section>
+
+      <!-- TAB 3: AUDIT 31 PLUGINS -->
+      <section id="tab-audit" class="tab-panel" role="tabpanel">
+        <div class="bento-card toolbar-card">
+          <div class="section-head compact">
+            <div>
+              <h2 class="section-title">Ma Trận Kiểm Toán 31 Plugin Trong OmniBundle.rar</h2>
+              <p class="section-subtitle">
+                Tổng cộng 1,229 tệp mã nguồn (102,546 LOC). Nhấn tiêu đề cột để sắp xếp hoặc nhấn vào từng dòng plugin để mở rộng chi tiết kiến trúc, lệnh và tệp phụ thuộc.
+              </p>
+            </div>
+            <div class="audit-counter mono" id="audit-counter">31 / 31 plugins</div>
+          </div>
+
+          <div class="audit-controls">
+            <div class="search-box">
+              <input type="search" id="audit-search" placeholder="Tìm theo tên plugin, bộ ghép, lệnh hoặc mô tả..." autocomplete="off">
+            </div>
+            <div class="filter-group" id="audit-disposition-filters">
+              <button type="button" class="filter-btn active" data-disp="ALL">ALL (31)</button>
+              <button type="button" class="filter-btn" data-disp="UPDATED_LIVE">UPDATED_LIVE (2)</button>
+              <button type="button" class="filter-btn" data-disp="STANDALONE_FLAGSHIP">STANDALONE_FLAGSHIP (4)</button>
+              <button type="button" class="filter-btn" data-disp="MERGED_SUITE">MERGED_SUITE (25)</button>
+            </div>
+            <div class="filter-group" id="audit-folia-filters">
+              <button type="button" class="filter-btn active" data-folia="ALL">Folia: Tất cả</button>
+              <button type="button" class="filter-btn" data-folia="YES">Folia Ready</button>
+              <button type="button" class="filter-btn" data-folia="NO">Chưa Folia</button>
+            </div>
+            <div class="filter-group" id="audit-lang-filters">
+              <button type="button" class="filter-btn active" data-lang="ALL">EN/VI: Tất cả</button>
+              <button type="button" class="filter-btn" data-lang="EN">Sạch EN</button>
+              <button type="button" class="filter-btn" data-lang="VI">Có vết VI gốc</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="bento-card table-card">
+          <div class="table-wrap">
+            <table class="data-table sortable-table" id="audit-table">
+              <thead>
+                <tr>
+                  <th data-sort="name">Plugin <span class="sort-ind"></span></th>
+                  <th class="num" data-sort="source_files">Files <span class="sort-ind"></span></th>
+                  <th class="num" data-sort="loc">LOC <span class="sort-ind"></span></th>
+                  <th data-sort="api_version">API <span class="sort-ind"></span></th>
+                  <th data-sort="folia_supported">Folia <span class="sort-ind"></span></th>
+                  <th data-sort="english_ready">Nguồn EN <span class="sort-ind"></span></th>
+                  <th data-sort="market_potential">Tiềm năng <span class="sort-ind"></span></th>
+                  <th class="num" data-sort="readiness_score">Readiness <span class="sort-ind"></span></th>
+                  <th data-sort="target_suite">Định hướng / Bộ ghép <span class="sort-ind"></span></th>
+                </tr>
+              </thead>
+              <tbody id="audit-tbody"></tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- TAB 4: ECOSYSTEM TOOLS & GITHUB PAGES CDN -->
+      <section id="tab-tools" class="tab-panel" role="tabpanel">
+        <div class="bento-card toolbar-card">
+          <div class="card-head-row">
+            <div>
+              <h2 class="section-title">Hệ Sinh Thái Công Cụ Modrinth, OpenScreen &amp; OmniFactory Studio</h2>
+              <p class="section-subtitle">
+                Toàn bộ 9 repository GitHub đã cài, 2 CLI binary (mcman 0.4.5, ferium 4.7.1) và 3 công cụ nội bộ OmniFactory v2.0.
+              </p>
+            </div>
+            <div class="filter-group" id="tools-filters">
+              <button type="button" class="filter-btn active" data-tool-filter="ALL">Tất cả (14)</button>
+              <button type="button" class="filter-btn" data-tool-filter="git-repo">Git Repos (9)</button>
+              <button type="button" class="filter-btn" data-tool-filter="cli-binary">CLI Binaries (2)</button>
+              <button type="button" class="filter-btn" data-tool-filter="studio-script">OmniFactory Studio (3)</button>
+            </div>
+          </div>
+        </div>
+
+        <div id="tools-grid" class="tools-grid"></div>
+
+        <div class="bento-card cdn-card">
+          <div class="card-head-row">
+            <div>
+              <h3 class="card-title">Kho Media Công Khai GitHub Pages (Omnisamp/omni-media - 66/66 HTTP 200)</h3>
+              <p class="card-desc">
+                Tất cả 11 plugin x 6 tệp media (MP4 1080p60, Bento 2x2, Bento 3-Panel Strip, Animated WebP, Icon PNG 512px, Icon SVG Vector) được phục vụ trực tiếp trên GitHub Pages CDN.
+              </p>
+            </div>
+            <div class="header-meta">
+              <span class="pill pill-green mono" id="cdn-total-pill">66/66 HTTP 200 OK</span>
+              <a class="btn-outline" href="https://github.com/Omnisamp/omni-media" target="_blank" rel="noopener noreferrer">GitHub Repo</a>
+            </div>
+          </div>
+          <div class="table-wrap">
+            <table class="data-table" id="cdn-table">
+              <thead>
+                <tr>
+                  <th>Plugin</th>
+                  <th>Trạng thái</th>
+                  <th>MP4 Showcase</th>
+                  <th>Bento 2x2</th>
+                  <th>Bento Strip</th>
+                  <th>Animated WebP</th>
+                  <th>Icon PNG + SVG</th>
+                  <th class="num">Tổng dung lượng</th>
+                </tr>
+              </thead>
+              <tbody id="cdn-tbody"></tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="bento-card icons-wall-card">
+          <div class="card-head-row">
+            <div>
+              <h3 class="card-title">Bộ 11 Logo Signature Không Dùng AI (Modrinth Rule 6.2)</h3>
+              <p class="card-desc">
+                Mỗi biểu tượng được dựng từ ma trận pixel-art 32x32 xác định (deterministic) bởi omni_signature_logo.py, phóng đại 16x sang PNG 512x512 kèm mã nguồn SVG vector gốc. Nhấn vào từng logo để mở bằng chứng XML.
+              </p>
+            </div>
+          </div>
+          <div id="icons-wall-grid" class="icons-wall-grid"></div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="page-footer">
+      <span>OmniBundle &amp; Modrinth Studio Hub v2.0 - OmniSMP</span>
+      <span class="mono" id="footer-mode-label">Clean-Room Static Hub - 0% AI Icons</span>
+    </footer>
+  </div>
+
+  <!-- LIGHTBOX MODAL FOR BENTO COLLAGES & ANIMATED WEBP -->
+  <div id="lightbox-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="lightbox-title">
+    <div class="modal-card lightbox-card">
+      <div class="modal-header">
+        <div>
+          <h3 id="lightbox-title" class="modal-title"></h3>
+          <p id="lightbox-caption" class="modal-subtitle"></p>
+        </div>
+        <div class="modal-actions">
+          <button type="button" class="btn-outline" id="lightbox-prev">Prev</button>
+          <button type="button" class="btn-outline" id="lightbox-next">Next</button>
+          <a href="#" id="lightbox-cdn-link" class="btn-outline" target="_blank" rel="noopener noreferrer">Mở ảnh gốc CDN</a>
+          <button type="button" class="btn-primary" id="lightbox-close">Đóng (Esc)</button>
+        </div>
+      </div>
+      <div class="lightbox-body">
+        <img id="lightbox-img" src="" alt="Media preview">
+      </div>
+    </div>
+  </div>
+
+  <!-- SVG VECTOR PROOF MODAL (MODRINTH RULE 6.2) -->
+  <div id="svg-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="svg-modal-title">
+    <div class="modal-card svg-proof-card">
+      <div class="modal-header">
+        <div>
+          <span class="pill pill-green">Modrinth Rule 6.2 Compliant - 0% Generative AI</span>
+          <h3 id="svg-modal-title" class="modal-title" style="margin-top:6px;"></h3>
+        </div>
+        <div class="modal-actions">
+          <button type="button" class="btn-outline" id="svg-copy-btn">Copy SVG XML</button>
+          <a href="#" id="svg-raw-link" class="btn-outline" target="_blank" rel="noopener noreferrer">Mở tệp .svg</a>
+          <button type="button" class="btn-primary" id="svg-modal-close">Đóng (Esc)</button>
+        </div>
+      </div>
+      <div class="svg-proof-body">
+        <div class="svg-preview-col">
+          <div class="svg-compare-box">
+            <div class="svg-compare-item">
+              <span class="field-label">Vector .SVG Render (crisp-edges)</span>
+              <div class="svg-render-frame">
+                <img id="svg-render-img" src="" alt="SVG render" class="pixel-art">
+              </div>
+              <span class="mono muted-sm" id="svg-file-meta"></span>
+            </div>
+            <div class="svg-compare-item">
+              <span class="field-label">PNG 512x512 Export (16x Nearest)</span>
+              <div class="svg-render-frame">
+                <img id="svg-png-img" src="" alt="PNG render" class="pixel-art">
+              </div>
+              <span class="mono muted-sm" id="png-file-meta"></span>
+            </div>
+          </div>
+          <div class="proof-note">
+            Tệp được dựng xác định bằng <code>omni_signature_logo.py</code> từ ma trận 32x32 pixel vẽ thủ công, không sử dụng mô hình AI tạo ảnh, đảm bảo tuân thủ 100% Modrinth Rule 6.2.
+          </div>
+        </div>
+        <div class="svg-code-col">
+          <div class="field-label">Mã nguồn Vector XML (.svg)</div>
+          <pre id="svg-code-pre" class="code-box mono">Đang tải mã nguồn SVG...</pre>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
